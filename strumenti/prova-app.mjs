@@ -203,7 +203,7 @@ try {
       return Math.abs(Number(r.split(',')[0]) - y) <= 1 && r.endsWith('2,true') && `differenza ${Math.abs(Number(r.split(',')[0]) - y)} px`;
     });
   } else if (gruppo === 'libri') {
-    const gv = join(RADICE, '.prova/gv-prova.json');
+    const gv = process.env.TESTO_GV ?? join(RADICE, '.prova/gv-prova.json'); // come TESTO, per Giovanni
     await importa(TESTO, '[data-importa-testo]');
     await prova('indice: si salta a Giovanni e si apre un capitolo', async () => {
       await tocca('#apri-indice'); await tocca('[data-salta=gv]'); await attendi(500); await scatta('30-indice-giovanni');
