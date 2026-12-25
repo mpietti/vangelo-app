@@ -1,0 +1,57 @@
+// Episodi del capitolo 6
+
+## 1-6 Un profeta in patria
+breve: Gesù torna al suo paese e insegna nella sinagoga. I compaesani sono colpiti, ma conoscono il suo mestiere, sua madre, i suoi parenti: chi crede di essere? Lo stupore diventa rifiuto. Per la prima volta Marco dice che Gesù non poté fare qualcosa.
+storia: Nazaret era un villaggio piccolo, mai nominato nell’Antico Testamento né dallo storico Giuseppe. Un τέκτων lavorava il legno e a volte la pietra: era un mestiere rispettabile, non da miserabili, ma nemmeno da maestri della Legge.
+ebraico: Il profeta respinto dai suoi è una figura ricorrente: Geremia viene minacciato proprio dalla gente del suo villaggio, Anatot ({Ger 11,21}), e tradito dai suoi stessi fratelli ({Ger 12,6|ἀδελφός}).
+aperte: «Figlio di Maria», senza il nome del padre, è insolito: di solito si diceva «figlio di Giuseppe». Forse Giuseppe era già morto, forse c’è una punta di malignità sulla nascita. Alcuni vi leggono un’allusione della comunità alla nascita da una vergine, che però Marco non racconta.
+Sui fratelli e le sorelle di Gesù vedi la scheda di ἀδελφοὶ in {Mc 3,31}.
+cattolica: Il Catechismo ricorda che per la maggior parte della vita Gesù condivise la condizione comune, fatta di lavoro manuale e senza grandezza apparente (CCC 531). I compaesani inciampano proprio lì, nella sua normalità.
+paralleli: {Mt 13,53-58}; {Lc 4,16-30}; {Gv 6,42}.
+at: {Ger 11,21}; {Ger 12,6}.
+
+## 7-13 Due a due
+breve: I Dodici, scelti per stare con Gesù, ora partono. Vanno a coppie e quasi senza niente: né pane, né sacca, né soldi. Chi li accoglie dovrà mantenerli, e chi li rifiuta non va forzato. Fanno quello che hanno visto fare a lui.
+storia: Il mondo antico conosceva predicatori itineranti, come i filosofi cinici, riconoscibili proprio dal bastone e dalla bisaccia. Ai discepoli la bisaccia è vietata: non devono sembrare mendicanti, né garantirsi il giorno dopo.
+ebraico: In due, perché per la Legge una testimonianza vale se i testimoni sono almeno due ({Dt 19,15|δύο}). L’abbigliamento ricorda la notte dell’esodo, con sandali ai piedi e bastone in mano ({Es 12,11|ὑπόδημα}).
+aperte: Marco permette bastone e sandali; Matteo e Luca vietano il bastone, e Matteo anche i sandali ({Mt 10,10|ῥάβδος}; {Lc 9,3|ῥάβδος}). Si è tentato in vari modi di accordarli. È più semplice pensare che la stessa istruzione sia stata trasmessa con adattamenti diversi.
+cattolica: L’unzione dei malati con l’olio, che Marco è il solo a ricordare, è per la Chiesa il primo accenno al sacramento dell’Unzione, raccomandato poi da Giacomo ({Gc 5,14-15|ἔλαιον}). Così il Concilio di Trento, ripreso dal Catechismo (CCC 1511).
+paralleli: {Mt 10,1-14}; {Lc 9,1-6}.
+at: {Es 12,11}; {Dt 19,15}.
+
+## 14-29 La testa di Giovanni
+breve: Mentre i Dodici sono in viaggio, Marco racconta come è morto Giovanni. Un re che lo rispetta, una donna che lo odia, un giuramento fatto a tavola davanti agli ospiti. Erode non vuole ucciderlo e lo uccide per non perdere la faccia. È l’unico episodio lungo in cui Gesù non compare, e parla di lui: anche Pilato cederà così.
+storia: Erode Antipa non era re, ma tetrarca di Galilea e Perea; «re» era forse un modo popolare di chiamarlo. Anche Flavio Giuseppe racconta l’esecuzione, e la spiega con la paura di una rivolta (*Antichità giudaiche* XVIII, 5, 2). La colloca a Macheronte, una fortezza a est del Mar Morto. Le due spiegazioni non si escludono.
+Da Giuseppe sappiamo che la figlia di Erodiade si chiamava Salome. Marco non ne dice il nome.
+ebraico: La Legge vieta di prendere la moglie del fratello mentre questi è vivo ({Lv 18,16}; {Lv 20,21|ἀδελφός}). Un re debole, una regina che vuole la morte del profeta: è la storia di Acab, Gezabele ed Elia ({1Re 19,2|Ἠλίας}; {1Re 21,25}). La promessa «fino alla metà del regno» viene dal re Assuero in {Est 5,3|ἥμισυς}, dove però serve a salvare delle vite.
+aperte: Marco chiama Filippo il primo marito di Erodiade. Secondo Giuseppe era un altro fratello, anche lui di nome Erode, e Filippo il tetrarca sposò invece Salome (*Antichità giudaiche* XVIII, 5, 4). C’è chi pensa a un uomo con due nomi e chi a una confusione, facile in una famiglia dove i nomi si ripetono.
+cattolica: Per il Catechismo Giovanni rende testimonianza a Gesù con la predicazione, con il battesimo e infine con il martirio (CCC 523).
+paralleli: {Mt 14,1-12}; {Lc 3,19-20}; {Lc 9,7-9}.
+at: {Lv 18,16}; {1Re 19,2}; {Est 5,3-8}.
+
+## 30-44 Pane nel deserto
+breve: I discepoli tornano stanchi e Gesù li porta a riposare, ma la folla arriva prima di loro. Lui ne ha compassione e comincia da ciò che manca di più: insegna. Poi, a sera, chiede ai suoi di dare loro da mangiare, e cinque pani bastano per tutti. Al banchetto di Erode, dove è morto un profeta, Marco oppone questo.
+storia: Duecento denari erano più o meno la paga di otto mesi di un bracciante. Pane e pesce secco o salato erano il cibo normale attorno al lago. L’erba verde, che Marco è il solo a notare, fa pensare alla primavera.
+ebraico: Dietro la scena ci sono Mosè e la manna ({Es 16,15|ἄρτος}), ed Eliseo che sfama cento uomini con venti pani e ne avanza ({2Re 4,42-44|ἄρτος}). I gruppi di cento e di cinquanta ricordano l’ordine d’Israele nel deserto ({Es 18,25}). Le «pecore senza pastore» vengono da {Nm 27,17|ποιμήν}, e l’erba su cui si riposa dal {Sal 23,2}.
+aperte: Marco racconta due volte un pasto miracoloso, qui e in {Mc 8,1-9}. Molti studiosi pensano a due versioni dello stesso fatto; per Marco sono due, e Gesù stesso li ricorda entrambi ({Mc 8,19-20}).
+Qualcuno ha proposto che la folla abbia semplicemente condiviso ciò che teneva nascosto. Il racconto non lo suggerisce: i dodici cesti pieni alla fine dicono sovrabbondanza, non buona organizzazione.
+cattolica: Per il Catechismo questi pani prefigurano la sovrabbondanza dell’unico pane dell’Eucaristia (CCC 1335). I gesti sono infatti gli stessi dell’ultima cena: prende, benedice, spezza, dà. Crisostomo nota che Gesù distribuisce per mano dei discepoli, perché imparino (*Omelie su Matteo* 49).
+paralleli: {Mt 14,13-21}; {Lc 9,10-17}; {Gv 6,1-15}.
+at: {Es 16,15}; {2Re 4,42-44}; {Nm 27,17}; {Sal 23,1-2}.
+
+## 45-52 Sul mare, di notte
+breve: Gesù costringe i discepoli a partire e resta solo a pregare. Dal monte li vede faticare contro il vento, e verso l’alba va da loro camminando sull’acqua. Loro lo credono un fantasma. Marco non parla di Pietro né di una professione di fede: dice che non avevano capito, nemmeno il pane.
+storia: I Romani dividevano la notte in quattro turni di guardia. Il quarto va dalle tre alle sei del mattino: i discepoli remavano da ore.
+ebraico: Solo Dio, nelle Scritture, cammina sulle onde del mare ({Gb 9,8|θάλασσα}; {Sal 77,20|θάλασσα}). Anche il «passare oltre» è una parola delle apparizioni di Dio: così passa davanti a Mosè ({Es 33,22|παρέρχομαι}) e a Elia ({1Re 19,11|παρέρχομαι}).
+aperte: Perché Gesù «voleva oltrepassarli»? Può essere l’impressione di chi stava in barca, oppure il linguaggio dell’Antico Testamento per dire che Dio si mostra: vedi la scheda di παρελθεῖν.
+Come per la tempesta, chi esclude il miracolo pensa a una visione o a un racconto di Pasqua anticipato. Marco lo presenta come un fatto che i discepoli stessi non seppero interpretare.
+cattolica: Crisostomo osserva che Gesù li lascia nella difficoltà quasi tutta la notte, per abituarli a non aspettarsi un aiuto immediato, e poi si fa riconoscere dalla voce (*Omelie su Matteo* 50, 1).
+paralleli: {Mt 14,22-33}; {Gv 6,16-21}.
+at: {Gb 9,8}; {Es 33,19-22}; {1Re 19,11}; {Es 3,14|ἐγώ}.
+
+## 53-56 Il lembo del mantello
+breve: Sbarcano altrove da dove erano diretti e la gente riconosce subito Gesù. È un riassunto: malati portati sui lettucci, piazze piene, mani che cercano almeno l’orlo della sua veste. La folla corre da lui per guarire, i discepoli in barca non lo avevano riconosciuto.
+storia: Gennesaret era una pianura fertile sulla riva nord-occidentale, poco a sud di Cafarnao. La meta indicata al versetto 45 era Betsaida, sulla riva opposta: forse il vento li aveva portati fuori rotta.
+ebraico: Il «lembo» è probabilmente la frangia che la Legge chiede di portare agli angoli del mantello, per ricordare i comandamenti ({Nm 15,38-39|κράσπεδον}). Gesù vestiva dunque come un ebreo osservante. In {Zc 8,23|κράσπεδον} uomini di ogni lingua afferrano il lembo di un Giudeo e chiedono di andare con lui, perché Dio è con lui.
+paralleli: {Mt 14,34-36}.
+at: {Nm 15,38-39}; {Zc 8,23}.

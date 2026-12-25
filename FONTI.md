@@ -115,3 +115,16 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 **Storia e studi**
 - [L’esorcismo del geraseno](https://en.wikipedia.org/wiki/Exorcism_of_the_Gerasene_demoniac): luoghi proposti, allusioni a Is 65, lettura politica.
 - [Decapoli](https://en.wikipedia.org/wiki/Decapolis); [Decima legione](https://en.wikipedia.org/wiki/Legio_X_Fretensis): emblema del cinghiale, assedio di Gerusalemme.
+
+## Marco 6
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 6,11; 6,22. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/6): 6,3 (falegname, figlio di Maria), 6,14 (titolo di re), 6,20, 6,22, valore di duecento denari, i due sensi di «oltrepassarli» in 6,48.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Flavio Giuseppe, *Antichità giudaiche* [XVIII, 5](https://penelope.uchicago.edu/josephus/ant-18.html): matrimonio e parentele di Erodiade, Salome, Macheronte, guerra con Areta.
+- Giovanni Crisostomo, *Omelie su Matteo* [49](https://www.newadvent.org/fathers/200149.htm), [50](https://www.newadvent.org/fathers/200150.htm).
+
+**Magistero**
+- *Catechismo*: 523, 531, 1335, 1511.
