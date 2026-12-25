@@ -23,6 +23,7 @@ export function apriFoglio(html, { alto = false, nome = '', chiuso } = {}) {
 
 export function chiudiFoglio() {
   if (!foglio.open) return;
+  clearTimeout(chiudendo);
   foglio.style.transform = '';
   foglio.classList.remove('su');
   allaChiusura?.();

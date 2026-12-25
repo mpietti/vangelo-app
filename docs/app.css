@@ -3,13 +3,13 @@
 
 :root {
   color-scheme: light;
-  --carta: #f7f1e5;
-  --foglio: #fbf7ee;
+  --carta: #f5e9cd;
+  --foglio: #faf2de;
   --inchiostro: #2a241e;
-  --tenue: #6d6153;
+  --tenue: #675a48;
   --rubrica: #8f2f21;
-  --filo: #ddd2bf;
-  --evidenza: #f0dfae;
+  --filo: #dccba6;
+  --evidenza: #ebcf85;
   --velo: rgb(60 45 25 / .28);
   --corpo: 21px;
   --margine: max(26px, env(safe-area-inset-left));

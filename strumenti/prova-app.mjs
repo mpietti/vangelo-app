@@ -64,7 +64,7 @@ const ricarica = async () => { await attendi(250); await cdp('Page.reload'); awa
 const scatta = async nome => { if (foto) { await attendi(350); const { data } = await cdp('Page.captureScreenshot', { format: 'png' }); await writeFile(join(foto, `${nome}.png`), Buffer.from(data, 'base64')); } };
 const punto = async (sel, i = 0) => { const p = await js(`const e=document.querySelectorAll(${JSON.stringify(sel)})[${i}]; if(!e) return null; let r=e.getClientRects()[0]; if(r.top<70||r.bottom>innerHeight-20){e.scrollIntoView({block:'center'}); await new Promise(k=>setTimeout(k,250)); r=e.getClientRects()[0];} return [r.x+r.width/2,r.y+r.height/2]`); if (!p) throw new Error(`Non trovo ${sel}`); return p; };
 const tocco = (type, p) => cdp('Input.dispatchTouchEvent', { type, touchPoints: p ? [{ x: p[0], y: p[1] }] : [] });
-const tocca = async (sel, i) => { const p = await punto(sel, i); await tocco('touchStart', p); await tocco('touchEnd'); await attendi(420); };
+const tocca = async (sel, i) => { const p = await punto(sel, i); await tocco('touchStart', p); await attendi(50); await tocco('touchEnd'); await attendi(420); };
 const premi = async sel => { const p = await punto(sel); await tocco('touchStart', p); await finche(() => js(`return document.querySelector('dialog').open`)); await attendi(150); await tocco('touchEnd'); await attendi(400); };
 const scorri = async (da, a, y = 500) => { await tocco('touchStart', [da, y]); for (let i = 1; i <= 8; i++) { await tocco('touchMove', [da + (a - da) * i / 8, y]); await attendi(12); } await tocco('touchEnd'); await attendi(300); };
 const chiudi = async () => { await cdp('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Escape', code: 'Escape', windowsVirtualKeyCode: 27 }); await cdp('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Escape', code: 'Escape' }); await finche(() => js(`return !document.querySelector('dialog').open`)); };
@@ -170,7 +170,7 @@ try {
       return js(`const p=document.querySelector('.scelta').getBoundingClientRect(), f=document.querySelector('dialog').getBoundingClientRect(); return p.bottom<f.top && p.top>0`);
     });
     await prova('i rimandi a Marco si aprono sul posto', async () => {
-      await tocca('#contenuto .rif'); await scatta('13-rimando'); const ok = await js(`return document.querySelector('.anteprima')?.innerText.length>30`); await chiudi(); return ok;
+      await tocca('#contenuto .rif'); const ok = await finche(() => js(`return document.querySelector('.anteprima')?.innerText.length>30`)); await scatta('13-rimando'); await chiudi(); return ok;
     });
     await prova('note: primo livello e Approfondisci', async () => {
       await tocca('[data-episodio="9"]'); await scatta('14-note'); const prima = await foglio();
