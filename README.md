@@ -1,6 +1,6 @@
 # Vangelo
 
-App di lettura del Vangelo di Marco per iPhone: testo italiano importato sul dispositivo, greco parola per parola, note. Sito statico, senza dipendenze.
+App di lettura dei Vangeli di Marco e di Giovanni per iPhone: testo italiano importato sul dispositivo, greco parola per parola, note. Sito statico, senza dipendenze.
 
 - `docs/` è il sito pubblicato: GitHub Pages, ramo `main`, cartella `/docs`.
 - `contenuti/` contiene lessico, schede e note scritti a mano ([formato](contenuti/LEGGIMI.md)).
@@ -11,14 +11,14 @@ Il testo CEI 2008 è protetto da diritto d’autore e non sta nel repository: `t
 
 | Comando | Che cosa fa |
 |---|---|
-| `node strumenti/scarica-cei.mjs` | crea `testo-privato/mc-cei2008.json` da importare nell’app |
-| `node strumenti/scarica-cei.mjs --cartella pagine` | lo stesso, da pagine salvate a mano (`1.html` … `16.html`) |
+| `node strumenti/scarica-cei.mjs --libro gv` | crea `testo-privato/gv-cei2008.json` da importare nell’app (senza `--libro`: Marco) |
+| `node strumenti/scarica-cei.mjs --cartella pagine` | lo stesso, da pagine salvate a mano (`1.html`, `2.html`, …) |
 | `node strumenti/genera.mjs` | rigenera i dati dell’app e la versione del service worker |
 | `node strumenti/verifica.mjs` | controlla schede, note, rimandi, e che nessun file contenga frasi della CEI |
 | `node strumenti/server.mjs` | prova in locale su `http://localhost:8137/vangelo-app/` |
 
 Prima di ogni pubblicazione: `genera`, `verifica`, poi commit. Senza `genera` l’iPhone non si accorge della versione nuova.
 
-**Un altro Vangelo**: una voce in `docs/data/libri.json`, una cartella in `contenuti/` con `varianti.json` e i capitoli, un file di testo da importare. L’app non cambia.
+**Un altro Vangelo**: una voce in `docs/data/libri.json`, una cartella in `contenuti/` con `varianti.json` e i capitoli, un file di testo da importare. L’app non cambia. Le schede si scrivono in un foglio compatto, che `strumenti/espandi.mjs` allinea al greco.
 
 I dati grammaticali derivati da MorphGNT (`docs/data/*/*.json`) sono sotto CC BY-SA 3.0; il testo SBLGNT sotto CC BY 4.0.

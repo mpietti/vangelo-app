@@ -1,6 +1,6 @@
 // Prova l'app in un vero browser (Edge o Chrome già installato), a misura di iPhone, senza pacchetti da installare.
-//   node strumenti/prova-app.mjs [lettura|aspetto|dati|capitoli] [--foto cartella]
-// Senza gruppo li esegue tutti insieme. Usa solo versetti inventati (.prova/). «dati» prova importazione, segni, uso offline e aggiornamento.
+//   node strumenti/prova-app.mjs [lettura|aspetto|dati|libri|capitoli|gv-1|gv-11] [--foto cartella]
+// Senza gruppo li esegue tutti, due alla volta. Usa solo versetti inventati (.prova/). «dati» prova importazione, segni, uso offline e aggiornamento.
 import { spawn } from 'node:child_process';
 import { cp, mkdtemp, readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -9,11 +9,15 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const RADICE = join(dirname(fileURLToPath(import.meta.url)), '..');
-const GRUPPI = ['lettura', 'aspetto', 'dati', 'capitoli'];
+const CAPITOLI = { capitoli: ['mc', 1, 16], 'gv-1': ['gv', 1, 10], 'gv-11': ['gv', 11, 21] };
+const GRUPPI = ['lettura', 'aspetto', 'dati', 'libri', ...Object.keys(CAPITOLI)];
 const gruppo = GRUPPI.find(g => process.argv.includes(g));
-if (!gruppo) { // i gruppi sono indipendenti: girano insieme
-  const esiti = await Promise.all(GRUPPI.map(g => new Promise(ok =>
-    spawn(process.execPath, [fileURLToPath(import.meta.url), g, ...process.argv.slice(2)], { stdio: 'inherit' }).on('exit', ok))));
+if (!gruppo) { // i gruppi sono indipendenti: girano insieme, ma due alla volta: sotto carico le prove dei gesti sbagliano i tempi
+  const esiti = [], coda = [...GRUPPI];
+  await Promise.all(Array.from({ length: 2 }, async () => {
+    while (coda.length) { const g = coda.shift(); esiti.push(await new Promise(ok =>
+      spawn(process.execPath, [fileURLToPath(import.meta.url), g, ...process.argv.slice(2)], { stdio: 'inherit' }).on('exit', ok))); }
+  }));
   process.exit(esiti.some(Boolean) ? 1 : 0);
 }
 const foto = process.argv.includes('--foto') ? process.argv[process.argv.indexOf('--foto') + 1] : null;
@@ -198,9 +202,49 @@ try {
       const r = await js(`return [scrollY,document.querySelector('h1').innerText,!!document.querySelector('[data-v="9"] .sotto')].join()`);
       return Math.abs(Number(r.split(',')[0]) - y) <= 1 && r.endsWith('2,true') && `differenza ${Math.abs(Number(r.split(',')[0]) - y)} px`;
     });
-  } else if (gruppo === 'capitoli') { // tutto il Vangelo nell'app vera: ogni parola e ogni episodio
+  } else if (gruppo === 'libri') {
+    const gv = join(RADICE, '.prova/gv-prova.json');
+    await importa(TESTO, '[data-importa-testo]');
+    await prova('indice: si salta a Giovanni e si apre un capitolo', async () => {
+      await tocca('#apri-indice'); await tocca('[data-salta=gv]'); await attendi(500); await scatta('30-indice-giovanni');
+      await tocca('[data-libro=gv][data-c="3"]'); await attendi(400);
+      return js(`return document.querySelector('#apri-indice').textContent==='Giovanni 3' && document.querySelector('.invito')?.innerText.includes('di Giovanni') && document.querySelectorAll('.parola').length>600`);
+    });
+    await prova('importare Giovanni non tocca Marco', async () => {
+      await js(`scrollTo(0,0)`); await attendi(300); await importa(gv, '[data-importa-testo]');
+      await scatta('31-giovanni-3');
+      return js(`const d=await import('./js/dati.js'); return !document.querySelector('.invito') && document.querySelectorAll('.it').length===36 && !!d.italiano('mc') && !!d.italiano('gv')`);
+    });
+    await prova('dopo la riapertura si torna in Giovanni con tutti e due i testi', async () => {
+      await ricarica(); return js(`const d=await import('./js/dati.js'); return document.querySelector('#apri-indice').textContent==='Giovanni 3' && !!d.italiano('mc') && !!d.italiano('gv')`);
+    });
+    await prova('segnalibro in Giovanni, elenco e ritorno', async () => {
+      await premi('[data-v="5"] .it'); await tocca('[data-tipo=segnalibro]'); await js(`scrollTo(0,0)`); await attendi(400);
+      await tocca('#apri-segni'); const t = await foglio(); await chiudi(); return t.includes('Giovanni 3,5');
+    });
+    await prova('ricerca nei due Vangeli e riferimento', async () => {
+      await tocca('#apri-ricerca'); const a = await scrivi('λογος'); const b = await scrivi('Gv 8,12');
+      const libri = await js(`const c=document.querySelector('.campo'); c.value='ζωη'; c.dispatchEvent(new Event('input')); await new Promise(k=>setTimeout(k,800)); return [...new Set([...document.querySelectorAll('#esiti [data-c]')].map(x=>x.dataset.libro))].join()`);
+      await js(`(await import('./js/foglio.js')).chiudiFoglio()`); await attendi(450); // Esc, nel campo di ricerca, prima lo svuota
+      if (!(parseInt(a) > 40 && b.includes('Giovanni 8,12') && libri === 'mc,gv')) throw new Error([a, b, libri].join(' // ')); return true;
+    });
+    await prova('versetti di Giovanni assenti o incerti', async () => {
+      const r = []; for (const [c, v] of [[5, 4], [7, 53]]) {
+        await js(`const l=await import('./js/lettura.js'); await l.mostra(l.stato.libro, ${c}, {v:'${v}'})`); await tocca(`[data-numero="${v}"]`);
+        r.push(await js(`const e=document.querySelector('[data-v="${v}"]'); return [!!e.querySelector('.stato'), e.querySelectorAll('.parola').length].join()`)); await scatta(`32-gv-${c}-${v}`);
+      } if (r.join('|') !== 'true,27|true,7') throw new Error(r.join('|')); return true;
+    });
+    await prova('i rimandi da un Vangelo all’altro si aprono sul posto', async () => {
+      await js(`const l=await import('./js/lettura.js'); await l.mostra(l.stato.libro, 1, {v:'1', greco:true})`); await attendi(200);
+      await tocca('[data-v="1"] .parola', 1); await scatta('33-scheda-giovanni'); await tocca('#contenuto .rif'); await scatta('34-rimando-a-marco');
+      const ok = await finche(() => js(`return document.querySelector('.anteprima')?.innerText.length>30`)); await chiudi(); return ok;
+    });
+    await prova('note di Giovanni', async () => { await js(`scrollTo(0,0)`); await tocca('[data-episodio="0"]'); await tocca('.approfondisci'); await scatta('35-note-giovanni'); const t = await foglio(); await chiudi(); return t.includes('Lettura cattolica'); });
+  } else if (CAPITOLI[gruppo]) { // tutto il Vangelo nell'app vera: ogni parola e ogni episodio
+    const [idLibro, primo, ultimoCap] = CAPITOLI[gruppo];
+    await js(`const l=await import('./js/lettura.js'); await l.mostra(l.stato.libri.find(x=>x.id==='${idLibro}'), ${primo})`);
     let parole = 0, episodi = 0;
-    for (let c = 1; c <= 16; c++) await prova(`capitolo ${c}: ogni parola ha la sua scheda, ogni episodio la sua nota`, async () => {
+    for (let c = primo; c <= ultimoCap; c++) await prova(`${idLibro} ${c}: ogni parola ha la sua scheda, ogni episodio la sua nota`, async () => {
       const r = await js(`const l=await import('./js/lettura.js'), {chiudiFoglio}=await import('./js/foglio.js'); await l.mostra(l.stato.libro, ${c}); const k=document.querySelector('#contenuto'), male=[];
         document.querySelectorAll('[data-numero]').forEach(e=>e.click()); await new Promise(k=>setTimeout(k,150));
         const aspetta=async f=>{ for(let i=0;i<300&&!f();i++) await new Promise(k=>i<5?queueMicrotask(k):setTimeout(k,5)); return f(); };

@@ -20,11 +20,13 @@ const apri = (corpo, opzioni) => apriFoglio(contenitore(corpo), opzioni).firstEl
 export async function apriIndice() {
   const parti = await Promise.all(stato.libri.map(async l => {
     const titoli = await indice(l.id);
-    return `<h2>${l.nome}</h2><ul class="elenco indice">${l.versetti.map((_, i) => `
+    return `<h2 data-titolo="${l.id}">${l.nome}</h2><ul class="elenco indice">${l.versetti.map((_, i) => `
       <li><button type="button" data-libro="${l.id}" data-c="${i + 1}" ${l === stato.libro && i + 1 === stato.c ? 'aria-current="page"' : ''}>
         <span class="n">${i + 1}</span><span class="titoli">${(titoli[i + 1] ?? []).join(' · ')}</span></button></li>`).join('')}</ul>`;
   }));
-  const el = apri(parti.join(''), { alto: true, nome: 'Indice dei capitoli' });
+  const salti = `<nav class="libri" aria-label="Libri">${stato.libri.map(l => `<button type="button" data-salta="${l.id}">${l.nome}</button>`).join('')}</nav>`;
+  const el = apri(salti + parti.join(''), { alto: true, nome: 'Indice dei capitoli' });
+  alClic(el, '[data-salta]', b => el.querySelector(`[data-titolo="${b.dataset.salta}"]`).scrollIntoView({ behavior: 'smooth' }));
   alClic(el, '[data-c]', b => vai(b.dataset.libro, Number(b.dataset.c)));
   el.querySelector('[aria-current]')?.scrollIntoView({ block: 'center' });
 }
@@ -159,14 +161,14 @@ export function scegliFile(avviso) {
       mantieni(disegna);
       ricorda();
       di(r.segni ? (r.segni === 1 ? 'Ripreso un segno.' : `Ripresi ${r.segni} segni.`)
-        : `Importati ${r.capitoli} capitoli, ${r.versetti} versetti. Il testo resta su questo dispositivo${r.protetto ? ', in uno spazio protetto' : ''}.`);
+        : `${r.nome}: importati ${r.capitoli} capitoli, ${r.versetti} versetti. Il testo resta su questo dispositivo${r.protetto ? ', in uno spazio protetto' : ''}.`);
     } catch (e) { di(e.message); }
   });
   campo.click();
 }
 
 export const invito = () => `<div class="invito">
-  <p>Manca ancora il testo italiano. ${installata() ? 'Importa il file preparato sul computer: resterà solo su questo iPhone e si leggerà anche senza rete.'
+  <p>Manca ancora il testo italiano di ${stato.libro.nome}. ${installata() ? 'Importa il file preparato sul computer: resterà solo su questo iPhone e si leggerà anche senza rete.'
     : 'Prima aggiungi l’app alla schermata Home, poi aprila da lì e importa il file: Safari e l’app installata non condividono i dati.'}</p>
   <p>Intanto si possono già leggere il greco, toccando ogni parola, e le note accanto ai titoli.</p>
   <button type="button" class="azione" data-importa-testo>Importa testo</button><p class="muto avviso" role="status"></p></div>`;

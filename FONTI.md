@@ -8,7 +8,8 @@ Per ogni capitolo: che cosa è stato aperto e letto, e per quale affermazione. C
 |---|---|---|
 | Testo greco | [SBL Greek New Testament](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
 | Lemmi e analisi | [MorphGNT](https://github.com/morphgnt/sblgnt) 6.12 | CC BY-SA 3.0 |
-| 7,16; 9,44.46; 11,26; 15,28 | [Robinson-Pierpont](https://github.com/byztxt/byzantine-majority-text) | pubblico dominio (CC0) |
+| Mc 7,16; 9,44.46; 11,26; 15,28; Gv 5,4 | [Robinson-Pierpont](https://github.com/byztxt/byzantine-majority-text) | pubblico dominio (CC0) |
+| Gv 7,53–8,11 | [Westcott-Hort](https://github.com/byztxt/greektext-westcott-hort), con lemmi confrontati su [Nestle 1904](https://github.com/biblicalhumanities/Nestle1904) | pubblico dominio |
 | Lemmi della Settanta | [Open Scriptures](https://github.com/openscriptures/GreekResources), `LxxLemmas` | CC BY 4.0 |
 | Numero dei versetti ebraici (solo per i controlli) | [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb) | CC BY 4.0 |
 | Carattere | [EB Garamond](https://github.com/google/fonts/tree/main/ofl/ebgaramond) | SIL OFL 1.1 |
@@ -585,7 +586,7 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 **Storia e studi**
 - [Anna](https://en.wikipedia.org/wiki/Annas): date, figli e genero.
 - [Ponzio Pilato](https://en.wikipedia.org/wiki/Pontius_Pilate): date e giudizio degli autori ebraici.
-- [Sinedrio](https://en.wikipedia.org/wiki/Sanhedrin): i quarant’anni prima della distruzione del tempio.
+- Talmud babilonese, [*Sanhedrin* 41a](https://www.sefaria.org/Sanhedrin.41a): i quarant’anni prima della distruzione del tempio.
 
 ## Giovanni 19
 
@@ -637,5 +638,4 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 - *Catechismo*: 448, 553, 645, 881, 1429.
 
 **Storia e studi**
-- [Pesca miracolosa](https://en.wikipedia.org/wiki/Miraculous_catch_of_fish): Girolamo e il numero 153.
 - [Atti di Pietro](https://en.wikipedia.org/wiki/Acts_of_Peter): la croce capovolta.

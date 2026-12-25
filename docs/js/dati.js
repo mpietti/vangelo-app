@@ -81,7 +81,7 @@ export async function importaTesto(file) {
   }
   await con('testi', 'readwrite', s => s.put(d));
   testi.set(d.libro, prepara(d));
-  return { capitoli: libro.versetti.length, versetti, protetto: await proteggi() };
+  return { nome: libro.nome, capitoli: libro.versetti.length, versetti, protetto: await proteggi() };
 }
 
 export async function proteggi() {
