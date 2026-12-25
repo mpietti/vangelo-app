@@ -1,0 +1,22 @@
+// Episodi del capitolo 5
+
+## 1-20 L’uomo dei sepolcri
+breve: Appena sbarcato in terra pagana Gesù incontra un uomo che vive tra le tombe e che nessuna catena ferma. Dentro ha una «Legione». Quando torna in sé è seduto, vestito, lucido: e la gente ha più paura adesso di prima. Chiedono a Gesù di andarsene, e lui lascia lì un solo testimone, l’uomo guarito.
+storia: Gerasa, oggi Jerash in Giordania, dista dal lago più di cinquanta chilometri, e nessun dirupo vicino alla città dà sull’acqua. Già gli antichi copisti se ne accorsero: altri manoscritti scrivono Gadara o Gergesa. La Decapoli era un gruppo di città di cultura greca, in gran parte a est del Giordano, dove allevare maiali era normale.
+La legione era il reparto base dell’esercito romano. La Decima legione, che assediò Gerusalemme, aveva fra i suoi emblemi un cinghiale.
+ebraico: Tutto qui è impuro per la Legge: la terra pagana, i sepolcri ({Nm 19,16|μνῆμα}), i maiali ({Lv 11,7}), lo spirito. {Is 65,4|μνῆμα} parla di gente che abita nei sepolcri e mangia carne di maiale. I demoni che affogano in mare con il loro branco ricordano l’esercito del faraone ({Es 14,28}).
+aperte: Alcuni leggono il racconto anche in chiave politica: la Legione che occupa un uomo e una terra, e che finisce in mare con i maiali, farebbe pensare a Roma. È una lettura moderna suggestiva; Marco non la rende esplicita.
+La morte di duemila animali ha sempre messo a disagio. Il testo non se ne occupa: gli interessa mostrare quanto fosse distruttiva la forza che teneva quell’uomo.
+cattolica: Per il Catechismo gli esorcismi di Gesù anticipano la sua vittoria sul «principe di questo mondo» (CCC 550). L’uomo guarito vorrebbe seguirlo e riceve un’altra chiamata: tornare a casa e raccontare. È il primo annuncio in terra pagana.
+paralleli: {Mt 8,28-34}; {Lc 8,26-39}.
+at: {Is 65,4}; {Es 14,28}; {Sal 65,8}.
+
+## 21-43 Due figlie
+breve: Un capo di sinagoga supplica Gesù per la figlia che muore, ma lungo la strada una donna malata da dodici anni lo ferma toccandogli il mantello. Il ritardo sembra fatale: arriva la notizia che la bambina è morta. Marco intreccia i due racconti perché si illuminino. In entrambi una «figlia» torna alla vita, e in entrambi conta la fede di chi si getta ai piedi di Gesù.
+storia: Il capo della sinagoga ne curava l’edificio e l’ordine della preghiera: era una persona stimata. Per i funerali era consuetudine chiamare persone che piangevano ad alta voce, e la sepoltura avveniva di solito lo stesso giorno. Per questo il chiasso comincia subito.
+ebraico: Una perdita di sangue prolungata rendeva la donna impura, e con lei chi la toccava ({Lv 15,25-27|ῥύσις}): da dodici anni viveva separata. Anche toccare un morto rendeva impuri ({Nm 19,11}). Due volte, dunque, il contatto dovrebbe contaminare Gesù, e accade l’opposto. Elia ed Eliseo avevano ridato vita a dei bambini, ma dopo una lunga preghiera ({1Re 17,21-22}; {2Re 4,33-35}).
+aperte: «Non è morta, ma dorme»: qualcuno ha pensato a una morte apparente. I presenti però ridono perché sanno che è morta, e in tutto il Nuovo Testamento «dormire» può essere un modo di parlare della morte guardando alla risurrezione ({1Ts 4,14}).
+Anche il segreto imposto alla fine è difficile da capire, con il funerale già cominciato. Per molti è un tratto dell’evangelista: il senso di quel gesto si capirà solo dopo Pasqua.
+cattolica: Il Catechismo vede nella «forza» uscita da Gesù un’immagine dei sacramenti, forze che escono dal corpo di Cristo sempre vivo (CCC 1116). Ricorda Giairo e la donna come due modi di pregare, uno a parole e uno in silenzio (CCC 2616). La bambina torna alla vita di prima: è un segno della risurrezione di Gesù, che però sarà di un altro ordine (CCC 994).
+paralleli: {Mt 9,18-26}; {Lc 8,40-56}.
+at: {Lv 15,25-27}; {1Re 17,17-24}; {2Re 4,18-37}.

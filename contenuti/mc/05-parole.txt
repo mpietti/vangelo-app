@@ -1,0 +1,858 @@
+// Schede delle parole, capitolo 5
+
+## 1
+Καὶ = e
+ἦλθον = vennero, giunsero
+εἰς = a
+τὸ = l’
+πέραν = altra riva
+τῆς = del
+θαλάσσης = mare, il lago
+εἰς = in
+τὴν = la
+χώραν = regione
+τῶν = dei
+Γερασηνῶν = Geraseni
+  ? In quale luogo?
+  - Gerasa: così i manoscritti più antichi. Era una città importante, ma lontana dal lago: Marco indicherebbe una regione, in modo approssimativo.
+  - Gergesa: così altri manoscritti. È un villaggio sulla riva, con un pendio ripido; la lettura si diffuse forse perché risolve il problema.
+  - Gadara: più vicina di Gerasa, è il nome che dà {Mt 8,28}.
+  ~ Nulla per il racconto. La difficoltà geografica fa pensare che «Geraseni» sia la lettura di partenza, poi corretta.
+  > Traduce «Gerasèni».
+
+## 2
+καὶ = e
+ἐξελθόντος = uscito; genitivo assoluto
+αὐτοῦ = lui
+ἐκ = da
+τοῦ = la
+πλοίου = barca
+εὐθὺς = subito
+ὑπήντησεν = venne incontro
+αὐτῷ = a lui
+ἐκ = da
+τῶν = i
+μνημείων = sepolcri; spesso grotte scavate nella roccia, che offrivano riparo
+  + Il Vangelo finirà davanti a un altro sepolcro: {Mc 16,2|μνημεῖον}.
+ἄνθρωπος = un uomo
+ἐν = con, in potere di
+πνεύματι = uno spirito
+ἀκαθάρτῳ = impuro
+  + Il primo incontro in terra pagana ripete il primo in sinagoga: {Mc 1,23|ἀκάθαρτος}.
+
+## 3
+ὃς = il quale
+τὴν = la
+κατοίκησιν = dimora
+εἶχεν = aveva
+ἐν = in
+τοῖς = i
+μνήμασιν = sepolcri
+  + In {Is 65,4|μνῆμα} dormire nei sepolcri è il segno di un popolo che ha voltato le spalle a Dio. Quest’uomo abita già fra i morti.
+καὶ = e
+οὐδὲ = neppure
+ἁλύσει = con una catena
+οὐκέτι = più
+οὐδεὶς = nessuno
+  + Tre negazioni di fila: in greco si rafforzano.
+ἐδύνατο = poteva
+αὐτὸν = lui
+δῆσαι = legare
+  + Vedi {Mc 3,27|δέω}: per vincere il forte bisogna legarlo. Nessuno c’è riuscito, finché non arriva Gesù.
+
+## 4
+διὰ = per
+τὸ = il; sostantiva gli infiniti seguenti
+αὐτὸν = lui; soggetto dell’infinito
+πολλάκις = molte volte
+πέδαις = con ceppi ai piedi
+καὶ = e
+ἁλύσεσι = catene
+δεδέσθαι = essere stato legato
+καὶ = e
+διεσπάσθαι = essere state spezzate
+ὑπ’ = da
+αὐτοῦ = lui
+τὰς = le
+ἁλύσεις = catene
+καὶ = e
+τὰς = i
+πέδας = ceppi
+συντετρῖφθαι = essere stati frantumati
+καὶ = e
+οὐδεὶς = nessuno
+ἴσχυεν = era abbastanza forte da, riusciva a
+  + Dalla stessa radice di ἰσχυρός, «forte»: {Mc 1,7|ἰσχυρός}; {Mc 3,27|ἰσχυρός}.
+αὐτὸν = lui
+δαμάσαι = domare; verbo che si usa per gli animali
+
+## 5
+καὶ = e
+διὰ = per
+παντὸς = tutto il tempo; διὰ παντός vale «di continuo»
+νυκτὸς = di notte
+καὶ = e
+ἡμέρας = di giorno
+ἐν = fra
+τοῖς = i
+μνήμασιν = sepolcri
+καὶ = e
+ἐν = su
+τοῖς = i
+ὄρεσιν = monti
+ἦν = era; con i participi forma un imperfetto perifrastico
+κράζων = gridando
+καὶ = e
+κατακόπτων = percuotendo, ferendo
+  + I profeti di Baal si tagliavano per farsi ascoltare dal loro dio ({1Re 18,28}). Lo spirito rivolge contro l’uomo la forza che gli dà.
+ἑαυτὸν = se stesso
+λίθοις = con pietre
+
+## 6
+καὶ = e
+ἰδὼν = vedendo
+τὸν = -
+Ἰησοῦν = Gesù
+ἀπὸ = da
+μακρόθεν = lontano
+ἔδραμεν = corse
+καὶ = e
+προσεκύνησεν = si prostrò davanti a
+  + In Marco il verbo torna una volta sola, per lo scherno dei soldati: {Mc 15,19|προσκυνέω}. Anche quello sarà un omaggio falso che dice il vero.
+αὐτόν = lui
+
+## 7
+καὶ = e
+κράξας = gridando
+φωνῇ = con voce
+μεγάλῃ = grande, forte
+λέγει = dice
+Τί = che cosa
+  + «Che cosa a me e a te?»: la stessa espressione di {Mc 1,24|τίς}, con lo stesso senso di difesa.
+ἐμοὶ = a me
+καὶ = e
+σοί = a te
+Ἰησοῦ = Gesù
+υἱὲ = figlio
+τοῦ = del
+θεοῦ = Dio
+τοῦ = quello
+ὑψίστου = altissimo
+  + È il nome con cui, nella Bibbia, spesso i non ebrei parlano del Dio d’Israele: Melchisedek in {Gen 14,18|ὕψιστος}, Nabucodonosor in {Dn 3,93|ὕψιστος}.
+ὁρκίζω = scongiuro
+  + È il linguaggio degli esorcisti: qui a usarlo, per difendersi, è il demonio. Vedi {At 19,13|ὁρκίζω}.
+σε = te
+τὸν = -
+θεόν = per Dio; accusativo di ciò su cui si giura
+μή = non
+με = me
+βασανίσῃς = tormentare
+  + In {Mt 8,29|βασανίζω} si aggiunge «prima del tempo»: gli spiriti sanno che il loro potere ha una fine.
+
+## 8
+ἔλεγεν = diceva; l’imperfetto fa pensare che l’ordine fosse già stato dato
+γὰρ = infatti
+αὐτῷ = a lui
+Ἔξελθε = esci
+τὸ = -
+πνεῦμα = spirito; nominativo con valore di vocativo
+τὸ = quello
+ἀκάθαρτον = impuro
+ἐκ = da
+τοῦ = l’
+ἀνθρώπου = uomo
+
+## 9
+καὶ = e
+ἐπηρώτα = chiedeva
+αὐτόν = a lui
+Τί = quale
+ὄνομά = nome
+  + Conoscere il nome, nel mondo antico, dava potere su qualcuno. Giacobbe lo chiede al suo avversario notturno in {Gen 32,30|ὄνομα} e non lo ottiene.
+σοι = a te: «qual è il tuo nome?»
+καὶ = e
+λέγει = dice
+αὐτῷ = a lui
+Λεγιὼν = Legione
+  + Parola latina: un reparto di alcune migliaia di uomini. L’uomo non ha più un nome suo, ne ha uno di forza occupante. In {Mt 26,53|λεγιών} Gesù parlerà di legioni di angeli.
+ὄνομά = nome
+μοι = a me
+ὅτι = perché
+πολλοί = molti
+ἐσμεν = siamo
+  + Il soggetto passa di continuo dal singolare al plurale: non si sa più chi parla.
+
+## 10
+καὶ = e
+παρεκάλει = supplicava
+  + È il verbo che regge il racconto: supplicano gli spiriti ({Mc 5,12|παρακαλέω}), la gente del posto ({Mc 5,17|παρακαλέω}), l’uomo guarito ({Mc 5,18|παρακαλέω}). Solo a quest’ultimo Gesù dice di no.
+αὐτὸν = lui
+πολλὰ = molto, con insistenza
+ἵνα = di
+μὴ = non
+αὐτὰ = loro, gli spiriti
+ἀποστείλῃ = mandare
+ἔξω = fuori da
+τῆς = la
+χώρας = regione
+
+## 11
+ἦν = c’era
+δὲ = ora
+ἐκεῖ = là
+πρὸς = presso
+τῷ = il
+ὄρει = monte
+ἀγέλη = un branco
+χοίρων = di maiali
+  + Animali impuri per la Legge ({Lv 11,7}; {Dt 14,8}): dicono da soli che siamo fra i pagani.
+μεγάλη = grande
+βοσκομένη = che pascolava
+
+## 12
+καὶ = e
+παρεκάλεσαν = supplicarono
+αὐτὸν = lui
+λέγοντες = dicendo
+Πέμψον = manda
+ἡμᾶς = noi
+εἰς = in
+τοὺς = i
+χοίρους = maiali
+ἵνα = affinché
+εἰς = in
+αὐτοὺς = loro
+εἰσέλθωμεν = entriamo
+
+## 13
+καὶ = e
+ἐπέτρεψεν = permise
+αὐτοῖς = a loro
+καὶ = e
+ἐξελθόντα = usciti
+τὰ = gli
+πνεύματα = spiriti
+τὰ = quelli
+ἀκάθαρτα = impuri
+εἰσῆλθον = entrarono
+εἰς = in
+τοὺς = i
+χοίρους = maiali
+καὶ = e
+ὥρμησεν = si precipitò
+ἡ = il
+ἀγέλη = branco
+κατὰ = giù da
+τοῦ = il
+κρημνοῦ = dirupo
+εἰς = in
+τὴν = il
+θάλασσαν = mare
+ὡς = circa
+δισχίλιοι = duemila
+  + Numero enorme, che dà solo Marco: serve a misurare quanto pesava sull’uomo ciò che lo abitava.
+καὶ = e
+ἐπνίγοντο = affogavano
+ἐν = in
+τῇ = il
+θαλάσσῃ = mare
+  + Nel canto di Mosè i carri del faraone sono gettati in mare: {Es 15,4|θάλασσα}.
+
+## 14
+Καὶ = e
+οἱ = quelli
+βόσκοντες = che li pascolavano
+αὐτοὺς = loro
+ἔφυγον = fuggirono
+καὶ = e
+ἀπήγγειλαν = portarono la notizia
+εἰς = in
+τὴν = la
+πόλιν = città
+καὶ = e
+εἰς = in
+τοὺς = le
+ἀγρούς = campagne
+καὶ = e
+ἦλθον = vennero
+ἰδεῖν = a vedere
+τί = che cosa
+ἐστιν = è
+τὸ = ciò
+γεγονός = che è accaduto
+
+## 15
+καὶ = e
+ἔρχονται = vengono
+πρὸς = da
+τὸν = -
+Ἰησοῦν = Gesù
+καὶ = e
+θεωροῦσιν = osservano, contemplano
+τὸν = l’
+δαιμονιζόμενον = indemoniato
+καθήμενον = seduto
+  + Seduto come i discepoli ({Mc 3,34|κάθημαι}): prima correva fra le tombe.
+ἱματισμένον = vestito
+καὶ = e
+σωφρονοῦντα = sano di mente
+  + Tre participi, tre cose ritrovate: la calma, la dignità, la ragione.
+τὸν = quello
+ἐσχηκότα = che aveva avuto; perfetto di ἔχω
+τὸν = la
+λεγιῶνα = legione
+καὶ = e
+ἐφοβήθησαν = ebbero paura
+  + Come i discepoli dopo la tempesta ({Mc 4,41|φοβέομαι}). Ma quelli restano con lui, questi lo mandano via.
+
+## 16
+καὶ = e
+διηγήσαντο = raccontarono
+αὐτοῖς = a loro
+οἱ = quelli
+ἰδόντες = che avevano visto
+πῶς = come
+ἐγένετο = era accaduto
+τῷ = all’
+δαιμονιζομένῳ = indemoniato
+καὶ = e
+περὶ = riguardo a
+τῶν = i
+χοίρων = maiali
+
+## 17
+καὶ = e
+ἤρξαντο = cominciarono
+παρακαλεῖν = a pregare
+αὐτὸν = lui
+ἀπελθεῖν = di andarsene
+ἀπὸ = da
+τῶν = i
+ὁρίων = territori, confini
+αὐτῶν = loro
+
+## 18
+καὶ = e
+ἐμβαίνοντος = mentre saliva; genitivo assoluto
+αὐτοῦ = lui
+εἰς = su
+τὸ = la
+πλοῖον = barca
+παρεκάλει = supplicava
+αὐτὸν = lui
+ὁ = quello
+δαιμονισθεὶς = che era stato indemoniato; aoristo: ora non lo è più
+ἵνα = di
+μετ’ = con
+  + «Essere con lui» è ciò per cui sono stati scelti i Dodici: {Mc 3,14|μετά}.
+αὐτοῦ = lui
+ᾖ = essere, restare
+
+## 19
+καὶ = e
+οὐκ = non
+ἀφῆκεν = permise
+αὐτόν = a lui
+ἀλλὰ = ma
+λέγει = dice
+αὐτῷ = a lui
+Ὕπαγε = va’
+εἰς = in
+τὸν = la
+οἶκόν = casa
+σου = tua
+πρὸς = da
+τοὺς = i
+σούς = tuoi
+καὶ = e
+ἀπάγγειλον = annuncia, riferisci
+  + Al lebbroso ({Mc 1,44}) e a Giairo ({Mc 5,43}) Gesù chiede silenzio; qui, in terra pagana, chiede di parlare.
+αὐτοῖς = a loro
+ὅσα = quanto
+ὁ = il
+κύριός = Signore
+  + Gesù intende Dio, come nella LXX. Ma al versetto 20 l’uomo annuncia ciò che ha fatto «Gesù»: il lettore è invitato ad avvicinare i due nomi.
+σοι = per te
+πεποίηκεν = ha fatto; perfetto, l’effetto rimane
+καὶ = e
+ἠλέησέν = ha avuto misericordia di
+  + È la parola con cui lo invocherà Bartimeo: {Mc 10,47|ἐλεάω}.
+σε = te
+
+## 20
+καὶ = e
+ἀπῆλθεν = se ne andò
+καὶ = e
+ἤρξατο = cominciò
+κηρύσσειν = a proclamare
+  + Il verbo dei predicatori ({Mc 3,14|κηρύσσω}): un pagano, poco prima incatenato, arriva dove i Dodici non sono ancora stati mandati.
+ἐν = in
+τῇ = la
+Δεκαπόλει = Decapoli
+  + Quando Gesù vi tornerà, in {Mc 7,31|Δεκάπολις}, troverà gente che già lo conosce.
+ὅσα = quanto
+ἐποίησεν = aveva fatto
+αὐτῷ = per lui
+ὁ = -
+Ἰησοῦς = Gesù
+καὶ = e
+πάντες = tutti
+ἐθαύμαζον = si meravigliavano
+
+## 21
+Καὶ = e
+διαπεράσαντος = passato all’altra riva; genitivo assoluto
+τοῦ = -
+Ἰησοῦ = Gesù
+ἐν = in
+τῷ = la
+πλοίῳ = barca
+πάλιν = di nuovo
+εἰς = verso
+τὸ = l’
+πέραν = altra riva, quella di partenza
+συνήχθη = si radunò
+ὄχλος = una folla
+πολὺς = grande
+ἐπ’ = intorno a
+αὐτόν = lui
+καὶ = e
+ἦν = era
+παρὰ = lungo
+τὴν = il
+θάλασσαν = mare
+
+## 22
+καὶ = e
+ἔρχεται = viene
+εἷς = uno
+τῶν = dei
+ἀρχισυναγώγων = capi della sinagoga
+  + Dopo {Mc 3,6} la sinagoga sembrava ostile a Gesù. Marco mostra che non tutti lì gli erano contro.
+ὀνόματι = di nome
+Ἰάϊρος = Giairo
+  + Fra chi chiede un miracolo solo Giairo e Bartimeo hanno un nome in Marco.
+καὶ = e
+ἰδὼν = vedendo
+αὐτὸν = lui
+πίπτει = cade, si getta
+πρὸς = a
+τοὺς = i
+πόδας = piedi
+αὐτοῦ = suoi
+
+## 23
+καὶ = e
+παρακαλεῖ = supplica
+αὐτὸν = lui
+πολλὰ = molto
+λέγων = dicendo
+ὅτι = che; introduce il discorso diretto
+Τὸ = la
+θυγάτριόν = figlioletta
+μου = mia
+ἐσχάτως = all’estremo
+ἔχει = sta: «è in fin di vita»
+ἵνα = -; introduce un desiderio: «che tu venga»
+ἐλθὼν = venendo
+ἐπιθῇς = imponga
+  + Imporre le mani è un gesto di benedizione ({Gen 48,14}) che nei Vangeli diventa gesto di guarigione: {Mc 6,5|ἐπιτίθημι}; {Mc 8,23|ἐπιτίθημι}.
+τὰς = le
+χεῖρας = mani
+αὐτῇ = a lei
+ἵνα = affinché
+σωθῇ = sia salvata, guarisca
+  + È lo stesso verbo che dirà la donna al versetto 28 e Gesù al 34: per il lettore, molto più di «guarire».
+καὶ = e
+ζήσῃ = viva
+
+## 24
+καὶ = e
+ἀπῆλθεν = andò
+μετ’ = con
+αὐτοῦ = lui
+Καὶ = e
+ἠκολούθει = seguiva
+αὐτῷ = lui
+ὄχλος = una folla
+πολύς = grande
+καὶ = e
+συνέθλιβον = premevano da ogni parte
+αὐτόν = lui
+
+## 25
+καὶ = e
+γυνὴ = una donna
+  + La frase resta sospesa per tre versetti, con sette participi, prima che arrivi il verbo: «toccò». L’attesa della donna passa nella sintassi.
+οὖσα = che era
+ἐν = in, con
+ῥύσει = una perdita
+  + Il termine del Levitico: {Lv 15,25|ῥύσις}. Più che la malattia pesava l’esclusione.
+αἵματος = di sangue
+δώδεκα = dodici
+  + Come gli anni della bambina ({Mc 5,42|δώδεκα}): una cominciava a vivere quando l’altra cominciava a morire.
+ἔτη = anni
+
+## 26
+καὶ = e
+πολλὰ = molto
+παθοῦσα = avendo sofferto
+  + È il verbo della Passione: {Mc 8,31|πάσχω}; {Mc 9,12|πάσχω}.
+ὑπὸ = da
+πολλῶν = molti
+ἰατρῶν = medici
+  + In {2Cr 16,12|ἰατρός} il re Asa è rimproverato perché cerca i medici e non il Signore; in {Sir 38,1-2} il medico è invece un dono di Dio. Luca, che la tradizione dice medico, addolcisce la frase ({Lc 8,43}).
+καὶ = e
+δαπανήσασα = avendo speso
+τὰ = i
+παρ’ = da parte di
+αὐτῆς = lei: «i suoi averi»
+πάντα = tutti
+καὶ = e
+μηδὲν = nulla
+ὠφεληθεῖσα = avendo ricavato vantaggio
+ἀλλὰ = ma
+μᾶλλον = piuttosto
+εἰς = verso
+τὸ = il
+χεῖρον = peggio
+ἐλθοῦσα = essendo andata
+
+## 27
+ἀκούσασα = avendo sentito parlare
+περὶ = di
+τοῦ = -
+Ἰησοῦ = Gesù
+ἐλθοῦσα = venuta
+ἐν = tra
+τῷ = la
+ὄχλῳ = folla
+ὄπισθεν = da dietro
+ἥψατο = toccò
+  + Il lebbroso è toccato ({Mc 1,41|ἅπτω}), qui è l’impura a toccare: secondo {Lv 15,27|ἅπτω} il contatto trasmette impurità.
+τοῦ = il
+ἱματίου = mantello
+αὐτοῦ = suo
+
+## 28
+ἔλεγεν = diceva, fra sé
+γὰρ = infatti
+ὅτι = che; introduce il discorso diretto
+Ἐὰν = se
+ἅψωμαι = riesco a toccare
+κἂν = anche solo
+τῶν = le
+ἱματίων = vesti
+αὐτοῦ = sue
+σωθήσομαι = sarò salvata
+  + Pensa alla guarigione, e usa una parola che dice di più.
+
+## 29
+καὶ = e
+εὐθὺς = subito
+ἐξηράνθη = si seccò
+ἡ = la
+πηγὴ = fonte
+  + «Fonte di sangue» viene da {Lv 12,7|πηγή}.
+τοῦ = del
+αἵματος = sangue
+αὐτῆς = suo
+καὶ = e
+ἔγνω = conobbe, sentì
+τῷ = nel
+σώματι = corpo
+ὅτι = che
+ἴαται = è guarita; perfetto, una condizione nuova
+  + È il verbo di {Is 53,5|ἰάομαι}: «per le sue piaghe siamo stati guariti».
+ἀπὸ = da
+τῆς = il
+μάστιγος = male, flagello
+
+## 30
+καὶ = e
+εὐθὺς = subito
+ὁ = -
+Ἰησοῦς = Gesù
+ἐπιγνοὺς = accortosi, avendo sentito
+ἐν = in
+ἑαυτῷ = se stesso
+τὴν = la
+ἐξ = da
+αὐτοῦ = lui
+δύναμιν = forza, potenza
+  + In {Mc 14,62|δύναμις} «la Potenza» è un nome di Dio. Qui esce da Gesù senza che lui lo decida, eppure lui lo sa.
+ἐξελθοῦσαν = uscita
+ἐπιστραφεὶς = voltatosi
+ἐν = tra
+τῷ = la
+ὄχλῳ = folla
+ἔλεγεν = diceva
+Τίς = chi
+μου = mie
+ἥψατο = ha toccato
+τῶν = le
+ἱματίων = vesti
+
+## 31
+καὶ = e
+ἔλεγον = dicevano
+αὐτῷ = a lui
+οἱ = i
+μαθηταὶ = discepoli
+αὐτοῦ = suoi
+Βλέπεις = vedi
+τὸν = la
+ὄχλον = folla
+συνθλίβοντά = che preme
+σε = te
+καὶ = e
+λέγεις = dici
+Τίς = chi
+μου = me
+ἥψατο = ha toccato
+  + Tutti lo urtano, una sola lo tocca. I discepoli non colgono la differenza.
+
+## 32
+καὶ = e
+περιεβλέπετο = guardava intorno
+ἰδεῖν = per vedere
+τὴν = quella
+τοῦτο = questo
+ποιήσασαν = che aveva fatto; il femminile lascia capire che Gesù sa già che è una donna, o è il narratore ad anticiparlo
+
+## 33
+ἡ = la
+δὲ = allora
+γυνὴ = donna
+φοβηθεῖσα = impaurita
+καὶ = e
+τρέμουσα = tremante
+  + Timore e tremore insieme sono, nella Bibbia, la reazione a Dio che agisce: {Es 15,16|φόβος}; {Fil 2,12|φόβος}.
+εἰδυῖα = sapendo
+ὃ = ciò che
+γέγονεν = è accaduto
+αὐτῇ = a lei
+ἦλθεν = venne
+καὶ = e
+προσέπεσεν = si gettò davanti
+αὐτῷ = a lui
+καὶ = e
+εἶπεν = disse
+αὐτῷ = a lui
+πᾶσαν = tutta
+τὴν = la
+ἀλήθειαν = verità
+
+## 34
+ὁ = egli
+δὲ = ma
+εἶπεν = disse
+αὐτῇ = a lei
+Θυγάτηρ = figlia
+  + Unica donna che Gesù chiama così nei Vangeli. Giairo supplica per sua «figlia», e intanto un’altra figlia viene riconosciuta.
+ἡ = la
+πίστις = fede
+  + La stessa frase è detta a Bartimeo: {Mc 10,52|πίστις}.
+σου = tua
+σέσωκέν = ha salvato; perfetto, una salvezza che resta
+σε = te
+ὕπαγε = va’
+εἰς = in
+εἰρήνην = pace
+  + È il congedo biblico di Eli ad Anna, che piangeva nel santuario: {1Sam 1,17|εἰρήνη}.
+καὶ = e
+ἴσθι = sii; imperativo di εἰμί
+ὑγιὴς = sana
+ἀπὸ = da
+τῆς = il
+μάστιγός = male
+σου = tuo
+
+## 35
+Ἔτι = ancora
+αὐτοῦ = lui
+λαλοῦντος = mentre parlava; genitivo assoluto
+ἔρχονται = vengono
+ἀπὸ = da casa di
+τοῦ = il
+ἀρχισυναγώγου = capo della sinagoga
+λέγοντες = dicendo
+ὅτι = che; introduce il discorso diretto
+Ἡ = la
+θυγάτηρ = figlia
+  + Ripete la parola appena detta alla donna: una figlia è salva, l’altra è morta.
+σου = tua
+ἀπέθανεν = è morta
+τί = perché
+ἔτι = ancora
+σκύλλεις = disturbi
+τὸν = il
+διδάσκαλον = maestro
+
+## 36
+ὁ = -
+δὲ = ma
+Ἰησοῦς = Gesù
+παρακούσας = avendo sentito; oppure «ignorando»
+  ? «Avendo udito» o «senza badare»?
+  - «Avendo udito per caso»: coglie parole non rivolte a lui.
+  - «Ignorando»: non dà loro ascolto. È il senso più comune, anche nella LXX ({Est 3,3|παρακούω}) e in {Mt 18,17|παρακούω}.
+  ~ Nel secondo caso il gesto è più netto: davanti alla notizia della morte Gesù va avanti come se non avesse l’ultima parola.
+  > Segue la prima lettura.
+τὸν = la
+λόγον = parola
+λαλούμενον = detta
+λέγει = dice
+τῷ = al
+ἀρχισυναγώγῳ = capo della sinagoga
+Μὴ = non
+φοβοῦ = temere; presente: «smetti di temere»
+  + È la parola di Dio e degli angeli a chi sta per vedere un’opera sua: {Gen 15,1|φοβέομαι}; {Is 41,10|φοβέομαι}.
+μόνον = soltanto
+πίστευε = continua a credere; presente
+  + La donna ha appena mostrato che cosa vuol dire.
+
+## 37
+καὶ = e
+οὐκ = non
+ἀφῆκεν = permise
+οὐδένα = a nessuno
+μετ’ = con
+αὐτοῦ = lui
+συνακολουθῆσαι = di seguirlo
+εἰ = se
+μὴ = non
+τὸν = -
+Πέτρον = Pietro
+καὶ = e
+Ἰάκωβον = Giacomo
+καὶ = e
+Ἰωάννην = Giovanni
+  + Gli stessi tre saranno sul monte della trasfigurazione ({Mc 9,2|Ἰωάννης}) e al Getsèmani ({Mc 14,33|Ἰωάννης}): chi vede la vita vincere la morte dovrà reggere anche l’angoscia.
+τὸν = il
+ἀδελφὸν = fratello
+Ἰακώβου = di Giacomo
+
+## 38
+καὶ = e
+ἔρχονται = vengono, giungono
+εἰς = in
+τὸν = la
+οἶκον = casa
+τοῦ = del
+ἀρχισυναγώγου = capo della sinagoga
+καὶ = e
+θεωρεῖ = vede
+θόρυβον = trambusto
+καὶ = e
+κλαίοντας = gente che piangeva
+καὶ = e
+ἀλαλάζοντας = urlava
+  + In {Ger 9,16-17} si mandano a chiamare le lamentatrici, donne esperte nel pianto funebre.
+πολλά = molto
+
+## 39
+καὶ = e
+εἰσελθὼν = entrato
+λέγει = dice
+αὐτοῖς = a loro
+Τί = perché
+θορυβεῖσθε = siete agitati
+καὶ = e
+κλαίετε = piangete
+τὸ = la
+παιδίον = bambina
+οὐκ = non
+ἀπέθανεν = è morta
+ἀλλὰ = ma
+καθεύδει = dorme
+  + In {Dn 12,2|καθεύδω} i morti «dormono nella polvere» e si risveglieranno. Gesù guarda la bambina con gli occhi di chi sa che la sveglierà.
+
+## 40
+καὶ = e
+κατεγέλων = deridevano
+αὐτοῦ = lui
+αὐτὸς = lui
+δὲ = ma
+ἐκβαλὼν = cacciati fuori
+  + È il verbo degli esorcismi. Il chiasso della morte viene mandato via come uno spirito.
+πάντας = tutti
+παραλαμβάνει = prende con sé
+τὸν = il
+πατέρα = padre
+τοῦ = della
+παιδίου = bambina
+καὶ = e
+τὴν = la
+μητέρα = madre
+καὶ = e
+τοὺς = quelli
+μετ’ = con
+αὐτοῦ = lui
+καὶ = e
+εἰσπορεύεται = entra
+ὅπου = dove
+ἦν = era
+τὸ = la
+παιδίον = bambina
+
+## 41
+καὶ = e
+κρατήσας = afferrata
+  + Come con la suocera di Simone: la prende per mano e la fa alzare ({Mc 1,31|κρατέω}).
+τῆς = la
+χειρὸς = mano
+τοῦ = della
+παιδίου = bambina
+λέγει = dice
+αὐτῇ = a lei
+Ταλιθα = fanciulla; in aramaico
+  + Marco conserva alcune parole nella lingua di Gesù: {Mc 7,34|εφφαθα}; {Mc 14,36|αββα}; {Mc 15,34}. Sono i momenti che chi c’era non dimenticò.
+κουμ = alzati; molti manoscritti hanno *koum(i)*, la forma femminile più corretta
+ὅ = che
+ἐστιν = è
+μεθερμηνευόμενον = tradotto
+Τὸ = -
+κοράσιον = ragazzina
+σοὶ = a te
+λέγω = dico
+ἔγειρε = alzati, svegliati
+  + Il verbo vale per il sonno e per la morte: {Mc 12,26|ἐγείρω}; {Mc 16,6|ἐγείρω}.
+
+## 42
+καὶ = e
+εὐθὺς = subito
+ἀνέστη = si alzò
+  + È l’altro verbo della risurrezione: {Mc 8,31|ἀνίστημι}. Marco li usa tutti e due in due versetti.
+τὸ = la
+κοράσιον = ragazzina
+καὶ = e
+περιεπάτει = camminava
+ἦν = era
+γὰρ = infatti
+ἐτῶν = di anni
+δώδεκα = dodici
+  + L’età in cui una ragazza era considerata pronta per le nozze.
+καὶ = e
+ἐξέστησαν = furono sbalorditi, fuori di sé
+εὐθὺς = subito
+ἐκστάσει = di uno stupore
+  + La stessa parola chiuderà il racconto del sepolcro vuoto: {Mc 16,8|ἔκστασις}.
+μεγάλῃ = grande
+
+## 43
+καὶ = e
+διεστείλατο = ordinò
+αὐτοῖς = a loro
+πολλὰ = molto, con insistenza
+ἵνα = che
+μηδεὶς = nessuno
+γνοῖ = venisse a sapere
+  + Torna con le stesse parole in {Mc 7,36|διαστέλλομαι}, e in {Mc 9,9|διαστέλλομαι} con un termine preciso: fino alla risurrezione.
+τοῦτο = questo
+καὶ = e
+εἶπεν = disse
+δοθῆναι = di dare; passivo: «che le fosse dato»
+αὐτῇ = a lei
+φαγεῖν = da mangiare
+  + Attenzione concreta, e insieme la prova che non è un fantasma. Anche il Risorto mangerà davanti ai suoi: {Lc 24,41-43|ἐσθίω}.

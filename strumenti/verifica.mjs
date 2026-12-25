@@ -58,6 +58,7 @@ export function controllaRif(testo, dove) {
   if (!libriNoti.has(sigla)) return errore(dove, `libro sconosciuto {${testo}}`);
   rimandi++;
   const massimo = cap => SIGLE_NT.includes(sigla) ? maxNt.get(`${sigla} ${cap}`)
+    : sigla === 'Dn' ? maxLxx.get(`DanTh ${cap}`) // con le parti greche di Daniele 3
     : ebraico.get(`${sigla} ${cap}`) ?? maxLxx.get(`${AT[sigla][0]} ${cap}`);
   const facoltativo = v => libri.find(l => l.sigla === sigla)?.facoltativi.includes(`${c},${v}`);
   const esiste = (cap, v) => v >= 1 && v <= (massimo(cap) ?? 0) || (sigla === 'Mc' && facoltativo(v));

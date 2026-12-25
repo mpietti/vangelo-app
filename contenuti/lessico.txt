@@ -515,3 +515,89 @@
 φόβος | paura, timore reverente | in origine «fuga» | fobia, idrofobia, claustrofobia
 ἀλλήλων | l’un l’altro, a vicenda | da ἄλλος ripetuto | parallelo
 ἄρα | dunque, allora | - | -
+// --- capitolo 5 ---
+Γερασηνός | abitante di Gerasa | dal nome della città, oggi Jerash in Giordania | -
+ὑπαντάω | andare incontro | ὑπό e ἀντάω «incontrare», da ἀντί «di fronte» | -
+μνημεῖον | sepolcro, monumento funebre | da μνήμη «memoria»: ciò che fa ricordare | dalla stessa radice: amnesia, mnemonico
+κατοίκησις | dimora, abitazione | κατά e οἰκέω «abitare» | -
+μνῆμα | tomba, sepolcro | dalla radice di μιμνῄσκω «ricordare» | mnemonico, amnistia
+ἅλυσις | catena | - | -
+οὐκέτι | non più | οὐκ ed ἔτι «ancora» | -
+πολλάκις | molte volte, spesso | da πολύς «molto» | -
+πέδη | ceppo, catena per i piedi | dalla radice di πούς «piede», come il latino *pedica* | -
+διασπάω | spezzare, strappare in due | διά e σπάω «tirare» | da σπάω: spasmo
+συντρίβω | frantumare, spezzare | σύν e τρίβω «strofinare, consumare» | dalla radice di τρίβω: diatriba, tribologia
+δαμάζω | domare | stessa radice del latino *domare* | adamantino, «indomabile»
+κατακόπτω | colpire, percuotere, fare a pezzi | κατά e κόπτω «tagliare, battere» | da κόπτω: comma, sincope, apocope
+λίθος | pietra | - | litografia, monolito, neolitico
+μακρόθεν | da lontano | da μακρός «lungo» | macroscopico
+τρέχω | correre | l’aoristo ἔδραμον viene da un’altra radice | da quella radice: ippodromo, prodromo, palindromo
+προσκυνέω | prostrarsi, adorare | πρός e κυνέω «baciare» | proscinesi
+ὕψιστος | altissimo | superlativo dalla radice di ὕψος «altezza» | ipsometria
+ὁρκίζω | scongiurare, far giurare | da ὅρκος «giuramento» | esorcismo, esorcista
+βασανίζω | tormentare, torturare | da βάσανος, la pietra con cui si saggiava l’oro | -
+ἐπερωτάω | interrogare, chiedere | ἐπί ed ἐρωτάω «domandare» | -
+λεγιών | legione | dal latino *legio* | legione
+ἀγέλη | branco, mandria | da ἄγω «condurre» | -
+χοῖρος | maiale | - | -
+βόσκω | pascolare, far pascolare | - | proboscide, «ciò che nutre davanti»
+πέμπω | mandare | - | pompa nel senso di corteo, da πομπή
+ἐπιτρέπω | permettere, affidare | ἐπί e τρέπω «volgere» | da τρέπω: tropico, tropo
+ὁρμάω | lanciarsi, precipitarsi | da ὁρμή «slancio» | ormone
+κρημνός | dirupo, scarpata | da κρεμάννυμι «appendere» | -
+δισχίλιοι | duemila | δίς «due volte» e χίλιοι «mille» | chilo-, da χίλιοι
+πνίγω | soffocare, affogare | - | -
+φεύγω | fuggire | stessa radice del latino *fugio* | -
+ἀπαγγέλλω | riferire, annunciare | ἀπό e ἀγγέλλω «annunciare» | angelo, vangelo
+ἀγρός | campo, campagna | stessa radice del latino *ager* | agronomo, agrario attraverso il latino
+ἱματίζω | vestire | da ἱμάτιον «veste» | -
+σωφρονέω | essere sano di mente, equilibrato | σῶς «sano» e φρήν «mente» | dalla radice di φρήν: frenetico, schizofrenia
+διηγέομαι | raccontare con ordine | διά e ἡγέομαι «guidare» | -
+ὅριον | confine; al plurale, territorio | da ὅρος «limite» | orizzonte, aforisma
+ἐλεάω | avere misericordia, pietà | da ἔλεος «pietà» | elemosina
+Δεκάπολις | Decapoli, «le dieci città» | δέκα «dieci» e πόλις «città» | Decapoli
+θαυμάζω | meravigliarsi | da θαῦμα «meraviglia» | taumaturgo
+διαπεράω | passare all’altra riva, attraversare | διά e περάω «passare» | -
+ἀρχισυνάγωγος | capo della sinagoga | ἀρχι- «capo» e συναγωγή «sinagoga» | -
+Ἰάϊρος | Giairo | ebraico Yāʾîr, «egli illumina» | Giairo
+πούς | piede; genitivo ποδός | stessa radice del latino *pes, pedis* | podio, tripode, antipodi, polipo
+θυγάτριον | figlioletta | diminutivo di θυγάτηρ «figlia» | -
+ἐσχάτως | all’estremo; ἐσχάτως ἔχειν, «essere in fin di vita» | da ἔσχατος «ultimo» | escatologia
+ζάω | vivere | - | zoologia, azoto
+συνθλίβω | premere da ogni parte | σύν e θλίβω «schiacciare» | -
+γυνή | donna, moglie | - | ginecologo, misogino, androgino
+ῥύσις | flusso, perdita | dalla radice di ῥέω «scorrere» | dalla stessa radice: diarrea, catarro, reuma
+αἷμα | sangue | - | emorragia, anemia, ematoma, emoglobina
+ἔτος | anno | parente del latino *vetus* «annoso» | etesio, detto dei venti annuali
+πάσχω | soffrire, subire | - | patologia, simpatia, pathos
+δαπανάω | spendere, consumare | da δαπάνη «spesa» | -
+ὠφελέω | giovare, essere utile | da ὄφελος «vantaggio» | -
+μᾶλλον | più, piuttosto | comparativo di μάλα «molto» | -
+ὄπισθεν | da dietro | vicino a ὀπίσω «dietro» | opistografo
+κἄν | anche solo, almeno; anche se | crasi di καί ed ἐάν | -
+πηγή | sorgente, fonte | - | -
+σῶμα | corpo | - | somatico, psicosomatico, cromosoma
+ἰάομαι | guarire | - | pediatra, psichiatria, iatrogeno
+δύναμις | potenza, forza; miracolo | da δύναμαι «potere» | dinamica, dinamo, dinamite
+τρέμω | tremare | stessa radice del latino *tremo* | -
+ἀλήθεια | verità | ἀ- privativo e la radice di λανθάνω «restare nascosto»: ciò che non è nascosto | dalla radice di λανθάνω: letargo
+θυγάτηρ | figlia | stessa radice dell’inglese *daughter* | -
+εἰρήνη | pace; traduce l’ebraico *šālôm*, pienezza e salute | - | Irene, irenico
+ὑγιής | sano | - | igiene, igienico
+ἔτι | ancora | stessa parola antica del latino *et* | -
+ἀποθνῄσκω | morire | ἀπό e θνῄσκω «morire» | tanatologia, eutanasia, Atanasio
+σκύλλω | disturbare, affaticare; in origine lacerare | - | -
+παρακούω | udire per caso; non dare ascolto | παρά «accanto, oltre» e ἀκούω «ascoltare» | acustica
+συνακολουθέω | seguire insieme, accompagnare | σύν e ἀκολουθέω «seguire» | accolito, anacoluto
+θόρυβος | tumulto, chiasso | - | -
+κλαίω | piangere | - | -
+ἀλαλάζω | urlare, lamentarsi ad alta voce | voce imitativa, da ἀλαλά | -
+θορυβέω | agitarsi, fare chiasso | da θόρυβος «tumulto» | -
+παιδίον | bambino, bambina | diminutivo di παῖς «figlio, ragazzo» | pediatra, pedagogo, enciclopedia
+καταγελάω | deridere | κατά «contro» e γελάω «ridere» | -
+ταλιθα | fanciulla | aramaico *ṭəlîtāʾ*, in origine «agnellina» | -
+κουμ | alzati | aramaico *qûm* | -
+μεθερμηνεύω | tradurre | μετά e ἑρμηνεύω «interpretare» | ermeneutica
+κοράσιον | ragazzina | diminutivo di κόρη «ragazza» | -
+ἔκστασις | l’essere fuori di sé, sbalordimento | da ἐξίστημι «mettere fuori di sé» | estasi
+διαστέλλομαι | ordinare con insistenza | διά e στέλλω «disporre» | diastole

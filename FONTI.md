@@ -99,3 +99,19 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 **Storia e studi**
 - [Barca del lago di Galilea](https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat): ritrovamento del 1986 e misure.
 - [*Targum* di Isaia 6,10](https://www.sefaria.org/Targum_Jonathan_on_Isaiah.6.10): «e sia loro perdonato», con *dilmā*.
+
+## Marco 5
+
+**Testo e varianti**
+- Apparato dell’edizione SBL. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/5): Geraseni, Gadareni, Gergeseni (testimoni); «che cosa a me e a te»; testimonianza in terra pagana; doppio senso di «salvare».
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Levitico 15 e Numeri 19: letti nella Settanta.
+
+**Magistero**
+- *Catechismo*: 550, 994, 1116, 2616.
+
+**Storia e studi**
+- [L’esorcismo del geraseno](https://en.wikipedia.org/wiki/Exorcism_of_the_Gerasene_demoniac): luoghi proposti, allusioni a Is 65, lettura politica.
+- [Decapoli](https://en.wikipedia.org/wiki/Decapolis); [Decima legione](https://en.wikipedia.org/wiki/Legio_X_Fretensis): emblema del cinghiale, assedio di Gerusalemme.
