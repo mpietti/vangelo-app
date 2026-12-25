@@ -80,3 +80,22 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 **Storia e studi**
 - [Fratelli di Gesù](https://en.wikipedia.org/wiki/Brothers_of_Jesus): posizioni di Elvidio, Epifanio e Girolamo.
 - [Beelzebub](https://en.wikipedia.org/wiki/Beelzebub): etimologie proposte.
+
+## Marco 4
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 4,10-12; 4,19; 4,31. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/4): tempi della semina, seme in Is 55, senso di «mistero», sfondo di Ez 17.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Giovanni Crisostomo, *Omelie su Matteo* [44](https://www.newadvent.org/fathers/200144.htm), [45](https://www.newadvent.org/fathers/200145.htm), [46](https://www.newadvent.org/fathers/200146.htm).
+- Agostino, *Discorsi* [63](https://www.newadvent.org/fathers/160313.htm) (sermone 13 nella numerazione inglese).
+- Mishnà, [*Nidda* 5, 2](https://www.sefaria.org/Mishnah_Niddah.5.2): il seme di senape come quantità minima.
+- Plinio, *Storia naturale* XIX, 54: citato in [Parabola del granello di senape](https://en.wikipedia.org/wiki/Parable_of_the_Mustard_Seed).
+
+**Magistero**
+- *Catechismo*: 29, 543, 546, 2707.
+
+**Storia e studi**
+- [Barca del lago di Galilea](https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat): ritrovamento del 1986 e misure.
+- [*Targum* di Isaia 6,10](https://www.sefaria.org/Targum_Jonathan_on_Isaiah.6.10): «e sia loro perdonato», con *dilmā*.

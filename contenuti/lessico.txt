@@ -408,3 +408,110 @@
 ἀδελφή | sorella | femminile di ἀδελφός | Filadelfia
 ἀπόστολος | inviato, apostolo | da ἀποστέλλω «inviare» | apostolo, apostolico
 ὀνομάζω | chiamare per nome, dare un nome | da ὄνομα «nome» | onomastica
+// --- capitolo 4 ---
+ἐμβαίνω | salire a bordo, entrare | ἐν e βαίνω «andare» | base, acrobata, diabete
+σπείρω | seminare | - | sperma, spora, diaspora, sporadico
+μέν | particella che prepara un contrasto con δέ | - | -
+πίπτω | cadere | - | sintomo, da συμπίπτω; peripezia
+πετεινόν | uccello | da πέτομαι «volare» | dalla stessa radice: pterodattilo, elicottero
+κατεσθίω | divorare | κατά, che rafforza, ed ἐσθίω «mangiare» | -
+ἄλλος | altro | stessa radice del latino *alius* | allergia, allegoria, parallelo
+πετρῶδες | terreno sassoso | da πέτρα «roccia» | petrolio, petroso
+ἐξανατέλλω | spuntare, germogliare | ἐξ e ἀνατέλλω «sorgere» | -
+βάθος | profondità | da βαθύς «profondo» | batiscafo, batimetria
+ἀνατέλλω | sorgere, detto del sole e delle piante | ἀνά «su» | Anatolia, la terra dove sorge il sole
+καυματίζω | bruciare, riardere | da καῦμα «calore», della radice di καίω «ardere» | caustico, olocausto, calma
+ῥίζα | radice | parente del latino *radix* | rizoma, liquirizia
+ἄκανθα | spina, rovo | - | acanto
+συμπνίγω | soffocare | σύν e πνίγω «soffocare» | -
+καρπός | frutto, raccolto | - | endocarpo, pericarpo
+καλός | bello, buono | - | calligrafia, caleidoscopio
+αὐξάνω | crescere, far crescere | parente del latino *augeo* | auxina, l’ormone che fa crescere le piante
+τριάκοντα | trenta | da τρεῖς «tre» | -
+ἑξήκοντα | sessanta | da ἕξ «sei» | -
+ἑκατόν | cento | stessa radice del latino *centum* | ecatombe, ettaro, ettolitro
+οὖς | orecchio; genitivo ὠτός | stessa radice antica del latino *auris* | otite, otorino, parotite
+μόνος | solo, unico | - | monaco, monologo, monopolio
+ἐρωτάω | interrogare, domandare, pregare | - | -
+μυστήριον | mistero, disegno segreto rivelato a qualcuno | da μύω «chiudere» labbra o occhi | mistero, mistico, miope
+βλέπω | guardare, vedere | - | -
+συνίημι | comprendere, mettere insieme | σύν «insieme» e ἵημι «mandare» | -
+μήποτε | perché non accada che; forse | μή e ποτέ | -
+ἐπιστρέφω | voltarsi, tornare indietro, convertirsi | ἐπί e στρέφω «volgere» | strofa, catastrofe, apostrofe
+γινώσκω | conoscere, venire a sapere | stessa radice del latino *nosco* | gnosi, diagnosi, prognosi, agnostico
+ὁμοίως | allo stesso modo | da ὅμοιος «simile» | omeopatia, omeostasi
+χαρά | gioia | dalla radice di χαίρω «rallegrarsi» | dalla stessa radice: carisma, eucaristia
+λαμβάνω | prendere, ricevere | - | sillaba, epilessia, dilemma
+πρόσκαιρος | che dura un momento | πρός e καιρός «momento» | -
+εἶτα | poi, in seguito | - | -
+θλῖψις | oppressione, tribolazione | da θλίβω «schiacciare» | -
+διωγμός | persecuzione | da διώκω «inseguire» | -
+σκανδαλίζω | far inciampare, far cadere | da σκάνδαλον, il congegno che fa scattare la trappola | scandalo, scandalizzare
+μέριμνα | preoccupazione, ansia | di solito accostato a μερίζω «dividere», ma l’origine è incerta | -
+ἀπάτη | inganno, seduzione | - | -
+πλοῦτος | ricchezza | - | plutocrazia
+λοιπός | rimanente, altro | da λείπω «lasciare» | dalla stessa radice: ellissi, eclissi
+ἐπιθυμία | desiderio, brama | ἐπί e θυμός «animo, impulso» | -
+ἄκαρπος | senza frutto, sterile | ἀ- privativo e καρπός «frutto» | -
+ὅστις | chiunque, il quale | ὅς e τις | -
+παραδέχομαι | accogliere | παρά e δέχομαι «ricevere» | -
+καρποφορέω | portare frutto | καρπός «frutto» e φέρω «portare» | -
+μήτι | forse che? In domande che attendono il «no» | μή e τι | -
+λύχνος | lampada a olio | parente del latino *lux* | licnide, un fiore
+μόδιος | moggio, recipiente per il grano di circa nove litri | dal latino *modius* | moggio
+τίθημι | porre, mettere | - | tesi, sintesi, ipotesi, antitesi, teca
+κλίνη | letto, divano | da κλίνω «inclinare» | clinica, triclinio
+λυχνία | porta-lampada, candelabro | da λύχνος «lampada» | -
+κρυπτός | nascosto, segreto | da κρύπτω «nascondere» | cripta, criptico, crittografia
+φανερόω | rendere manifesto, svelare | da φανερός «visibile» | fenomeno, epifania
+οὐδέ | e non, neppure | οὐ e δέ | -
+ἀπόκρυφος | nascosto, tenuto segreto | ἀπό e κρύπτω «nascondere» | apocrifo
+μέτρον | misura | - | metro, geometria, simmetria
+μετρέω | misurare | da μέτρον «misura» | metrica, termometro
+προστίθημι | aggiungere | πρός e τίθημι «porre» | protesi
+σπόρος | seme, semina | da σπείρω «seminare» | spora
+καθεύδω | dormire | κατά ed εὕδω «dormire» | -
+νύξ | notte | stessa radice del latino *nox* | nictalopia
+βλαστάνω | germogliare | - | blastula, neuroblasto
+μηκύνομαι | allungarsi, crescere in altezza | da μῆκος «lunghezza» | -
+αὐτόματος | che si muove da sé, spontaneo | αὐτός e la radice di μέμονα «avere in mente, voler fare» | automatico, automa
+χόρτος | erba, stelo verde | parente del latino *hortus* | -
+πλήρης | pieno | della radice di πίμπλημι «riempire» | pleroma, pletora
+σῖτος | grano, cereale | - | parassita, «chi mangia accanto»
+δρέπανον | falce | da δρέπω «cogliere, falciare» | drepanocita; Trapani, per la forma del porto
+παρίστημι | presentare; all’intransitivo, stare accanto, essere presente | παρά e ἵστημι «stare» | -
+θερισμός | mietitura, raccolto | da θέρος «estate» | -
+ὁμοιόω | paragonare, rendere simile | da ὅμοιος «simile» | omeopatia
+κόκκος | granello, chicco, bacca | - | cocco, il batterio rotondo; streptococco
+σίναπι | senape | parola straniera, forse egiziana | senape, senapismo
+μικρός | piccolo | - | microscopio, microbo
+σπέρμα | seme, discendenza | da σπείρω «seminare» | sperma
+λάχανον | ortaggio, verdura | da λαχαίνω «scavare» | -
+κλάδος | ramo | da κλάω «spezzare» | cladistica
+σκιά | ombra | - | -
+κατασκηνόω | fare il nido, piantare la tenda | κατά e σκηνή «tenda» | scena, da σκηνή
+τοιοῦτος | tale, di questo genere | - | -
+χωρίς | senza, separatamente | - | -
+ἴδιος | proprio, privato; κατ’ ἰδίαν, «in disparte» | - | idioma, idiota, idiosincrasia
+ἐπιλύω | sciogliere, spiegare | ἐπί e λύω «sciogliere» | analisi, paralisi
+διέρχομαι | attraversare | διά e ἔρχομαι «andare» | -
+παραλαμβάνω | prendere con sé, ricevere | παρά e λαμβάνω «prendere» | -
+λαῖλαψ | burrasca, turbine | - | -
+ἄνεμος | vento | stessa radice del latino *animus* | anemometro, anemone
+κῦμα | onda | da κυέω «gonfiarsi» | cima, l’infiorescenza; cimografo
+ἐπιβάλλω | gettare sopra, gettarsi contro | ἐπί e βάλλω «gettare» | -
+ἤδη | già, ormai | - | -
+γεμίζω | riempire | da γέμω «essere pieno» | -
+πρύμνα | poppa | - | -
+προσκεφάλαιον | cuscino | πρός e κεφαλή «testa» | encefalo, cefalea
+διδάσκαλος | maestro | da διδάσκω «insegnare» | didascalia, didattica
+μέλει | importa, sta a cuore | - | -
+διεγείρω | svegliare del tutto | διά ed ἐγείρω «svegliare» | -
+κοπάζω | placarsi, stancarsi | da κόπος «fatica» | -
+γαλήνη | bonaccia, calma del mare | - | -
+δειλός | vile, pauroso | da δέος «timore» | -
+οὔπω | non ancora | οὐ e πω | -
+φοβέομαι | avere paura, temere | da φόβος «paura» | fobia
+φόβος | paura, timore reverente | in origine «fuga» | fobia, idrofobia, claustrofobia
+ἀλλήλων | l’un l’altro, a vicenda | da ἄλλος ripetuto | parallelo
+ἄρα | dunque, allora | - | -
