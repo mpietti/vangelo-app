@@ -283,3 +283,22 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 - [Buio alla crocifissione](https://en.wikipedia.org/wiki/Crucifixion_darkness): perché non può essere un’eclissi.
 - [Parole di Gesù sulla croce](https://en.wikipedia.org/wiki/Sayings_of_Jesus_on_the_cross): forma aramaica.
 - [Santo Sepolcro](https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre): tempio di Adriano, riscoperta sotto Costantino.
+
+## Marco 16
+
+**Fonti antiche**
+- Ireneo, [*Contro le eresie* III, 10](https://www.newadvent.org/fathers/0103310.htm): cita 16,19 come testo di Marco.
+- Mishnah, [Rosh haShanah 1,8](https://www.sefaria.org/Mishnah_Rosh_Hashanah.1.8): testimonianza delle donne.
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: conclusioni di Marco; 16,18. Nota testuale della [NET Bible](https://biblia.com/bible/gs-netbible/mark/16) su 16,8: codici Sinaitico e Vaticano, conclusione breve, codice latino k, Eusebio e Girolamo, tre spiegazioni della fine.
+- [Marco 16](https://en.wikipedia.org/wiki/Mark_16): testimoni antichi, aggiunta del codice Freer dopo 16,14, frasi che finiscono con γάρ.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Magistero**
+- *Catechismo*: 640, 641, 643, 644, 646, 647, 659, 1257, 1507.
+- Concilio di Trento, sessione IV, citato in [Canon of Trent](https://en.wikipedia.org/wiki/Canon_of_Trent); applicazione alla fine di Marco: [Catholic Encyclopedia, «Gospel of Saint Mark»](https://www.newadvent.org/cathen/09674b.htm).
+
+**Storia e studi**
+- [Maria Maddalena](https://en.wikipedia.org/wiki/Mary_Magdalene): omelia di Gregorio Magno del 591, titolo di «apostola degli apostoli».
+- [Uso rituale dei serpenti](https://en.wikipedia.org/wiki/Snake_handling_in_Christianity).

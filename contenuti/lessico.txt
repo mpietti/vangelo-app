@@ -1140,7 +1140,7 @@
 ἀπόδημος | partito per un viaggio | ἀπό e δῆμος «paese» | -
 ἕκαστος | ciascuno | - | -
 ἔργον | opera, lavoro, compito | parente dell’inglese *work* | energia, chirurgo, ergonomia
-θυρωρός | portinaio | θύρα «porta» e la radice di ὁράω «vedere»: chi sorveglia la porta | tiroide, da θύρα
+θυρωρός | portinaio | θύρα «porta» e una radice che vuol dire «sorvegliare» | tiroide, da θύρα
 γρηγορέω | vegliare, stare sveglio | rifatto su ἐγρήγορα, perfetto di ἐγείρω «svegliare» | Gregorio
 μεσονύκτιον | mezzanotte | μέσος «mezzo» e νύξ «notte» | -
 ἀλεκτοροφωνία | canto del gallo | ἀλέκτωρ «gallo» e φωνή «voce» | -
@@ -1329,3 +1329,34 @@
 λατομέω | scavare nella pietra | λᾶας «pietra» e τέμνω «tagliare» | atomo, da τέμνω
 πέτρα | roccia | - | pietra, petrolio
 προσκυλίω | far rotolare davanti | πρός e κυλίω «rotolare» | cilindro, da κυλίω
+// --- capitolo 16 ---
+διαγίνομαι | trascorrere, passare | διά «attraverso» e γίνομαι «diventare» | -
+ἄρωμα | aroma, olio profumato | - | aroma, aromatico
+ἀποκυλίω | far rotolare via | ἀπό «via» e κυλίω «rotolare» | cilindro, da κυλίω
+σφόδρα | molto, grandemente | - | -
+τρόμος | tremore | da τρέμω «tremare» | tremore, tremare, dalla stessa radice
+συντόμως | in breve | σύν e τέμνω «tagliare» | tomo, atomo, da τέμνω
+ἐξαγγέλλω | annunciare, riferire | ἐκ «fuori» e ἀγγέλλω «annunciare» | angelo
+ἀνατολή | oriente, il sorgere del sole | da ἀνατέλλω «sorgere» | Anatolia
+ἄχρι | fino a | - | -
+δύσις | occidente, tramonto | da δύω «calare, immergersi» | -
+ἐξαποστέλλω | mandare fuori, inviare | ἐκ e ἀποστέλλω «mandare» | apostolo
+ἄφθαρτος | incorruttibile, che non perisce | ἀ- privativo e φθείρω «corrompere» | -
+κήρυγμα | annuncio, proclamazione | da κῆρυξ «araldo» | kerigma, kerigmatico
+σωτηρία | salvezza | da σῴζω «salvare» | soteriologia
+πορεύομαι | andare, mettersi in cammino | da πόρος «passaggio» | poro, da πόρος
+πενθέω | essere in lutto, piangere | da πένθος «lutto», parente di πάθος «sofferenza» | -
+θεάομαι | vedere, contemplare | - | teatro
+ἀπιστέω | non credere | ἀ- privativo e πίστις «fede» | -
+ἕτερος | altro, diverso | - | eterogeneo, eterodosso
+μορφή | forma, aspetto | - | morfologia, metamorfosi
+ὕστερον | più tardi, alla fine | - | isteresi, dalla stessa radice
+ἕνδεκα | undici | ἕν «uno» e δέκα «dieci» | endecasillabo
+παρακολουθέω | accompagnare, seguire da vicino | παρά «accanto» e ἀκολουθέω «seguire» | accolito, da ἀκόλουθος
+ὄφις | serpente | - | ofidio
+θανάσιμον | cosa mortale, veleno | da θάνατος «morte» | tanatologia
+βλάπτω | danneggiare, nuocere | - | -
+ἀναλαμβάνω | prendere su, elevare | ἀνά «su» e λαμβάνω «prendere» | analettico
+συνεργέω | operare insieme, collaborare | σύν «con» ed ἔργον «opera» | sinergia
+βεβαιόω | confermare, rendere sicuro | da βέβαιος «saldo» | -
+ἐπακολουθέω | seguire da presso, accompagnare | ἐπί e ἀκολουθέω «seguire» | accolito, da ἀκόλουθος
