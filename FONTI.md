@@ -142,3 +142,19 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 
 **Magistero**
 - *Catechismo*: 582, 1504, 2218, 2517, 2616.
+
+## Marco 8
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 8,16-17; 8,20; 8,26; 8,34. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/8): discussione sui due pasti, 8,26, senso di «Cristo», struttura di 8,27–10,52 intorno ai tre annunci.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Giovanni Crisostomo, *Omelie su Matteo* [54](https://www.newadvent.org/fathers/200154.htm) (Pietro e la croce), [53](https://www.newadvent.org/fathers/200153.htm) e [55](https://www.newadvent.org/fathers/200155.htm) consultate.
+
+**Magistero**
+- *Catechismo*: 440, 548, 607, 618, 1335, 1504, 2029.
+
+**Storia e studi**
+- [Banias / Cesarea di Filippo](https://en.wikipedia.org/wiki/Caesarea_Philippi): culto di Pan, dedica ad Augusto.
+- [Dalmanutha](https://en.wikipedia.org/wiki/Dalmanutha): località sconosciuta. [Betsaida](https://en.wikipedia.org/wiki/Bethsaida).
