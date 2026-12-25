@@ -1,0 +1,17 @@
+{
+  "aggiunte": [
+    { "c": 1, "v": 1, "dopo": "χριστοῦ", "parole": ["υἱοῦ", "θεοῦ"] }
+  ],
+  "assenti": [
+    { "c": 7, "v": 16 }, { "c": 9, "v": 44 }, { "c": 9, "v": 46 }, { "c": 11, "v": 26 }, { "c": 15, "v": 28 }
+  ],
+  "stati": {
+    "7,16": "Versetto assente nelle edizioni critiche. Il greco è quello del testo bizantino.",
+    "9,44": "Versetto assente nelle edizioni critiche: ripete 9,48. Il greco è quello del testo bizantino.",
+    "9,46": "Versetto assente nelle edizioni critiche: ripete 9,48. Il greco è quello del testo bizantino.",
+    "11,26": "Versetto assente nelle edizioni critiche. Il greco è quello del testo bizantino.",
+    "15,28": "Versetto assente nelle edizioni critiche. Il greco è quello del testo bizantino.",
+    "16,8b": "Conclusione breve: in alcuni manoscritti segue il versetto 8. La CEI 2008 non la riporta nel testo.",
+    "16,9": "Da qui al versetto 20 la conclusione lunga, che manca nei manoscritti più antichi ma fa parte del testo canonico."
+  }
+}

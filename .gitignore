@@ -1,0 +1,9 @@
+# Il testo CEI 2008 è protetto da diritto d'autore: non deve MAI entrare nel repository.
+testo-privato/
+*cei2008*.json
+# Dati di partenza scaricati dagli strumenti (rigenerabili)
+.dati/
+# Copie di prova
+.prova/
+node_modules/
+.claude/

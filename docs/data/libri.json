@@ -1,0 +1,12 @@
+{
+  "libri": [
+    {
+      "id": "mc",
+      "nome": "Marco",
+      "titolo": "Vangelo secondo Marco",
+      "sigla": "Mc",
+      "versetti": [45, 28, 35, 41, 43, 56, 37, 38, 50, 52, 33, 44, 37, 72, 47, 20],
+      "facoltativi": ["7,16", "9,44", "9,46", "11,26", "15,28"]
+    }
+  ]
+}

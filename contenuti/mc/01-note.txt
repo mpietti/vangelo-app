@@ -1,0 +1,93 @@
+// Episodi del capitolo 1. Formato: contenuti/LEGGIMI.md
+
+## 1-1 Il titolo
+breve: Una frase senza verbo, che fa da titolo. Marco non racconta la nascita di Gesù né la sua infanzia: dice subito chi è, e il resto del libro mostrerà come lo si scopre. «Vangelo» qui non indica ancora un libro, ma l’annuncio di una buona notizia.
+storia: Nel mondo greco-romano il plurale *euangélia* indicava notizie liete di interesse pubblico. Un’iscrizione di Priene, in Asia Minore, chiama così ciò che ebbe inizio con la nascita di Augusto. Un lettore del tempo poteva quindi sentire nella parola anche un confronto implicito con le buone notizie dell’imperatore.
+ebraico: Lo sfondo più vicino è però Isaia, dove un messaggero porta a Sion la «buona notizia» che Dio regna ({Is 52,7}; {Is 40,9}; {Is 61,1}). La LXX usa in quei passi il verbo *euangelízomai*. L’attacco somiglia a quello di Osea, che in greco comincia con «Inizio della parola del Signore» ({Os 1,2|ἀρχή}).
+aperte: Non è sicuro che le parole «Figlio di Dio» fossero nel testo originale: la scheda di υἱοῦ spiega perché. L’idea in ogni caso non dipende da questo versetto, perché ritorna al battesimo ({Mc 1,11|υἱός}) e sulla bocca del centurione sotto la croce ({Mc 15,39|υἱός}).
+Si discute anche se «inizio» sia il titolo di tutto il libro o soltanto della parte che riguarda Giovanni.
+cattolica: Il Catechismo apre la parte su Gesù Cristo spiegando la «Buona Novella» proprio come annuncio del Figlio di Dio mandato dal Padre (CCC 422). Ireneo di Lione, nel II secolo, vede in questo inizio la prova che il Dio dei profeti e il Padre di Gesù sono lo stesso Dio (*Contro le eresie* III, 10, 5).
+paralleli: {Mt 1,1}; {Lc 1,1-4}; {Gv 1,1}.
+at: {Is 40,9}; {Is 52,7}; {Is 61,1}.
+
+## 2-8 Una voce nel deserto
+breve: Prima di Gesù compare Giovanni, e Marco lo presenta con parole della Scrittura: è il messaggero che prepara la strada. Predica nel deserto, il luogo in cui Israele era diventato popolo di Dio dopo l’uscita dall’Egitto. Vestito come il profeta Elia, annuncia qualcuno più forte di lui.
+storia: Di Giovanni parla anche lo storico ebreo Flavio Giuseppe (*Antichità giudaiche* XVIII, 5, 2). Lo descrive come un uomo buono, seguito da grandi folle, che Erode Antipa fece uccidere per timore di una rivolta. Su un punto è diverso da Marco: per Giuseppe il battesimo purificava il corpo, dopo che l’anima era già stata resa pura da una vita giusta.
+ebraico: Il mantello di peli e la cintura di pelle richiamano Elia ({2Re 1,8|ζώνη}), che secondo Malachia doveva tornare prima del giorno del Signore ({Ml 3,23}). Le cavallette erano un cibo permesso dalla Legge ({Lv 11,22|ἀκρίς}).
+Anche la comunità di Qumran leggeva {Is 40,3} come un invito a ritirarsi nel deserto, e intendeva la «via» come lo studio della Legge (*Regola della comunità* VIII, 12-16). Le abluzioni rituali erano comuni nel giudaismo del tempo. Quella di Giovanni ha però qualcosa di particolare: la si riceve da lui, tanto che ne porta il nome.
+aperte: La citazione è attribuita a Isaia, ma il versetto 2 unisce in realtà {Es 23,20|ἄγγελος} e {Ml 3,1|ὁδός}; di Isaia è il versetto 3. Unire passi vicini nel senso sotto un solo nome non sorprendeva un lettore antico, ma alcuni copisti corressero in «nei profeti».
+Alcuni studiosi pensano che Giovanni abbia avuto contatti con gli esseni o con Qumran. I luoghi e il richiamo a Isaia sono vicini, ma nessuna fonte antica lo afferma.
+cattolica: Il Catechismo chiama Giovanni il precursore immediato del Signore, l’ultimo e il più grande dei profeti (CCC 523), nel quale lo Spirito porta a termine il suo «parlare per mezzo dei profeti» (CCC 719). Il suo battesimo era di conversione; quello nell’acqua e nello Spirito sarà una nuova nascita (CCC 720).
+paralleli: {Mt 3,1-12}; {Lc 3,1-18}; {Gv 1,19-28}.
+at: {Es 23,20}; {Ml 3,1}; {Is 40,3}, citati. {2Re 1,8}; {Ml 3,23}, richiamati.
+
+## 9-11 Nel Giordano
+breve: Gesù si mette in fila con chi va a farsi battezzare, senza che Marco spieghi perché. Appena esce dall’acqua i cieli si squarciano, lo Spirito scende e una voce lo chiama Figlio. In Marco la voce parla a Gesù, «tu sei»: chi legge viene a sapere ciò che i personaggi del racconto ancora non sanno.
+storia: Che Gesù sia stato battezzato da Giovanni è tra i fatti della sua vita su cui gli storici hanno meno dubbi. I primi cristiani difficilmente avrebbero inventato una scena in cui Gesù riceve un battesimo di conversione da un altro. In Matteo, infatti, Giovanni esita ({Mt 3,14}).
+ebraico: Il cielo che si squarcia ricorda la preghiera di {Is 63,19}, che chiede a Dio di strappare il cielo e venire giù. La voce intreccia più passi: il re chiamato figlio ({Sal 2,7|υἱός}), il servo su cui Dio posa il suo spirito ({Is 42,1|πνεῦμα}) e forse Isacco, il figlio amato ({Gen 22,2|ἀγαπητός}).
+aperte: Perché una colomba? Si è pensato allo spirito che aleggia sulle acque della creazione ({Gen 1,2|πνεῦμα}) o alla colomba di Noè ({Gen 8,8|περιστερά}), ma nessuna spiegazione si è imposta. Marco dice «come una colomba», e non è chiaro se il paragone riguardi l’aspetto o il modo di scendere.
+Si discute anche che cosa intendesse l’evangelista con «tu sei il Figlio mio»: una rivelazione di ciò che Gesù è già, oppure l’investitura del re Messia con le parole del salmo.
+cattolica: La Chiesa esclude che Gesù sia diventato Figlio di Dio in quel momento: lo Spirito, che egli ha in pienezza fin dal concepimento, si posa su di lui per la missione (CCC 536). Accettando di stare tra i peccatori, Gesù anticipa la sua morte per loro. Gregorio di Nazianzo dice che scende nel Giordano per seppellire nell’acqua il vecchio Adamo e per santificare il fiume (*Discorso* 39, 15).
+paralleli: {Mt 3,13-17}; {Lc 3,21-22}; {Gv 1,29-34}.
+at: {Is 63,19}; {Sal 2,7}; {Is 42,1}; {Gen 22,2}.
+
+## 12-13 Quaranta giorni
+breve: Lo stesso Spirito che è appena sceso su Gesù lo spinge nel deserto, dove Satana lo mette alla prova. Marco dice tutto in due versetti: niente dialoghi, niente digiuno, nemmeno il risultato. Resta un’immagine: Gesù solo fra le bestie selvatiche, servito dagli angeli.
+ebraico: Quaranta è il numero della prova: gli anni di Israele nel deserto ({Dt 8,2|ἐκπειράζω}), i giorni di Mosè sul monte ({Es 34,28|τεσσεράκοντα}), il cammino di Elia verso l’Oreb, dopo che un angelo gli ha dato da mangiare ({1Re 19,5-8|τεσσεράκοντα}). Nella Bibbia ebraica *śāṭān* è l’avversario o l’accusatore ({Gb 1,6}); al tempo di Gesù il nome indica ormai il capo delle potenze del male.
+aperte: Perché le bestie? Possono indicare solo quanto è desolato il luogo. Oppure ricordano Adamo in pace con gli animali e la pace promessa per i tempi del Messia ({Is 11,6-9}). Un’opera antica di datazione discussa, il *Testamento di Neftali* (cap. 8), mette insieme gli stessi elementi: per chi fa il bene il diavolo fugge, le bestie hanno timore e gli angeli stanno vicini.
+cattolica: Per il Catechismo Gesù è il nuovo Adamo, che resta fedele dove il primo ha ceduto, e porta a compimento la vocazione d’Israele (CCC 538-539). La Quaresima unisce ogni anno la Chiesa a questi quaranta giorni (CCC 540). Giovanni Crisostomo osserva che la prova viene subito dopo il battesimo: chi è battezzato non deve turbarsi se incontra tentazioni più forti di prima (*Omelie su Matteo* 13, 1).
+paralleli: {Mt 4,1-11}; {Lc 4,1-13}.
+at: {Dt 8,2}; {1Re 19,5-8}; {Sal 91,11-13|ἄγγελος}; {Is 11,6-9}.
+
+## 14-15 Il tempo è pieno
+breve: Con Giovanni in prigione, Gesù torna in Galilea e comincia a parlare. Sono le sue prime parole in Marco e riassumono tutto ciò che annuncerà dopo. «Regno di Dio» non è un territorio né soltanto l’aldilà: è Dio che prende in mano la storia e regna.
+storia: La Galilea era governata da Erode Antipa, figlio di Erode il Grande, per conto di Roma. È lui che ha fatto arrestare Giovanni; il racconto arriverà in {Mc 6,17-29}. Annunciare un altro regno in quella regione non era un discorso innocuo.
+ebraico: La Bibbia ebraica parla spesso di Dio come re, più di rado del suo «regno». L’attesa che questo regno si manifesti alla fine dei tempi è forte in Daniele ({Dn 2,44|βασιλεία}; {Dn 7,27|βασιλεία}), dove si legge anche che «giunse il tempo» in cui i santi ricevettero il regno ({Dn 7,22|καιρός}).
+aperte: Il regno è già arrivato o sta per arrivare? È una delle domande più discusse sui Vangeli: C. H. Dodd ha sostenuto che per Gesù il regno era già presente, altri che era imminente. Oggi molti tengono insieme le due cose, un regno che comincia con Gesù e che ha ancora un compimento davanti. La scheda di ἤγγικεν entra nel dettaglio.
+cattolica: Per il Catechismo Cristo ha inaugurato il regno in terra, e la Chiesa ne è «il germe e l’inizio», non il compimento (CCC 541). La chiamata a convertirsi si rivolge prima a chi non conosce ancora il Vangelo, ma continua per tutta la vita dei cristiani (CCC 1427-1428).
+paralleli: {Mt 4,12-17}; {Lc 4,14-15}.
+at: {Is 52,7}; {Dn 7,22}.
+
+## 16-20 Quattro pescatori
+breve: Gesù passa, vede, chiama, e due coppie di fratelli lasciano il lavoro. Marco non dà spiegazioni psicologiche e non dice se si conoscessero già: conta l’autorità della chiamata. Una massima ebraica diceva «procurati un maestro»: qui è il maestro che si procura i discepoli.
+storia: La pesca sul lago era un’attività importante e organizzata. Zebedeo ha una barca e lavoratori a salario: Giacomo e Giovanni non lasciano la miseria, ma un’impresa di famiglia. Crisostomo pensava invece il contrario, che rammendassero le reti perché non potevano comprarne di nuove (*Omelie su Matteo* 14, 3).
+ebraico: «Procurati un maestro» è una massima raccolta nella Mishnà (*Avot* 1, 6). Il modello biblico della chiamata è Eliseo, che Elia chiama mentre sta arando ({1Re 19,19-21|ἀκολουθέω}). Eliseo però chiede di salutare i genitori; qui la risposta è immediata. Nei profeti i «pescatori di uomini» sono un’immagine di giudizio ({Ger 16,16|ἁλιεύς}): Gesù la usa per una missione che raccoglie.
+aperte: In {Gv 1,35-42} Andrea conosce Gesù prima, come discepolo di Giovanni, e gli porta Simone. Alcuni pensano a due momenti successivi, altri a due modi diversi di raccontare l’inizio.
+cattolica: Fin dall’inizio Gesù sceglie uomini che stiano con lui e partecipino alla sua missione (CCC 551). Crisostomo ammira soprattutto la prontezza: erano nel pieno del lavoro e non rimandarono (*Omelie su Matteo* 14, 3).
+paralleli: {Mt 4,18-22}; {Lc 5,1-11}; {Gv 1,35-42}.
+at: {1Re 19,19-21}; {Ger 16,16}.
+
+## 21-28 Un sabato in sinagoga
+breve: Comincia a Cafarnao una giornata che Marco segue quasi ora per ora. La gente resta colpita da come insegna, poi un uomo tormentato da uno spirito impuro lo interrompe. Marco lega le due cose: la parola di Gesù ha autorità, e lo si vede perché basta un ordine. Il primo a dire chi è Gesù è proprio il demonio.
+storia: Cafarnao era un villaggio di pescatori sulla riva nord-occidentale del lago. La sinagoga di calcare chiaro che si visita oggi è di alcuni secoli più tarda. Sotto ci sono strutture in basalto, che gli scavatori francescani attribuiscono alla sinagoga del tempo di Gesù; la datazione dei due edifici è discussa.
+ebraico: Gli scribi insegnavano richiamandosi alla Legge e a chi li aveva preceduti. Gesù parla in nome proprio. «Spirito impuro» è un’espressione ebraica: impuro è ciò che non può stare davanti a Dio, il contrario di «santo». Per questo lo scontro è fra lo spirito impuro e «il Santo di Dio».
+aperte: Molti storici ritengono che Gesù fosse conosciuto già dai contemporanei come esorcista, qualunque spiegazione si dia di quei fatti. Altri leggono in questi racconti anche malattie che oggi avrebbero un nome diverso. Marco in ogni caso distingue tra malati e indemoniati ({Mc 1,32|δαιμονίζομαι}).
+Il silenzio imposto agli spiriti fa parte di ciò che dal 1901, con William Wrede, si chiama «segreto messianico»: per Wrede era una costruzione dell’evangelista, per altri risale a Gesù.
+cattolica: Gli esorcismi sono il segno che il regno di Dio sconfigge quello di Satana e anticipano la vittoria della croce (CCC 550). La Chiesa conserva il rito dell’esorcismo e chiede di usarlo con prudenza (CCC 1673).
+paralleli: {Lc 4,31-37}; {Mt 7,28-29}.
+at: {1Re 17,18}, per la domanda dello spirito.
+
+## 29-34 In casa di Simone
+breve: Dalla sinagoga alla casa: il gesto è breve, Gesù prende per mano una donna malata e la fa alzare. Gli altri malati arrivano solo dopo il tramonto, quando il sabato è finito e si può di nuovo portare un peso. In poche righe la porta di una casa diventa il centro della città.
+storia: Se Simone ha una suocera, è sposato; anche Paolo ricorda che Cefa viaggiava con la moglie ({1Cor 9,5}). A Cafarnao, sotto una chiesa ottagonale del V secolo, gli scavi hanno trovato una casa del I secolo che la tradizione indica come quella di Pietro. Che sia stata un luogo di riunione dei primi cristiani è possibile, ma non tutti gli archeologi lo accettano.
+ebraico: Il giorno ebraico comincia e finisce al tramonto. Portare un carico di sabato era vietato ({Ger 17,21-22}): la folla rispetta la regola e aspetta.
+aperte: Gesù non lascia parlare i demoni «perché lo conoscevano». Forse rifiuta quel testimone, forse vuole evitare che il titolo di Messia sia capito male prima della croce.
+cattolica: Le guarigioni sono segni che il regno è vicino e che Dio ha visitato il suo popolo (CCC 1503). Gesù però non ha guarito tutti: quei gesti annunciavano una guarigione più profonda, la vittoria sul peccato e sulla morte (CCC 1505).
+paralleli: {Mt 8,14-17}; {Lc 4,38-41}.
+
+## 35-39 Prima dell’alba
+breve: Dopo la giornata piena, la notte e la solitudine. Simone lo rintraccia per riportarlo dove tutti lo cercano, ma Gesù va altrove. Il successo di Cafarnao non decide dove andare: lo decide la missione di annunciare.
+ebraico: Il «luogo deserto» richiama il deserto dell’inizio del capitolo, dove Israele e i profeti incontrano Dio.
+aperte: «Per questo sono uscito» può voler dire uscito da Cafarnao, oppure venuto da parte del Padre. Luca sceglie il secondo senso e fa dire a Gesù di essere stato «mandato» ({Lc 4,43|ἀποστέλλω}).
+cattolica: Il Catechismo parte da scene come questa: Gesù si ritira spesso da solo, di preferenza di notte, e porta nella sua preghiera gli uomini di cui condivide la vita (CCC 2602).
+paralleli: {Lc 4,42-44}; {Mt 4,23}.
+
+## 40-45 Un lebbroso toccato
+breve: Chi aveva la «lebbra» viveva fuori dai centri abitati e doveva tenere lontani gli altri. Quest’uomo invece si avvicina, e Gesù lo tocca prima di guarirlo. Alla fine le parti si scambiano: il guarito torna fra la gente e parla con tutti, Gesù deve restare fuori, in luoghi deserti.
+storia: La lebbra della Bibbia non coincide con il morbo di Hansen. L’ebraico *ṣāraʿat* e il greco *lépra* indicano varie malattie della pelle con squame o macchie, e il Levitico usa lo stesso termine per muffe su stoffe e muri.
+ebraico: Il lebbroso doveva portare vesti strappate, gridare «Impuro!» e abitare fuori dall’accampamento ({Lv 13,45-46|λεπρός}). Solo un sacerdote poteva dichiararlo puro, con un rito che durava otto giorni ({Lv 14,1-32|καθαρισμός}). Mandandolo dal sacerdote Gesù rispetta la Legge e gli restituisce un posto nella comunità.
+aperte: In un manoscritto greco e in alcuni latini Gesù non prova compassione, ma ira. È una delle varianti più discusse di Marco: la trovi nella scheda di ὀργισθείς.
+Il tono resta duro anche dopo, quando Gesù «ammonisce» l’uomo e lo manda via. C’è chi vi legge sdegno per la malattia e per l’esclusione che porta con sé, chi preoccupazione perché la notizia non si sparga.
+cattolica: Per Crisostomo Gesù avrebbe potuto guarire con la sola parola. Tocca il lebbroso per mostrare che non è soggetto alla Legge ma le è superiore: la sua mano non diventa impura, è il malato a diventare puro (*Omelie su Matteo* 25, 2). Il Catechismo vede lo stesso contatto nei sacramenti, in cui Cristo «continua a toccarci» per guarirci (CCC 1504).
+paralleli: {Mt 8,1-4}; {Lc 5,12-16}.
+at: {Lv 13,45-46}; {Lv 14,1-32}; {2Re 5,1-14|καθαρίζω}, Naamàn il Siro.

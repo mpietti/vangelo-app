@@ -1,0 +1,51 @@
+# Fonti
+
+Per ogni capitolo: che cosa è stato aperto e letto, e per quale affermazione. Ciò che non è stato possibile controllare è formulato in modo generale nelle note, oppure manca.
+
+## Dati
+
+| Che cosa | Fonte | Licenza (controllata il 25 dicembre 2026) |
+|---|---|---|
+| Testo greco | [SBL Greek New Testament](https://github.com/LogosBible/SBLGNT) | CC BY 4.0 |
+| Lemmi e analisi | [MorphGNT](https://github.com/morphgnt/sblgnt) 6.12 | CC BY-SA 3.0 |
+| 7,16; 9,44.46; 11,26; 15,28 | [Robinson-Pierpont](https://github.com/byztxt/byzantine-majority-text) | pubblico dominio (CC0) |
+| Lemmi della Settanta | [Open Scriptures](https://github.com/openscriptures/GreekResources), `LxxLemmas` | CC BY 4.0 |
+| Numero dei versetti ebraici (solo per i controlli) | [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb) | CC BY 4.0 |
+| Carattere | [EB Garamond](https://github.com/google/fonts/tree/main/ofl/ebgaramond) | SIL OFL 1.1 |
+
+La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://github.com/nathans/lxx-swete)). Ogni rimando con un lemma, come `{Is 40,3|φωνή}`, è controllato in automatico: il versetto deve contenere quella parola.
+
+## Marco 1
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 1,1; 1,2; 1,4; 1,8; 1,10; 1,21; 1,34; 1,41 (confronto con Nestle-Aland 28 e con il testo bizantino).
+- Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/1/1) a 1,1; 1,2; 1,4; 1,11; 1,24; 1,34; 1,41: manoscritti citati, senso di «che cosa a noi e a te», valore di ἀγαπητός.
+- [Varianti testuali in Marco](https://en.wikipedia.org/wiki/Textual_variants_in_the_Gospel_of_Mark), Wikipedia: testimoni di 1,1.
+- T. Wasserman, *The «Son of God» Was in the Beginning (Mark 1:1)*, JTS 62 (2011): letto il [sommario](https://lup.lub.lu.se/record/1776911).
+- N. C. Johnson, *Anger Issues: Mark 1.41*, NTS 63 (2017): letto il [sommario](https://doi.org/10.1017/S0028688516000412).
+- Posizione di Bart Ehrman su 1,41: riferita da T. P. Jones in un [estratto](https://evangelicaltextualcriticism.blogspot.com/2007/06/excerpt-from-misquoting-truth.html), non dal libro di Ehrman.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Ireneo, *Contro le eresie* [III, 10, 5](https://www.newadvent.org/fathers/0103310.htm); [III, 16, 3](https://www.newadvent.org/fathers/0103316.htm) (testo lungo di 1,1); [III, 11, 8](https://www.newadvent.org/fathers/0103311.htm) (testo breve).
+- Flavio Giuseppe, *Antichità giudaiche* [XVIII, 5, 2](https://penelope.uchicago.edu/josephus/ant-18.html).
+- *Regola della comunità* (1QS) VIII, 12-16: [traduzione](https://ccat.sas.upenn.edu/gopher/other/courses/rels/225/Texts/1QS).
+- *Testamento di Neftali* [8](https://www.newadvent.org/fathers/0801.htm).
+- Mishnà, [*Avot* 1, 6](https://www.sefaria.org/Pirkei_Avot.1.6). Talmud babilonese, [*Ketubot* 96a](https://www.sefaria.org/Ketubot.96a).
+- Giovanni Crisostomo, *Omelie su Matteo* [13](https://www.newadvent.org/fathers/200113.htm), [14](https://www.newadvent.org/fathers/200114.htm), [25](https://www.newadvent.org/fathers/200125.htm).
+- Gregorio di Nazianzo, [*Discorso* 39, 15](https://www.newadvent.org/fathers/310239.htm).
+- Tommaso d’Aquino, [*Catena aurea* su Marco](https://isidore.co/aquinas/CAMark.htm): commento greco alle bestie di 1,13.
+
+**Magistero**
+- *Catechismo della Chiesa Cattolica*, [testo italiano](https://www.vatican.va/archive/catechism_it/index_it.htm): 422, 465, 523, 536, 538-541, 550, 551, 719, 720, 1427-1428, 1503-1505, 1673, 2602.
+
+**Storia e studi**
+- Iscrizione di [Priene](https://en.wikipedia.org/wiki/Calendar_Inscription_of_Priene): uso di εὐαγγέλια per Augusto.
+- [Battesimo di Gesù](https://en.wikipedia.org/wiki/Baptism_of_Jesus) e [Giovanni il Battista](https://en.wikipedia.org/wiki/John_the_Baptist): giudizio degli storici, ipotesi di Qumran.
+- [Cafarnao](https://en.wikipedia.org/wiki/Capernaum) e [sinagoga di Cafarnao](https://www.jewishvirtuallibrary.org/the-synagogue-at-capernaum): scavi, datazioni discusse, casa di Pietro.
+- [Escatologia realizzata](https://en.wikipedia.org/wiki/Realized_eschatology): posizione di C. H. Dodd su 1,15.
+- [Segreto messianico](https://en.wikipedia.org/wiki/Messianic_Secret): William Wrede, 1901.
+- [Tzaraath](https://en.wikipedia.org/wiki/Tzaraath): la lebbra biblica non è il morbo di Hansen.
+
+**Etimologie**
+- Controllate a campione su [Wiktionary](https://en.wiktionary.org): ἀκολουθέω, δίκτυον, ἀδελφός, θηρίον, φιμός, κάμηλος, θεός, λεπρός, ὀργή, θύρα, ζητέω, ὀπίσω, καιρός, ἀγαπητός.

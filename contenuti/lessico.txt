@@ -1,0 +1,241 @@
+// lemma | senso | radice | parole italiane     («-» dove non c’è nulla di utile da dire)
+// Il lessico è comune a tutti i capitoli e ai Vangeli che verranno.
+ἀρχή | inizio, principio; anche potere, autorità | da ἄρχω, «essere primo»: chi comincia e chi comanda | arcaico, archetipo, monarchia, architetto
+ὁ | il, lo, la; in origine un dimostrativo | - | -
+εὐαγγέλιον | buona notizia, lieto annuncio | εὖ «bene» e la famiglia di ἄγγελος «messaggero» | vangelo, evangelico, evangelista
+Ἰησοῦς | Gesù | ebraico Yēšûaʿ, forma breve di Giosuè: «il Signore salva» | Gesù, gesuita
+Χριστός | Cristo, unto, Messia | da χρίω «ungere»; traduce l’ebraico māšîaḥ | Cristo, cristiano, crisma, cresima
+υἱός | figlio | - | -
+θεός | Dio | di etimologia incerta; non è parente del latino *deus* | teologia, ateo, entusiasmo, Teodoro
+καθώς | come, secondo che | κατά e ὡς | -
+γράφω | scrivere | in origine «graffiare, incidere» | grafia, grafico, biografia, paragrafo
+ἐν | in, dentro; anche strumentale, «con, per mezzo di» | - | -
+Ἠσαΐας | Isaia | ebraico Yešaʿyāhû, «il Signore è salvezza» | Isaia
+προφήτης | profeta, chi parla a nome di Dio | πρό e la radice di φημί «dire» | profeta, profezia
+ἰδού | ecco | in origine imperativo medio della radice di εἶδον «vedere» | -
+ἀποστέλλω | inviare con un incarico | ἀπό e στέλλω «mandare, disporre» | apostolo, apostolico, epistola
+ἄγγελος | messaggero, inviato; angelo | - | angelo, vangelo
+ἐγώ | io; al plurale noi | stessa radice del latino *ego* | -
+πρό | davanti a, prima di | - | prologo, programma, problema
+πρόσωπον | volto, faccia, presenza | πρός e la radice di ὄψ «vista» | prosopopea
+σύ | tu; al plurale voi | - | -
+ὅς | che, il quale | - | -
+κατασκευάζω | preparare, allestire, costruire | κατά e σκευάζω, da σκεῦος «attrezzo, vaso» | -
+ὁδός | via, strada, cammino | - | metodo, periodo, esodo, sinodo, elettrodo
+φωνή | voce, suono | - | telefono, fonetica, sinfonia, afono
+βοάω | gridare, chiamare ad alta voce | da βοή «grido» | -
+ἔρημος | deserto, disabitato, solitario | - | eremo, eremita, ermo
+ἑτοιμάζω | preparare | da ἕτοιμος «pronto» | -
+κύριος | signore, padrone; nella LXX sta per il nome di Dio | da κῦρος «autorità, forza decisiva» | Kyrie; e il nome Ciriaco, «del Signore»
+εὐθύς | aggettivo: diritto; avverbio: subito | - | -
+ποιέω | fare, produrre, compiere | - | poeta, poesia, onomatopea, farmacopea
+τρίβος | sentiero battuto | da τρίβω «strofinare, consumare» con il passo | dalla stessa radice: diatriba, tribologia
+αὐτός | egli, lui; stesso | - | automatico, autentico, autonomo
+γίνομαι | diventare, accadere, venire all’esistenza | radice γεν- «nascere, generare» | genesi, genetica, genealogia
+Ἰωάννης | Giovanni | ebraico Yôḥānān, «il Signore ha fatto grazia» | Giovanni, Gianni, Ivan
+βαπτίζω | immergere; battezzare | da βάπτω «tuffare, intingere» | battesimo, battistero
+κηρύσσω | proclamare pubblicamente, come fa un araldo | da κῆρυξ «araldo» | kerigma; da κῆρυξ, attraverso il latino, caduceo
+βάπτισμα | immersione, battesimo | da βαπτίζω; il termine è attestato quasi solo in testi cristiani | battesimo
+μετάνοια | cambiamento di mente, conversione | μετά, che indica mutamento, e νοῦς «mente» | metanoia; con νοῦς anche paranoia
+εἰς | verso, dentro, per | - | -
+ἄφεσις | liberazione, remissione, perdono | da ἀφίημι «lasciare andare» | -
+ἁμαρτία | peccato | da ἁμαρτάνω, che nel greco antico vale «mancare il bersaglio» | amartiologia, il trattato sul peccato
+καί | e, anche | - | -
+ἐκπορεύομαι | uscire, andar fuori | ἐκ e πορεύομαι «mettersi in cammino», da πόρος «passaggio» | la famiglia di πόρος dà poro, emporio, Bosforo
+πρός | verso, presso, a | - | proselito, prosodia
+πᾶς | ogni, tutto | - | panorama, pantheon, pandemia, pantomima
+Ἰουδαία | Giudea; come aggettivo, giudea | dal nome di Giuda, ebraico Yehûdāh | Giudea, giudeo
+χώρα | regione, territorio, campagna | - | corografia
+Ἱεροσολυμίτης | abitante di Gerusalemme | da Ἱεροσόλυμα, forma greca di Gerusalemme | gerosolimitano
+ὑπό | da, per opera di; sotto | stessa radice del latino *sub* | ipotesi, ipocrita, ipoteca
+Ἰορδάνης | Giordano | ebraico Yardēn, di solito accostato a *yārad* «scendere» | Giordano
+ποταμός | fiume | - | ippopotamo, Mesopotamia
+ἐξομολογέω | al medio: riconoscere apertamente, confessare; anche lodare | ἐκ e ὁμολογέω «dire la stessa cosa, ammettere» | dalla stessa famiglia: omologare, omologo
+εἰμί | essere, esistere | stessa radice del latino *esse* | ontologia, dal participio ὤν
+ἐνδύω | vestire; al medio e al perfetto, indossare | ἐν e δύω «entrare, infilarsi» | -
+θρίξ | capello, pelo; genitivo τριχός | - | tricologia
+κάμηλος | cammello, dromedario | parola di origine semitica, come l’ebraico *gāmāl* | cammello
+ζώνη | cintura | da ζώννυμι «cingere» | zona
+δερμάτινος | di pelle, di cuoio | da δέρμα «pelle», e questo da δέρω «scorticare» | derma, dermatologo, epidermide
+περί | intorno a; riguardo a | - | perimetro, periferia, periodo
+ὀσφύς | fianchi, lombi | - | -
+ἔσθω | mangiare; forma parallela di ἐσθίω | stessa radice del latino *edo* | -
+ἀκρίς | locusta, cavalletta | - | acrididi, la famiglia delle cavallette
+μέλι | miele | stessa radice del latino *mel* | melissa, da μέλισσα «ape»
+ἄγριος | selvatico, dei campi | da ἀγρός «campo», come il latino *ager* | dalla stessa radice, attraverso il latino: agro, agreste
+λέγω | dire, parlare | radice λεγ- «raccogliere», poi «dire» | lessico, dialogo, dialetto
+ἔρχομαι | venire, andare | l’aoristo ἦλθον viene da un’altra radice | da quest’ultima, proselito, «chi si è avvicinato»
+ἰσχυρός | forte, potente | da ἰσχύς «forza» | -
+ὀπίσω | dietro, dopo | vicino a ὄπισθεν «da dietro» | opistografo, detto di un foglio scritto anche sul retro
+οὐ | non | - | utopia, «nessun luogo»
+ἱκανός | sufficiente, adeguato, degno | dalla radice di ἱκνέομαι «giungere, arrivare a» | -
+κύπτω | chinarsi, piegarsi in avanti | - | -
+λύω | sciogliere, slegare | - | analisi, paralisi, elettrolisi
+ἱμάς | cinghia, laccio di cuoio | - | -
+ὑπόδημα | sandalo, calzatura | ὑπό e δέω «legare»: ciò che si lega sotto | la radice di δέω torna in diadema
+ὕδωρ | acqua | stessa radice antica del latino *unda* | idraulico, idrogeno, idratare
+δέ | ma, e, poi | - | -
+πνεῦμα | soffio, vento, spirito | da πνέω «soffiare» | pneumatico, pneuma
+ἅγιος | santo, separato per Dio | - | agiografia
+ἐκεῖνος | quello | da ἐκεῖ «là» | -
+ἡμέρα | giorno | - | effimero, emeroteca, efemeride
+ἀπό | da, lontano da | stessa radice del latino *ab* | apostolo, apogeo, apologia
+Ναζαρέτ | Nazaret, villaggio della Galilea | nome semitico; il significato è incerto | nazareno
+Γαλιλαία | Galilea | ebraico *gālîl* «cerchio, distretto» | Galilea, galileo
+ἀναβαίνω | salire | ἀνά «su» e βαίνω «andare» | della famiglia di βαίνω: base, acrobata, diabete
+ἐκ | da, fuori da | - | esodo, estasi, eclissi
+ὁράω | vedere | l’aoristo εἶδον viene dalla radice di *video* | panorama; dalla radice di εἶδον, idea e idolo
+σχίζω | spaccare, squarciare | stessa radice del latino *scindo* | scisma, schizofrenia, scisto
+οὐρανός | cielo; spesso al plurale per influsso semitico | - | Urano, uranio
+ὡς | come | - | -
+περιστερά | colomba | - | -
+καταβαίνω | scendere | κατά «giù» e βαίνω «andare» | base, acrobata, diabete
+ἀγαπητός | amato, caro; di un figlio, spesso l’unico | da ἀγαπάω «amare» | agape
+εὐδοκέω | trovare bene, compiacersi, scegliere con favore | εὖ «bene» e δοκέω «ritenere, parere» | dalla radice di δοκέω: dogma, ortodosso, paradosso
+ἐκβάλλω | gettar fuori, scacciare, mandare via | ἐκ e βάλλω «gettare» | da βάλλω: balistica, simbolo, parabola, problema
+τεσσεράκοντα | quaranta | da τέσσαρες «quattro» | -
+πειράζω | mettere alla prova, tentare | da πεῖρα «prova, tentativo» | empirico; anche pirata, da πειράω
+Σατανᾶς | Satana | ebraico *śāṭān*, aramaico *sāṭānā*: «avversario, accusatore» | Satana, satanico
+μετά | con il genitivo: con, in mezzo a; con l’accusativo: dopo | - | metafora, metodo, metamorfosi
+θηρίον | bestia selvatica, fiera | diminutivo di θήρ, parente del latino *ferus* | triaca, da θηριακή, il rimedio contro i morsi
+διακονέω | servire, in origine a tavola | da διάκονος «servitore» | diacono, diaconia
+παραδίδωμι | consegnare, trasmettere, tradire | παρά e δίδωμι «dare» | da δίδωμι: dose, antidoto, aneddoto
+ὅτι | che; perché; davanti a un discorso diretto vale i due punti | - | -
+πληρόω | riempire, portare a compimento | da πλήρης «pieno», parente del latino *plenus* | pleroma, pletora
+καιρός | tempo opportuno, momento stabilito | di origine incerta | -
+ἐγγίζω | avvicinarsi, essere vicino | da ἐγγύς «vicino» | -
+βασιλεία | regno, sovranità, l’atto di regnare | da βασιλεύς «re» | basilica, Basilio, basilisco
+μετανοέω | cambiare mente, convertirsi | μετά e νοέω «pensare, comprendere» | metanoia
+πιστεύω | credere, fidarsi, affidare | da πίστις «fede», della radice di πείθω «persuadere» | -
+παράγω | passare accanto | παρά «lungo» e ἄγω «condurre» | paragoge
+παρά | lungo, presso; con il genitivo, da parte di | - | parallelo, parafrasi, parabola
+θάλασσα | mare; in Marco di solito il lago di Galilea | - | talassoterapia, talassemia
+Σίμων | Simone | nome greco, usato come equivalente dell’ebraico Šimʿôn | Simone
+Ἀνδρέας | Andrea | nome greco, da ἀνήρ, ἀνδρός «uomo» | Andrea; dalla stessa radice, androide
+ἀδελφός | fratello | ἁ- «insieme» e δελφύς «grembo»: dello stesso grembo | Filadelfia
+ἀμφιβάλλω | gettare intorno; dei pescatori, gettare la rete | ἀμφί «da ambo le parti» e βάλλω «gettare» | anfibologia, un discorso ambiguo
+γάρ | infatti | - | -
+ἁλιεύς | pescatore | da ἅλς «mare, sale» | alieutica, l’arte della pesca; con ἅλς anche alogeno
+δεῦτε | venite, su | plurale di δεῦρο «qui» | -
+ἄνθρωπος | essere umano, uomo | - | antropologia, filantropo, misantropo
+ἀφίημι | lasciare, lasciar andare, permettere, perdonare | ἀπό e ἵημι «mandare» | -
+δίκτυον | rete da pesca | di solito accostato a δικεῖν «gettare», ma l’origine è incerta | -
+ἀκολουθέω | seguire, accompagnare; seguire come discepolo | ἁ- «insieme» e κέλευθος «strada»: fare la stessa strada | accolito, anacoluto
+προβαίνω | andare avanti | πρό e βαίνω «andare» | base, acrobata, diabete
+ὀλίγος | poco, piccolo | - | oligarchia, oligoelemento
+Ἰάκωβος | Giacomo | forma grecizzata di Giacobbe, ebraico Yaʿăqōb | Giacomo, Giacobbe, Iacopo
+Ζεβεδαῖος | Zebedeo | nome semitico dalla radice *zbd* «donare» | Zebedeo
+πλοῖον | barca, nave | da πλέω «navigare» | -
+καταρτίζω | rimettere in ordine, sistemare, preparare | κατά e ἄρτιος «adatto, completo» | -
+καλέω | chiamare, invitare | - | chiesa, da ἐκκλησία «convocazione»; paraclito
+πατήρ | padre | stessa radice del latino *pater* | patriarca, patristica
+μισθωτός | lavoratore a salario | da μισθός «paga» | -
+ἀπέρχομαι | andare via | ἀπό e ἔρχομαι «andare» | -
+εἰσπορεύομαι | entrare | εἰς e πορεύομαι «andare» | -
+Καφαρναούμ | Cafarnao | ebraico Kefar Naḥûm, «villaggio di Naum» | Cafarnao
+σάββατον | sabato; il plurale vale spesso come singolare | ebraico *šabbāt*, dalla radice «cessare, riposare» | sabato, sabbatico
+διδάσκω | insegnare | - | didattica, autodidatta, didascalia
+συναγωγή | riunione, luogo di riunione, sinagoga | σύν «insieme» e ἄγω «condurre» | sinagoga
+ἐκπλήσσομαι | essere colpito, sbigottito | ἐκ e πλήσσω «percuotere» | da πλήσσω: apoplessia, plettro
+ἐπί | su, sopra; per, a motivo di | - | epidermide, epilogo, epitaffio
+διδαχή | insegnamento, dottrina e modo di insegnare | da διδάσκω «insegnare» | Didachè, titolo di un antico scritto cristiano
+ἐξουσία | autorità, potere, facoltà di agire | da ἔξεστι «è lecito, è possibile» | -
+ἔχω | avere, tenere; con un avverbio, stare | - | epoca, schema, eunuco
+γραμματεύς | scriba, esperto della Legge | da γράμμα «lettera, scritto» | grammatica, telegramma
+ἀκάθαρτος | impuro, non purificato | ἀ- privativo e καθαίρω «purificare» | dalla stessa radice: catarsi, cataro
+ἀνακράζω | gridare forte | ἀνά e κράζω «gridare», voce imitativa | -
+τίς | chi? che cosa? Senza accento proprio: qualcuno, qualcosa | stessa radice del latino *quis* | -
+Ναζαρηνός | di Nazaret, nazareno | da Ναζαρέτ | nazareno
+ἀπόλλυμι | distruggere, rovinare; al medio, perire | ἀπό e ὄλλυμι «distruggere» | -
+οἶδα | sapere, conoscere | perfetto della radice «vedere»: ho visto, dunque so | dalla stessa radice: idea, storia
+ἐπιτιμάω | rimproverare, intimare | ἐπί e τιμάω, che vale «onorare» ma anche «fissare la pena» | -
+φιμόω | chiudere la bocca, mettere la museruola | da φιμός «museruola» | fimosi
+ἐξέρχομαι | uscire | ἐκ e ἔρχομαι «andare» | -
+σπαράσσω | strappare, scuotere con violenza | - | -
+φωνέω | emettere un suono, gridare, chiamare | da φωνή «voce» | telefono, fonetica, afono
+μέγας | grande | stessa radice del latino *magnus* | megafono, megalite, megalomane
+θαμβέομαι | restare attonito, impaurito dallo stupore | da θάμβος «stupore» | -
+ἅπας | tutto intero, tutti quanti | forma rafforzata di πᾶς | panorama, pandemia
+ὥστε | così che | ὡς e τε | -
+συζητέω | discutere, interrogarsi insieme | σύν «insieme» e ζητέω «cercare» | -
+ἑαυτοῦ | di sé, se stesso; al plurale anche reciproco | - | -
+οὗτος | questo | - | -
+καινός | nuovo, mai visto prima | - | cenozoico
+κατά | secondo; giù da; contro | - | catalogo, catastrofe, cattolico
+ἐπιτάσσω | comandare, dare un ordine | ἐπί e τάσσω «disporre, schierare» | da τάσσω: tattica, sintassi, tassonomia
+ὑπακούω | obbedire | ὑπό e ἀκούω «ascoltare»: ascoltare sottomettendosi | acustica
+ἀκοή | udito; ciò che si ode, fama, notizia | da ἀκούω «ascoltare» | acustica
+πανταχοῦ | dappertutto | da πᾶς «tutto» | -
+ὅλος | intero, tutto | - | olistico, ologramma, cattolico, olocausto
+περίχωρος | circostante; come nome, la regione intorno | περί e χώρα «territorio» | -
+οἰκία | casa, chi abita la casa | da οἶκος «casa», parente del latino *vicus* | economia, ecologia, diocesi, parrocchia
+πενθερά | suocera | - | -
+κατάκειμαι | giacere, stare coricato | κατά «giù» e κεῖμαι «giacere» | -
+πυρέσσω | avere la febbre | da πυρετός «febbre», e questo da πῦρ «fuoco» | piretico, antipiretico
+προσέρχομαι | avvicinarsi | πρός e ἔρχομαι «venire» | proselito, dall’aoristo della stessa parola
+ἐγείρω | svegliare, far alzare; risuscitare | - | -
+κρατέω | afferrare, tenere saldamente; dominare | da κράτος «forza» | democrazia, aristocrazia
+χείρ | mano | - | chirurgo, chiromanzia
+πυρετός | febbre | da πῦρ «fuoco» | piretico, antipiretico
+ὀψία | sera | femminile di ὄψιος «tardo», sottinteso ὥρα «ora» | -
+ὅτε | quando | - | -
+δύνω | tramontare, immergersi | variante di δύω «entrare, affondare» | -
+ἥλιος | sole | stessa radice antica del latino *sol* | elio, eliocentrico, eliotropio
+φέρω | portare | stessa radice del latino *fero* | semaforo, metafora, Cristoforo
+κακῶς | male; κακῶς ἔχειν, «star male» | da κακός «cattivo» | cacofonia
+δαιμονίζομαι | essere posseduto da un demonio | da δαίμων, nel greco antico una potenza divina minore | demone, demoniaco
+πόλις | città | - | politica, metropoli, necropoli
+ἐπισυνάγω | radunare insieme in un punto | ἐπί, σύν «insieme» e ἄγω «condurre» | sinagoga
+θύρα | porta | stessa radice antica del latino *fores* | tiroide, da θυρεός, uno scudo a forma di porta
+θεραπεύω | prendersi cura, servire; guarire | da θεράπων «servitore, assistente» | terapia, terapeuta
+πολύς | molto, numeroso | - | poligono, poligamia, politeismo
+ποικίλος | variopinto; vario, di ogni genere | - | pecilotermo, detto degli animali a sangue freddo
+νόσος | malattia | - | nosologia, nosocomio
+δαιμόνιον | demonio, spirito impuro | neutro di δαιμόνιος, da δαίμων | demonio, demoniaco
+λαλέω | parlare | in origine «chiacchierare» | glossolalia, ecolalia
+πρωΐ | di primo mattino | dalla radice di πρό «davanti, prima» | -
+ἔννυχα | mentre è ancora notte | ἐν e νύξ, νυκτός «notte» | nictalopia
+λίαν | molto, assai | - | -
+ἀνίστημι | far alzare; nelle forme intransitive, alzarsi, risorgere | ἀνά «su» e ἵστημι «far stare» | anastatico, Anastasio, Anastasia
+τόπος | luogo | - | topografia, utopia, toponimo
+κἀκεῖ | e là | crasi di καί ed ἐκεῖ | -
+προσεύχομαι | pregare | πρός e εὔχομαι «far voto, pregare» | -
+καταδιώκω | inseguire, mettersi sulle tracce | κατά, che rafforza, e διώκω «inseguire» | -
+εὑρίσκω | trovare | - | euristica, eureka
+ζητέω | cercare | - | zetetico, detto del metodo di chi ricerca
+ἄγω | condurre; al congiuntivo esortativo, andiamo | stessa radice del latino *ago* | pedagogo, demagogo, sinagoga
+ἀλλαχοῦ | altrove | da ἄλλος «altro» | dalla stessa radice: allergia, allegoria
+κωμόπολις | borgo grande, paese | κώμη «villaggio» e πόλις «città» | -
+ἵνα | affinché, perché | - | -
+ἐκεῖ | là, lì | - | -
+λεπρός | lebbroso | dalla radice di λέπω «sbucciare», la stessa di λεπίς «squama» | lebbra, lebbroso; da λεπίς, lepidottero
+παρακαλέω | chiamare a sé; supplicare, esortare, consolare | παρά e καλέω «chiamare» | paraclito
+γονυπετέω | cadere in ginocchio | γόνυ «ginocchio» e πίπτω «cadere» | da γόνυ, gonalgia
+ἐάν | se, qualora | εἰ e ἄν | -
+θέλω | volere | - | monotelismo, la dottrina di una sola volontà in Cristo
+δύναμαι | potere, essere capace | - | dinamico, dinastia, dinamite
+καθαρίζω | purificare, rendere puro | da καθαρός «puro» | catarsi, cataro
+ὀργίζομαι | adirarsi | da ὀργή «ira», in origine «temperamento, moto dell’animo» | -
+ἐκτείνω | tendere, stendere | ἐκ e τείνω «tendere», parente del latino *tendo* | da τείνω: tono, tetano, ipotenusa
+ἅπτω | accendere; al medio ἅπτομαι, toccare | - | aptico, sinapsi
+λέπρα | malattia squamosa della pelle | dalla radice di λέπω «sbucciare», la stessa di λεπίς «squama» | lebbra; da λεπίς, lepidottero
+ἐμβριμάομαι | fremere, adirarsi; ammonire con durezza | ἐν e la radice di βρίμη «forza, ira» | -
+μηδείς | nessuno, niente | μή, δέ ed εἷς «uno» | -
+ἀλλά | ma | da ἄλλος «altro» | dalla stessa radice: allergia, parallelo
+ὑπάγω | andare, andarsene | ὑπό e ἄγω «condurre» | pedagogo, demagogo, sinagoga
+σεαυτοῦ | di te stesso | σέ e αὐτός | -
+δείκνυμι | mostrare, far vedere | stessa radice del latino *dico* | paradigma, apodittico
+ἱερεύς | sacerdote | da ἱερός «sacro» | gerarchia, geroglifico, ieratico
+προσφέρω | presentare, offrire | πρός e φέρω «portare» | semaforo, metafora
+καθαρισμός | purificazione | da καθαρίζω «purificare» | catarsi, cataro
+προστάσσω | ordinare, prescrivere | πρός e τάσσω «disporre» | tattica, sintassi, tassonomia
+Μωϋσῆς | Mosè | ebraico Mōšeh | Mosè, mosaico nel senso di «di Mosè»
+μαρτύριον | testimonianza, prova | da μάρτυς «testimone» | martirio, martire
+ἄρχω | essere a capo; al medio, cominciare | è la radice di ἀρχή | arcaico, monarchia, architetto
+διαφημίζω | diffondere una notizia | διά e φήμη «voce che corre», parente del latino *fama* | eufemismo
+λόγος | parola, discorso, fatto raccontato | dalla radice di λέγω | logica, dialogo, prologo
+μηκέτι | non più | μή ed ἔτι «ancora» | -
+φανερῶς | apertamente, in pubblico | da φανερός «visibile», della radice di φαίνω «mostrare» | fenomeno, epifania, diafano
+εἰσέρχομαι | entrare | εἰς e ἔρχομαι «andare» | -
+ἔξω | fuori | da ἐκ | esotico, essoterico
+πάντοθεν | da ogni parte | da πᾶς «tutto» | -

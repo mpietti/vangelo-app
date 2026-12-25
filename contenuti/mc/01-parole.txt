@@ -1,0 +1,1047 @@
+// Schede delle parole, capitolo 1. Formato: contenuti/LEGGIMI.md
+
+## 1
+Ἀρχὴ = inizio, punto di partenza
+  + Senza articolo, come nei titoli. Richiama la prima parola della Bibbia greca ({Gen 1,1|ἀρχή}) e quella di Giovanni ({Gv 1,1|ἀρχή}); ancora più simile è l’attacco di Osea ({Os 1,2|ἀρχή}).
+  ? Inizio di che cosa?
+  - Di tutto il libro: il Vangelo intero è l’inizio di una notizia che continua dopo la risurrezione.
+  - Della sola prima parte: la buona notizia comincia con Giovanni, come era scritto in Isaia.
+  ~ Nel primo caso il versetto è un titolo a sé. Nel secondo si lega al «come sta scritto» che segue.
+  > Mette il punto dopo il versetto 1 e lo tratta come un titolo.
+τοῦ = del
+εὐαγγελίου = della buona notizia: l’annuncio, non ancora il libro
+  + Nella LXX compare una volta sola, al plurale, per la ricompensa data a chi porta una notizia ({2Sam 4,10|εὐαγγέλιον}). In Marco torna in momenti decisivi: {Mc 1,15|εὐαγγέλιον}; {Mc 8,35|εὐαγγέλιον}; {Mc 13,10|εὐαγγέλιον}; {Mc 14,9|εὐαγγέλιον}.
+Ἰησοῦ = di Gesù
+  ? Il vangelo «di Gesù» è quello che Gesù annuncia o quello che parla di lui?
+  - Genitivo soggettivo: la buona notizia portata da Gesù, come in {Mc 1,14|εὐαγγέλιον}.
+  - Genitivo oggettivo: la buona notizia che riguarda Gesù, come la predica la Chiesa.
+  ~ La grammatica ammette entrambi i sensi, e molti pensano che Marco li voglia insieme: chi annuncia è anche ciò che è annunciato.
+  > Traduce con «di», e lascia aperte le due possibilità.
+χριστοῦ = Cristo; qui quasi un secondo nome, ma con il valore di «Messia»
+  + Marco lo usa poco. Il titolo riappare nella confessione di Pietro ({Mc 8,29|Χριστός}) e davanti al sommo sacerdote ({Mc 14,61|Χριστός}). L’edizione SBL lo stampa con la minuscola, perché lo intende come titolo.
+υἱοῦ = figlio
+  + Con θεοῦ forma il titolo che apre e quasi chiude il Vangelo: lo ripeterà il centurione in {Mc 15,39|υἱός}.
+  ? Le parole «Figlio di Dio» erano nel testo originale?
+  - Sì: le hanno il Vaticano, il codice di Beza e quasi tutti gli altri manoscritti. La caduta si spiega con una svista, perché le ultime parole erano abbreviate e finivano tutte con la stessa lettera.
+  - No: mancano nella prima mano del Sinaitico, nel codice di Koridethi e in citazioni di Origene. Un copista tende ad arricchire un titolo più che ad accorciarlo.
+  ~ Ireneo, nel II secolo, cita il versetto sia con queste parole sia senza. L’edizione SBL le omette; l’edizione Nestle-Aland le stampa fra parentesi, e così sono mostrate qui.
+  > Segue il testo lungo.
+θεοῦ = di Dio
+  + Fa parte della variante discussa nella scheda di υἱοῦ.
+
+## 2
+Καθὼς = come, proprio come
+  + È la formula con cui si introduce una citazione biblica; torna in {Mc 9,13|καθώς} e {Mc 14,21|καθώς}.
+γέγραπται = sta scritto; il perfetto dice che ciò che fu scritto resta valido
+  + Formula fissa per citare la Scrittura: {Mc 7,6|γράφω}; {Mc 11,17|γράφω}; {Mc 14,27|γράφω}.
+ἐν = in
+τῷ = il
+Ἠσαΐᾳ = Isaia
+  + Marco nomina Isaia solo qui e in {Mc 7,6|Ἠσαΐας}.
+  ? «Nel profeta Isaia» o «nei profeti»?
+  - «Nel profeta Isaia»: è la lettura dei manoscritti più antichi, fra cui Sinaitico, Vaticano e codice di Beza.
+  - «Nei profeti»: si legge nella maggior parte dei manoscritti più tardi.
+  ~ La citazione comincia con parole dell’Esodo e di Malachia, non di Isaia. È facile che qualcuno abbia voluto correggere un’imprecisione, difficile il contrario.
+  > Segue la lettura «Isaia», come tutte le edizioni critiche.
+τῷ = il
+προφήτῃ = profeta
+Ἰδοὺ = ecco; richiama l’attenzione su ciò che segue
+  + È parola tipica della Bibbia greca, dove traduce l’ebraico *hinnēh*: così anche in {Es 23,20|ἰδού} e {Ml 3,1|ἰδού}, i due passi che qui si fondono.
+ἀποστέλλω = mando; presente con valore di futuro imminente
+  + Lo stesso verbo indicherà l’invio dei Dodici ({Mc 3,14|ἀποστέλλω}; {Mc 6,7|ἀποστέλλω}).
+τὸν = il
+ἄγγελόν = messaggero; è un uomo, Giovanni, non un angelo
+  + In {Es 23,20|ἄγγελος} è l’angelo che guida Israele nel deserto; in {Ml 3,1|ἄγγελος} è chi precede la venuta del Signore. Il greco usa la stessa parola per entrambi.
+μου = mio
+πρὸ = davanti a
+προσώπου = volto; con πρό forma un ebraismo che vale semplicemente «davanti»
+  + L’espressione viene da {Es 23,20|πρόσωπον}.
+σου = di te, a te; Dio parla al suo inviato, cioè a Gesù
+  + In Malachia il messaggero precede Dio stesso: «davanti a me» ({Ml 3,1|πρόσωπον}). Marco mette «te»: la strada di Dio è quella di Gesù.
+ὃς = il quale
+κατασκευάσει = preparerà, renderà percorribile
+  + Nel Nuovo Testamento il verbo è detto della strada solo qui e nei paralleli ({Mt 11,10|κατασκευάζω}; {Lc 7,27|κατασκευάζω}). Il verbo greco di {Ml 3,1} è diverso: Marco è più vicino all’ebraico che alla LXX.
+τὴν = la
+ὁδόν = via, strada
+  + È una parola guida. Da {Mc 8,27|ὁδός} a {Mc 10,52|ὁδός} «la via» sarà il cammino di Gesù verso Gerusalemme.
+σου = tua
+
+## 3
+φωνὴ = voce
+  + Da {Is 40,3|φωνή}. Poche righe dopo un’altra voce, dal cielo, dirà chi è Gesù ({Mc 1,11|φωνή}).
+βοῶντος = di uno che grida
+  + Lo stesso verbo torna solo per il grido di Gesù sulla croce ({Mc 15,34|βοάω}).
+ἐν = in
+τῇ = il
+ἐρήμῳ = deserto
+  + Aggettivo usato come nome, con χώρα sottinteso. Nella LXX è il luogo dell’esodo; in {Os 2,16|ἔρημος} quello in cui Dio riporta Israele per parlargli al cuore.
+  ? Il deserto è il luogo della voce o quello della strada?
+  - Una voce grida nel deserto: così la LXX e Marco, che la applica a Giovanni.
+  - Una voce grida: «Nel deserto preparate la via». Così divide il testo ebraico, e così lo leggeva la comunità di Qumran.
+  ~ Con la prima divisione la profezia descrive Giovanni; con la seconda parla del ritorno degli esuli da Babilonia attraverso il deserto.
+  > Qui segue la prima, che è quella di Marco.
+Ἑτοιμάσατε = preparate; aoristo, un comando da eseguire
+  + Lo stesso verbo servirà per la sala della Pasqua ({Mc 14,15|ἑτοιμάζω}).
+τὴν = la
+ὁδὸν = via
+κυρίου = del Signore
+  + In {Is 40,3|κύριος} κύριος sta per il nome proprio di Dio. Riferita a Giovanni che prepara la venuta di Gesù, la parola dà a Gesù un titolo di Dio, ma Marco non lo spiega.
+εὐθείας = diritti
+  + È lo stesso aggettivo da cui nasce l’avverbio εὐθύς, «subito», che Marco ripete di continuo.
+ποιεῖτε = fate, rendete; presente, un impegno che dura
+τὰς = i
+τρίβους = sentieri battuti
+αὐτοῦ = suoi
+  + La LXX ha «i sentieri del nostro Dio» ({Is 40,3|θεός}). Con «suoi» la frase può riferirsi più facilmente a Gesù.
+
+## 4
+ἐγένετο = venne, comparve
+  + Con questo verbo comincia anche il Giovanni del quarto Vangelo: {Gv 1,6|γίνομαι}.
+Ἰωάννης = Giovanni
+ὁ = il; può sostantivare il participio che segue
+βαπτίζων = che battezza, che stava battezzando
+  ? «Il Battista» o «che battezzava»?
+  - Un soprannome: «Giovanni, il battezzatore». Marco usa così il participio in {Mc 6,14|βαπτίζω}, accanto al nome βαπτιστής di {Mc 6,25}.
+  - Un’azione: «Giovanni stava battezzando nel deserto e predicando». Favorisce questo senso la congiunzione καί, che molti manoscritti hanno prima di «predicando».
+  ~ Poco nella sostanza. Cambia se la frase presenta un personaggio già noto o racconta che cosa faceva.
+  > Intende il participio come azione.
+ἐν = in
+τῇ = il
+ἐρήμῳ = deserto
+κηρύσσων = proclamando, come un araldo
+  + È il verbo di Giovanni, poi di Gesù ({Mc 1,14|κηρύσσω}), dei Dodici ({Mc 3,14|κηρύσσω}) e perfino del lebbroso guarito ({Mc 1,45|κηρύσσω}).
+βάπτισμα = un’immersione, un battesimo
+  + Gesù userà la parola per la propria morte: {Mc 10,38|βάπτισμα}.
+μετανοίας = di conversione: che esprime e chiede un cambiamento di vita
+  + Dietro c’è l’appello dei profeti a «ritornare» a Dio. Il greco parla di mente, l’ebraico *šûb* di direzione: vedi {Ger 3,14}.
+εἰς = per, in vista di
+ἄφεσιν = remissione, perdono
+  + In {Lv 25,10|ἄφεσις} è la liberazione dell’anno giubilare, in {Is 61,1|ἄφεσις} quella dei prigionieri. Il perdono dei peccati è pensato come un rilascio.
+ἁμαρτιῶν = dei peccati
+
+## 5
+καὶ = e
+ἐξεπορεύετο = usciva, continuava a uscire; imperfetto, un flusso continuo
+  + Uscire verso il deserto ripete il movimento dell’esodo ({Es 13,4|ἐκπορεύομαι}).
+πρὸς = verso, da
+αὐτὸν = lui
+πᾶσα = tutta
+ἡ = la
+Ἰουδαία = giudea, della Giudea; qui aggettivo di χώρα
+χώρα = regione
+καὶ = e
+οἱ = gli
+Ἱεροσολυμῖται = abitanti di Gerusalemme
+πάντες = tutti; un’iperbole che dà l’idea della folla
+καὶ = e
+ἐβαπτίζοντο = si facevano battezzare
+  + Imperfetto: una persona dopo l’altra. In {2Re 5,14|βαπτίζω} Naamàn si immerge nello stesso fiume e guarisce dalla lebbra.
+ὑπ’ = da, per opera di
+αὐτοῦ = lui
+ἐν = in
+τῷ = il
+Ἰορδάνῃ = Giordano
+  + È il fiume che Israele attraversò per entrare nella terra promessa ({Gs 3,17|Ἰορδάνης}).
+ποταμῷ = fiume
+ἐξομολογούμενοι = confessando, riconoscendo apertamente
+  + Nella LXX lo stesso verbo vale spesso «lodare» Dio: {Sal 106,1|ἐξομολογέω}. Riconoscere il proprio peccato e riconoscere la grandezza di Dio si dicono con una sola parola.
+τὰς = i
+ἁμαρτίας = peccati
+αὐτῶν = loro
+
+## 6
+καὶ = e
+ἦν = era
+ὁ = -
+Ἰωάννης = Giovanni
+ἐνδεδυμένος = vestito, con addosso; il perfetto indica il suo abito abituale
+τρίχας = peli
+  + Il mantello di pelo era l’abito dei profeti: {Zc 13,4} lo cita per chi si finge tale.
+καμήλου = di cammello
+καὶ = e
+ζώνην = una cintura
+  + Le parole sono quasi le stesse usate per Elia: {2Re 1,8|ζώνη}.
+δερματίνην = di pelle
+  + In {2Re 1,8|δερμάτινος} la cintura di pelle basta al re per riconoscere Elia.
+περὶ = intorno a
+τὴν = i
+ὀσφὺν = fianchi
+  + Anche questa parola viene dal ritratto di Elia ({2Re 1,8|ὀσφύς}).
+αὐτοῦ = suoi
+καὶ = e
+ἔσθων = mangiando: si nutriva di
+ἀκρίδας = cavallette
+  + Sono fra i pochi insetti permessi dalla Legge ({Lv 11,22|ἀκρίς}).
+καὶ = e
+μέλι = miele
+  + È il cibo della terra promessa ({Es 3,8|μέλι}), qui però trovato nel deserto.
+ἄγριον = selvatico; di api non allevate o, secondo alcuni, una resina dolce di certe piante
+
+## 7
+καὶ = e
+ἐκήρυσσεν = proclamava; imperfetto, era il suo annuncio di sempre
+λέγων = dicendo; introduce il discorso diretto
+Ἔρχεται = viene; presente per un futuro che è ormai certo
+ὁ = il
+ἰσχυρότερός = più forte
+  + In {Mc 3,27|ἰσχυρός} Gesù parlerà dell’«uomo forte» che va legato: è Satana, e serve qualcuno più forte per batterlo.
+μου = di me; genitivo di paragone
+ὀπίσω = dietro, dopo
+  + Qui il senso è di tempo. Ma «andare dietro a qualcuno» è anche il modo di dire «essere discepolo», come in {Mc 1,17|ὀπίσω}: Gesù potrebbe essere stato per un periodo nel gruppo di Giovanni.
+μου = di me
+οὗ = del quale
+οὐκ = non
+εἰμὶ = sono
+ἱκανὸς = degno, all’altezza
+κύψας = chinandomi
+  + Solo Marco aggiunge questo gesto, che rende visibile la distanza.
+λῦσαι = sciogliere, slegare
+  + Un detto rabbinico permette al discepolo ogni servizio che uno schiavo rende al padrone, tranne sciogliergli i sandali (Talmud babilonese, *Ketubot* 96a). Giovanni si dichiara indegno persino di quello.
+τὸν = il
+ἱμάντα = laccio
+  + In {Is 5,27|ἱμάς} il laccio dei sandali è un particolare dell’esercito che avanza.
+τῶν = dei
+ὑποδημάτων = sandali
+αὐτοῦ = suoi
+
+## 8
+ἐγὼ = io; espresso per contrasto con αὐτός
+ἐβάπτισα = ho battezzato
+ὑμᾶς = voi
+ὕδατι = con acqua; dativo senza preposizione
+  + In {Ez 36,25|ὕδωρ} l’acqua pura e lo spirito nuovo sono promessi insieme.
+αὐτὸς = lui, egli invece
+δὲ = ma
+βαπτίσει = battezzerà
+  + La promessa sarà ripresa dal Risorto in {At 1,5|βαπτίζω}.
+ὑμᾶς = voi
+ἐν = in, con
+  ? «Con lo Spirito» o «nello Spirito»?
+  - «Con»: ἐν strumentale, in parallelo con l’acqua. Lo Spirito è il mezzo.
+  - «In»: ἐν locale. Si è immersi nello Spirito come nell’acqua del fiume.
+  ~ L’acqua qui è al dativo semplice, lo Spirito con ἐν, ma i manoscritti oscillano in entrambi i punti. Il verbo «immergere» tiene viva l’immagine del luogo.
+  > Distingue: «con» per l’acqua, «in» per lo Spirito.
+πνεύματι = Spirito
+  + I profeti annunciavano per gli ultimi tempi uno spirito versato su tutti: {Gl 3,1|πνεῦμα}; {Ez 36,26-27|πνεῦμα}.
+ἁγίῳ = santo
+  + L’espressione «Spirito santo» è rara nell’Antico Testamento: {Is 63,10|ἅγιος}; {Sal 51,13|ἅγιος}.
+
+## 9
+Καὶ = e
+ἐγένετο = avvenne che
+  + Avvio narrativo ricalcato sull’ebraico *wayehî*, frequente nella LXX: {Gen 22,1|γίνομαι}. Dà al racconto un tono biblico.
+ἐν = in
+ἐκείναις = quelli
+ταῖς = i
+ἡμέραις = giorni
+ἦλθεν = venne
+Ἰησοῦς = Gesù
+  + È la sua prima comparsa nel racconto, senza titoli e senza presentazioni.
+ἀπὸ = da
+Ναζαρὲτ = Nazaret
+  + Il villaggio non è mai nominato nell’Antico Testamento. In {Gv 1,46|Ναζαρέτ} Natanaele si chiede se possa uscirne qualcosa di buono.
+τῆς = della
+Γαλιλαίας = Galilea
+  + Tutta la Giudea va da Giovanni; dalla Galilea, per quanto dice Marco, viene uno solo.
+καὶ = e
+ἐβαπτίσθη = fu battezzato
+εἰς = in; l’idea è di entrare nell’acqua
+τὸν = il
+Ἰορδάνην = Giordano
+ὑπὸ = da
+Ἰωάννου = Giovanni
+
+## 10
+καὶ = e
+εὐθὺς = subito
+  + È la firma dello stile di Marco: in questo capitolo l’avverbio torna undici volte. Non sempre indica rapidità; spesso serve solo a legare una scena alla successiva.
+ἀναβαίνων = mentre saliva
+  + Salire e scendere si rispondono: Gesù sale dall’acqua, lo Spirito scende ({Mc 1,10|καταβαίνω}).
+ἐκ = da
+τοῦ = l’
+ὕδατος = acqua
+εἶδεν = vide; il soggetto è Gesù
+  + In Marco la visione è solo sua. In {Gv 1,32|πνεῦμα} anche il Battista vede lo Spirito scendere.
+σχιζομένους = che si squarciavano
+  + Matteo e Luca dicono «aprirsi» ({Mt 3,16}; {Lc 3,21}); Marco usa un verbo più violento, che riapparirà una sola volta: per il velo del tempio alla morte di Gesù ({Mc 15,38|σχίζω}). In {Es 14,21|σχίζω} si divide così il mar Rosso.
+τοὺς = i
+οὐρανοὺς = cieli
+  + Il plurale ricalca l’ebraico *šāmayim*. Il gesto è chiesto a Dio in {Is 63,19|οὐρανός}.
+καὶ = e
+τὸ = lo
+πνεῦμα = Spirito
+ὡς = come
+περιστερὰν = una colomba
+  + Il paragone può riguardare la forma o il movimento. Luca precisa: «in forma corporea» ({Lc 3,22|περιστερά}).
+καταβαῖνον = che scendeva
+  + In {Is 63,14|καταβαίνω}, poco prima della preghiera perché il cielo si apra, è lo spirito del Signore che scende e guida il popolo.
+εἰς = verso
+  ? Lo Spirito scende «su», «verso» o «dentro» Gesù?
+  - «Verso» o «su»: nella lingua del tempo εἰς si scambia spesso con altre preposizioni. Matteo, Luca e molti manoscritti di Marco hanno ἐπί, «su».
+  - «In», «dentro»: è il senso proprio di εἰς. Lo Spirito prende dimora in Gesù.
+  ~ La seconda lettura è più forte e prepara il versetto 12, dove lo Spirito spinge Gesù. Non significa però che Gesù sia stato adottato come Figlio in quel momento, idea che la Chiesa ha respinto (CCC 465).
+  > Sceglie «verso».
+αὐτόν = lui
+
+## 11
+καὶ = e
+φωνὴ = una voce
+  + Tornerà nella trasfigurazione, rivolta questa volta ai discepoli: {Mc 9,7|φωνή}.
+ἐγένετο = venne, si fece sentire
+ἐκ = da
+τῶν = i
+οὐρανῶν = cieli
+Σὺ = tu
+  + In {Mt 3,17} la voce parla di Gesù ai presenti: «questi è». Qui parla a lui.
+εἶ = sei
+ὁ = il
+υἱός = figlio
+  + Riprende {Sal 2,7|υἱός}, dove Dio si rivolge al re d’Israele. Marco non aggiunge la frase seguente del salmo, «oggi ti ho generato».
+μου = mio
+ὁ = l’
+ἀγαπητός = amato
+  + Detto di un figlio, spesso significa «l’unico»: così è chiamato Isacco in {Gen 22,2|ἀγαπητός}. Nella parabola dei vignaioli il figlio amato è mandato per ultimo e ucciso ({Mc 12,6|ἀγαπητός}).
+ἐν = in
+σοὶ = te
+εὐδόκησα = ho posto la mia compiacenza
+  + Richiama il servo di {Is 42,1}, che nel testo ebraico è colui in cui Dio si compiace.
+  ? Che valore ha l’aoristo?
+  - Un compiacimento che vale da sempre: «in te mi compiaccio». L’aoristo imiterebbe un perfetto ebraico.
+  - Una scelta compiuta: «su di te è caduta la mia scelta», per la missione che ora comincia.
+  ~ La prima lettura guarda al rapporto tra Padre e Figlio, la seconda all’incarico. Non si escludono.
+  > Usa un passato prossimo, che si avvicina alla seconda senza chiudere la prima.
+
+## 12
+Καὶ = e
+εὐθὺς = subito
+τὸ = lo
+πνεῦμα = Spirito
+αὐτὸν = lui
+ἐκβάλλει = caccia fuori, spinge; presente storico
+  + È lo stesso verbo che Marco usa per la cacciata dei demoni ({Mc 1,34|ἐκβάλλω}). Matteo e Luca preferiscono dire che Gesù «fu condotto» ({Mt 4,1}; {Lc 4,1}).
+εἰς = verso, in
+τὴν = il
+ἔρημον = deserto
+
+## 13
+καὶ = e
+ἦν = era, rimase
+ἐν = in
+τῇ = il
+ἐρήμῳ = deserto
+τεσσεράκοντα = quaranta
+  + I giorni di Mosè sul Sinai ({Es 34,28|τεσσεράκοντα}) e del cammino di Elia ({1Re 19,8|τεσσεράκοντα}).
+ἡμέρας = giorni; accusativo di durata
+πειραζόμενος = messo alla prova
+  + Nella LXX Dio mette alla prova Abramo ({Gen 22,1|πειράζω}). Il participio presente fa pensare a una prova che dura tutti i quaranta giorni.
+ὑπὸ = da
+τοῦ = -
+Σατανᾶ = Satana, l’avversario
+  + Matteo e Luca parlano qui del «diavolo», διάβολος: è la traduzione greca dello stesso nome ({Mt 4,1}; {Lc 4,2}).
+καὶ = e
+ἦν = era, stava
+μετὰ = con, in mezzo a
+  + In {Mc 3,14|μετά} «essere con lui» descrive la compagnia dei Dodici: la preposizione non ha in sé nulla di ostile.
+τῶν = le
+θηρίων = bestie selvatiche
+  ? Le bestie sono una minaccia o una compagnia?
+  - Minaccia: dicono quanto il luogo è inospitale. Così le intende un antico commento greco raccolto nella *Catena aurea* di Tommaso d’Aquino.
+  - Pace ritrovata: Gesù vive con gli animali come Adamo prima della colpa, e si annuncia la pace di {Is 11,6-9}.
+  ~ Nel primo caso la frase accresce la durezza della prova. Nel secondo ne lascia intravedere l’esito, che Marco non racconta.
+  > Traduce alla lettera e non prende posizione.
+καὶ = e
+οἱ = gli
+ἄγγελοι = angeli
+  + In {Sal 91,11|ἄγγελος} Dio comanda agli angeli di custodire il giusto; due versetti dopo si parla di leoni e serpenti.
+διηκόνουν = servivano, probabilmente anche con il cibo
+  + Un angelo nutre Elia nel deserto ({1Re 19,7|ἄγγελος}). Il verbo definirà poi la missione di Gesù: {Mc 10,45|διακονέω}.
+αὐτῷ = a lui
+
+## 14
+Καὶ = e
+μετὰ = dopo
+τὸ = l’, il; sostantiva l’infinito
+παραδοθῆναι = essere stato consegnato; infinito aoristo con l’articolo
+  + È il verbo della Passione: Gesù sarà «consegnato» allo stesso modo ({Mc 9,31|παραδίδωμι}; {Mc 14,41|παραδίδωμι}; {Mc 15,15|παραδίδωμι}). Nella LXX è detto anche del servo di {Is 53,12|παραδίδωμι}.
+  ? «Arrestato» o «consegnato»?
+  - «Arrestato»: è il fatto concreto, come racconta {Mc 6,17}.
+  - «Consegnato»: Marco non dice da chi. Il passivo può alludere al disegno di Dio.
+  ~ Con «arrestato» il lettore capisce subito che cosa è successo, ma perde il filo che lega la sorte di Giovanni a quella di Gesù e dei discepoli ({Mc 13,9|παραδίδωμι}).
+  > Sceglie «arrestato».
+τὸν = -
+Ἰωάννην = Giovanni; accusativo, soggetto dell’infinito
+ἦλθεν = venne
+ὁ = -
+Ἰησοῦς = Gesù
+εἰς = in
+τὴν = la
+Γαλιλαίαν = Galilea
+κηρύσσων = proclamando
+τὸ = la
+εὐαγγέλιον = buona notizia
+τοῦ = di
+θεοῦ = Dio; la notizia che viene da Dio e parla di lui
+  + La stessa espressione è cara a Paolo: {Rm 1,1|εὐαγγέλιον}; {1Ts 2,2|εὐαγγέλιον}.
+
+## 15
+καὶ = e
+λέγων = dicendo
+ὅτι = che; qui vale i due punti
+Πεπλήρωται = si è compiuto, è giunto a pienezza; il perfetto indica uno stato raggiunto
+  + L’immagine è quella di una misura che si riempie. Paolo parla di «pienezza del tempo» in {Gal 4,4}.
+ὁ = il
+καιρὸς = tempo stabilito; non il tempo che scorre, ma il momento atteso
+  + Vedi {Dn 7,22|καιρός} ed {Ez 7,12|καιρός}, dove l’arrivo del «tempo» è l’ora di Dio.
+καὶ = e
+ἤγγικεν = si è fatto vicino
+  + Lo stesso perfetto annuncia l’arrivo del traditore in {Mc 14,42|ἐγγίζω}: un istante dopo, Giuda è lì.
+  ? Il regno è vicino o è arrivato?
+  - È vicino, imminente: il verbo significa «avvicinarsi», e chi si avvicina non è ancora giunto.
+  - È già qui: il perfetto esprime un avvicinamento ormai completo. Così intendeva C. H. Dodd. Un detto simile è {Mt 12,28|βασιλεία}, dove il regno «è giunto».
+  ~ È la domanda sul «quando» dell’annuncio di Gesù. Molti vedono nella forma verbale entrambe le cose: il regno è così vicino che si può già rispondere, e la risposta è l’invito che segue.
+  > Sceglie «è vicino».
+ἡ = il
+βασιλεία = regno; più l’atto di regnare che un territorio
+  + Vicino all’aramaico di Daniele ({Dn 2,44|βασιλεία}). In Marco si parla del regno soprattutto in parabole: {Mc 4,11|βασιλεία}; {Mc 4,26|βασιλεία}; {Mc 4,30|βασιλεία}.
+τοῦ = di
+θεοῦ = Dio
+μετανοεῖτε = cambiate mente, convertitevi; presente, un atteggiamento che deve durare
+  + I Dodici ripeteranno lo stesso invito in {Mc 6,12|μετανοέω}.
+καὶ = e
+πιστεύετε = credete, affidatevi
+  + Fede e salvezza si incontreranno di nuovo in {Mc 5,36|πιστεύω} e {Mc 9,23-24|πιστεύω}.
+ἐν = in; costruzione insolita con πιστεύω
+  + Il greco del Nuovo Testamento usa di solito εἰς o il dativo semplice. Qui ἐν ricalca forse una costruzione ebraica, e suggerisce di poggiare la propria fiducia su qualcosa.
+τῷ = la
+εὐαγγελίῳ = buona notizia
+
+## 16
+Καὶ = e
+παράγων = passando
+  + Le chiamate di Marco cominciano così, con Gesù che passa e vede: ancora in {Mc 2,14|παράγω}.
+παρὰ = lungo
+τὴν = il
+θάλασσαν = mare: il lago di Galilea
+  + Marco dice «mare» all’uso ebraico ({Nm 34,11|θάλασσα}); Luca, più preciso, dice «lago» ({Lc 5,1}).
+τῆς = di
+Γαλιλαίας = Galilea
+εἶδεν = vide
+Σίμωνα = Simone; Gesù lo chiamerà Pietro in {Mc 3,16|Σίμων}
+καὶ = e
+Ἀνδρέαν = Andrea
+τὸν = il
+ἀδελφὸν = fratello
+Σίμωνος = di Simone
+ἀμφιβάλλοντας = che gettavano la rete da lancio
+  + Il verbo da solo indica già il gesto: una rete rotonda lanciata dal pescatore perché si apra in cerchio. Nella LXX compare in {Ab 1,17|ἀμφιβάλλω}, sempre per una pesca.
+ἐν = in
+τῇ = il
+θαλάσσῃ = mare, lago
+ἦσαν = erano
+γὰρ = infatti
+ἁλιεῖς = pescatori
+
+## 17
+καὶ = e
+εἶπεν = disse
+αὐτοῖς = a loro
+ὁ = -
+Ἰησοῦς = Gesù
+Δεῦτε = venite, su
+  + Eliseo usa la stessa parola in {2Re 6,19|δεῦτε} per farsi seguire.
+ὀπίσω = dietro
+  + «Venire dietro» è la formula del discepolo. A Pietro che vorrà passare davanti Gesù dirà di tornare al suo posto, «dietro a me» ({Mc 8,33|ὀπίσω}).
+μου = a me
+καὶ = e
+ποιήσω = farò
+  + Con lo stesso verbo, in {Mc 3,14|ποιέω}, Gesù «fa» i Dodici, cioè li costituisce.
+ὑμᾶς = voi
+γενέσθαι = diventare; non un cambiamento immediato, ma una crescita
+ἁλιεῖς = pescatori
+  + In {Ger 16,16|ἁλιεύς} i pescatori sono mandati a catturare i colpevoli. Qui l’immagine è rovesciata.
+ἀνθρώπων = di uomini, di esseri umani
+
+## 18
+καὶ = e
+εὐθὺς = subito
+ἀφέντες = lasciate, dopo aver lasciato
+  + Pietro lo ricorderà in {Mc 10,28|ἀφίημι}: «noi abbiamo lasciato tutto».
+τὰ = le
+δίκτυα = reti
+ἠκολούθησαν = seguirono
+  + L’aoristo segna l’inizio della sequela. Eliseo promette di «seguire» Elia con lo stesso verbo: {1Re 19,20|ἀκολουθέω}.
+αὐτῷ = lui
+
+## 19
+καὶ = e
+προβὰς = andato avanti
+ὀλίγον = un poco
+εἶδεν = vide
+Ἰάκωβον = Giacomo
+  + Porta il nome del patriarca Giacobbe. Sarà il primo dei Dodici a morire, per ordine di Erode Agrippa ({At 12,2|Ἰάκωβος}).
+τὸν = il figlio; l’articolo basta a sottintendere «figlio»
+τοῦ = di
+Ζεβεδαίου = Zebedeo
+καὶ = e
+Ἰωάννην = Giovanni; non il Battista
+τὸν = il
+ἀδελφὸν = fratello
+αὐτοῦ = suo
+καὶ = anche
+αὐτοὺς = loro
+ἐν = in
+τῷ = la
+πλοίῳ = barca
+καταρτίζοντας = mentre rimettevano in ordine
+  + Più che «riparare» vale «rendere pronto all’uso». Le lettere lo usano per le persone da rimettere in piedi: {Gal 6,1|καταρτίζω}.
+τὰ = le
+δίκτυα = reti
+
+## 20
+καὶ = e
+εὐθὺς = subito
+ἐκάλεσεν = chiamò
+  + Il verbo torna in {Mc 2,17|καλέω}: Gesù è venuto a chiamare i peccatori.
+αὐτούς = loro
+καὶ = e
+ἀφέντες = lasciato
+τὸν = il
+πατέρα = padre
+  + Per i primi due la rinuncia è al lavoro, per questi al padre. Vedi la promessa di {Mc 10,29-30|πατήρ}.
+αὐτῶν = loro
+Ζεβεδαῖον = Zebedeo
+ἐν = in
+τῷ = la
+πλοίῳ = barca
+μετὰ = con
+τῶν = i
+μισθωτῶν = lavoratori a giornata, garzoni
+  + Particolare che dà solo Marco. In {Gv 10,12|μισθωτός} è il mercenario, opposto al pastore.
+ἀπῆλθον = se ne andarono
+ὀπίσω = dietro
+αὐτοῦ = a lui
+
+## 21
+Καὶ = e
+εἰσπορεύονται = entrano; presente storico, tipico di Marco
+εἰς = in
+Καφαρναούμ = Cafarnao
+καὶ = e
+εὐθὺς = subito
+τοῖς = il
+σάββασιν = sabato; plurale di forma, singolare di senso
+ἐδίδασκεν = insegnava, si mise a insegnare
+  + Marco dice spesso che Gesù insegna, più di rado che cosa. Il testo greco stampato qui segue l’edizione SBL, che non ha il participio «entrato»; altre edizioni lo hanno, e così la CEI 2008. Il senso non cambia.
+εἰς = in; con valore di stato in luogo
+τὴν = la
+συναγωγήν = sinagoga
+  + In {Mc 6,2|συναγωγή} l’insegnamento in un’altra sinagoga, quella del suo paese, finirà con un rifiuto.
+
+## 22
+καὶ = e
+ἐξεπλήσσοντο = restavano colpiti, erano sbalorditi
+  + È lo stupore ripetuto davanti a Gesù: {Mc 6,2|ἐκπλήσσομαι}; {Mc 7,37|ἐκπλήσσομαι}; {Mc 11,18|ἐκπλήσσομαι}.
+ἐπὶ = per, a motivo di
+τῇ = l’
+διδαχῇ = insegnamento; il contenuto e insieme il modo
+αὐτοῦ = suo
+ἦν = era; con διδάσκων forma un imperfetto perifrastico
+γὰρ = infatti
+διδάσκων = che insegnava
+αὐτοὺς = loro
+ὡς = come
+ἐξουσίαν = autorità
+  + Non il potere esercitato con la forza, ma il diritto di parlare e agire. In {Dn 7,14|ἐξουσία} è data al «figlio dell’uomo»; Gesù la rivendica in {Mc 2,10|ἐξουσία}, e in {Mc 11,28|ἐξουσία} gli chiederanno da chi l’abbia ricevuta.
+ἔχων = uno che ha
+καὶ = e
+οὐχ = non
+ὡς = come
+οἱ = gli
+γραμματεῖς = scribi, i maestri della Legge
+  + È la prima comparsa di un gruppo che accompagnerà il Vangelo quasi sempre come avversario; con un’eccezione, in {Mc 12,34}, dopo la domanda di uno di loro ({Mc 12,28|γραμματεύς}).
+
+## 23
+καὶ = e
+εὐθὺς = subito, ed ecco
+ἦν = c’era
+ἐν = in
+τῇ = la
+συναγωγῇ = sinagoga
+αὐτῶν = loro
+ἄνθρωπος = un uomo
+ἐν = con, in potere di; ricalca l’uso ebraico
+πνεύματι = uno spirito
+ἀκαθάρτῳ = impuro
+  + «Spirito impuro» si legge già in {Zc 13,2|ἀκάθαρτος}, dove Dio promette di farlo sparire dal paese.
+καὶ = e
+ἀνέκραξεν = gridò
+
+## 24
+λέγων = dicendo
+Τί = che cosa
+  + «Che cosa a noi e a te?» è un modo di dire ebraico: «che cosa c’è tra noi e te?», «lasciaci in pace». La vedova di Sarepta lo dice a Elia in {1Re 17,18|τίς}, temendo che il profeta sia venuto a farle del male. Vedi anche {Gdc 11,12|τίς} e, con altro tono, {Gv 2,4|τίς}.
+ἡμῖν = a noi; un solo spirito parla a nome di tutti
+καὶ = e
+σοί = a te
+Ἰησοῦ = Gesù
+Ναζαρηνέ = di Nazaret
+  + Con lo stesso nome lo indicherà il giovane al sepolcro: {Mc 16,6|Ναζαρηνός}.
+ἦλθες = sei venuto
+  ? È una domanda o un’affermazione?
+  - Domanda: «Sei venuto a rovinarci?».
+  - Affermazione: «Sei venuto a rovinarci». I manoscritti più antichi quasi non hanno punteggiatura, e il greco è identico.
+  ~ Da domanda esprime paura; da affermazione è già una resa, e concorda con il seguito: «so chi sei».
+  > La intende come domanda.
+ἀπολέσαι = a distruggere, a mandare in rovina; infinito di scopo
+  + In {Mc 3,6|ἀπόλλυμι} saranno altri a cercare come distruggere Gesù.
+ἡμᾶς = noi
+οἶδά = so
+σε = te; anticipa il soggetto della frase seguente: «ti conosco, chi sei»
+τίς = chi
+  + La domanda «chi è costui?» percorre la prima metà del libro, fino a {Mc 4,41|τίς} e {Mc 8,29|τίς}. Gli spiriti conoscono già la risposta.
+εἶ = sei
+ὁ = il
+ἅγιος = santo
+  + Nella LXX Aronne, il sacerdote, è chiamato «santo del Signore» ({Sal 106,16|ἅγιος}). In {Gv 6,69|ἅγιος} è la confessione di Pietro.
+τοῦ = di
+θεοῦ = Dio
+
+## 25
+καὶ = e
+ἐπετίμησεν = sgridò, comandò con durezza
+  + Nella LXX è Dio che «minaccia» il mare o Satana: {Sal 106,9|ἐπιτιμάω}; {Zc 3,2|ἐπιτιμάω}. In {Mc 4,39|ἐπιτιμάω} Gesù farà lo stesso con il vento.
+αὐτῷ = a lui
+ὁ = -
+Ἰησοῦς = Gesù
+λέγων = dicendo
+Φιμώθητι = taci; alla lettera «sii messo a tacere», con la museruola
+  + Il verbo è usato per il bue in {Dt 25,4|φιμόω}. Gesù lo ripeterà al mare in tempesta: {Mc 4,39|φιμόω}.
+καὶ = e
+ἔξελθε = esci
+  + L’ordine è breve, senza formule né invocazioni.
+ἐξ = da
+αὐτοῦ = lui
+
+## 26
+καὶ = e
+σπαράξαν = dopo averlo scosso con violenza
+  + Ancora in {Mc 9,26|σπαράσσω}, per il ragazzo che sembrerà morto.
+αὐτὸν = lui
+τὸ = lo
+πνεῦμα = spirito
+τὸ = quello
+ἀκάθαρτον = impuro
+καὶ = e
+φωνῆσαν = gridando
+φωνῇ = con voce
+  + Accanto al verbo della stessa radice rinforza l’idea, come spesso nella Bibbia greca. Un «grido a gran voce» sarà anche l’ultimo di Gesù ({Mc 15,37|φωνή}).
+μεγάλῃ = grande, forte
+ἐξῆλθεν = uscì
+ἐξ = da
+αὐτοῦ = lui
+
+## 27
+καὶ = e
+ἐθαμβήθησαν = furono presi da stupore e timore
+  + Solo Marco, nel Nuovo Testamento, usa questo verbo: {Mc 10,24|θαμβέομαι}; {Mc 10,32|θαμβέομαι}.
+ἅπαντες = tutti
+ὥστε = così che
+συζητεῖν = discutere, chiedersi a vicenda
+πρὸς = fra
+ἑαυτοὺς = di loro
+λέγοντας = dicendo
+Τί = che cosa
+ἐστιν = è
+τοῦτο = questo
+διδαχὴ = un insegnamento
+καινή = nuovo, di una novità mai vista
+  + Non νέος, «recente», ma καινός: il termine del vino nuovo per otri nuovi ({Mc 2,22|καινός}) e del «cuore nuovo» in {Ez 36,26|καινός}.
+κατ’ = secondo, con
+ἐξουσίαν = autorità
+  ? A che cosa si unisce «con autorità»?
+  - Alla frase prima: «un insegnamento nuovo, con autorità! Comanda perfino agli spiriti».
+  - Alla frase dopo: «un insegnamento nuovo! Con autorità comanda perfino agli spiriti». Così divide l’edizione SBL, il testo che leggi qui.
+  ~ Nel primo caso è autorevole la parola, come già al versetto 22; nel secondo il comando. Marco vuole mostrare che le due cose sono una sola.
+  > Unisce «con autorità» all’insegnamento.
+καὶ = anche, perfino
+τοῖς = agli
+πνεύμασι = spiriti
+τοῖς = quelli
+ἀκαθάρτοις = impuri
+ἐπιτάσσει = dà ordini
+  + È parola da comando militare. In {Mc 9,25|ἐπιτάσσω} Gesù dirà: «io ti ordino».
+καὶ = e
+ὑπακούουσιν = obbediscono
+  + Lo diranno anche del vento e del mare in {Mc 4,41|ὑπακούω}.
+αὐτῷ = a lui
+
+## 28
+καὶ = e
+ἐξῆλθεν = uscì, si sparse
+ἡ = la
+ἀκοὴ = fama; alla lettera «ciò che si sente dire»
+αὐτοῦ = di lui
+εὐθὺς = subito
+πανταχοῦ = dappertutto
+εἰς = in
+ὅλην = tutta
+τὴν = la
+περίχωρον = regione circostante
+τῆς = della
+Γαλιλαίας = Galilea; o la Galilea intera, o i dintorni di Cafarnao che sono in Galilea
+
+## 29
+Καὶ = e
+εὐθὺς = subito
+ἐκ = da
+τῆς = la
+συναγωγῆς = sinagoga
+ἐξελθόντες = usciti
+ἦλθον = andarono
+εἰς = in
+τὴν = la
+οἰκίαν = casa
+  + La casa sarà in Marco un luogo di insegnamento e di incontro: {Mc 2,15|οἰκία}; {Mc 7,24|οἰκία}; {Mc 9,33|οἰκία}.
+Σίμωνος = di Simone
+καὶ = e
+Ἀνδρέου = di Andrea
+μετὰ = con
+Ἰακώβου = Giacomo
+καὶ = e
+Ἰωάννου = Giovanni
+
+## 30
+ἡ = la
+δὲ = ora
+πενθερὰ = suocera
+Σίμωνος = di Simone
+κατέκειτο = stava a letto; imperfetto, uno stato che dura
+πυρέσσουσα = con la febbre
+  + La febbre era considerata una malattia, non un sintomo. In {Dt 28,22|πυρετός} è tra i mali minacciati a chi rompe l’alleanza.
+καὶ = e
+εὐθὺς = subito
+λέγουσιν = dicono; soggetto generico: «gli parlano di lei»
+αὐτῷ = a lui
+περὶ = riguardo a
+αὐτῆς = lei
+
+## 31
+καὶ = e
+προσελθὼν = avvicinatosi
+ἤγειρεν = fece alzare
+  + È uno dei due verbi della risurrezione: {Mc 16,6|ἐγείρω}. Marco lo usa per i malati rimessi in piedi, come in {Mc 2,11|ἐγείρω} e {Mc 9,27|ἐγείρω}, e il lettore cristiano sentiva l’eco.
+αὐτὴν = lei
+κρατήσας = avendole afferrato
+  + Stesso gesto con la figlia di Giairo ({Mc 5,41|κρατέω}) e con il ragazzo epilettico ({Mc 9,27|κρατέω}).
+τῆς = la
+χειρός = mano; genitivo della parte che si afferra
+  + In {Is 42,6|χείρ} Dio prende per mano il suo servo.
+καὶ = e
+ἀφῆκεν = lasciò
+αὐτὴν = lei
+ὁ = la
+πυρετός = febbre
+καὶ = e
+διηκόνει = si mise a servire
+  + È lo stesso verbo degli angeli nel deserto ({Mc 1,13|διακονέω}). In {Mc 15,41|διακονέω} indicherà le donne che seguono Gesù fino alla croce: qui si parla di un pasto, ma la parola va oltre.
+αὐτοῖς = a loro
+
+## 32
+Ὀψίας = sera; con γενομένης forma un genitivo assoluto
+δὲ = poi
+γενομένης = venuta
+ὅτε = quando
+ἔδυ = tramontò
+  + La seconda indicazione precisa la prima: non solo era sera, il sole era già tramontato e il sabato finito. Marco ama queste coppie, come in {Mc 1,35|πρωΐ}.
+ὁ = il
+ἥλιος = sole
+ἔφερον = portavano; imperfetto, un arrivo dopo l’altro
+πρὸς = da
+αὐτὸν = lui
+πάντας = tutti
+τοὺς = quelli che
+κακῶς = male
+ἔχοντας = stavano; κακῶς ἔχειν significa «essere malato»
+  + L’espressione torna in {Mc 2,17|κακῶς}, dove i malati sono i peccatori che hanno bisogno del medico.
+καὶ = e
+τοὺς = quelli
+δαιμονιζομένους = tormentati dai demoni
+  + Marco li tiene distinti dai malati, qui e al versetto 34.
+
+## 33
+καὶ = e
+ἦν = era
+ὅλη = tutta
+ἡ = la
+πόλις = città
+ἐπισυνηγμένη = radunata insieme
+  + Il verbo contiene la parola «sinagoga»: dopo l’assemblea nella sinagoga, eccone un’altra alla porta di una casa. In {Mc 13,27|ἐπισυνάγω} indicherà la raccolta degli eletti.
+πρὸς = davanti a
+τὴν = la
+θύραν = porta
+
+## 34
+καὶ = e
+ἐθεράπευσεν = guarì, si prese cura di
+πολλοὺς = molti
+  + Al versetto 32 gliene portano «tutti», qui ne guarisce «molti». Non è per forza una limitazione: nelle lingue semitiche «molti» può voler dire «tutti quanti, che erano molti». Matteo infatti scrive «tutti» ({Mt 8,16|πᾶς}). Vedi anche {Mc 10,45|πολύς}.
+κακῶς = male
+ἔχοντας = che stavano
+ποικίλαις = varie, di ogni genere
+νόσοις = da malattie; dativo di causa
+καὶ = e
+δαιμόνια = demoni
+πολλὰ = molti
+ἐξέβαλεν = scacciò
+καὶ = e
+οὐκ = non
+ἤφιεν = permetteva; imperfetto, un divieto ripetuto
+λαλεῖν = di parlare
+τὰ = ai
+δαιμόνια = demoni; in greco è accusativo, soggetto dell’infinito
+ὅτι = perché; oppure «che», se dipende da «parlare»: non li lasciava dire che lo conoscevano
+ᾔδεισαν = sapevano, conoscevano; piuccheperfetto con valore di imperfetto
+αὐτόν = lui
+  + Alcuni manoscritti, tra cui il Vaticano, aggiungono «essere il Cristo». È una spiegazione che combacia con {Lc 4,41|Χριστός}, da cui può essere stata presa.
+
+## 35
+Καὶ = e
+πρωῒ = di primo mattino
+  + È anche l’ora in cui le donne andranno al sepolcro ({Mc 16,2|πρωΐ}).
+ἔννυχα = quando era ancora notte
+  + Parola rara: nel Nuovo Testamento si trova solo qui.
+λίαν = molto, del tutto
+ἀναστὰς = alzatosi
+  + Come ἐγείρω, è anche un verbo della risurrezione: {Mc 8,31|ἀνίστημι}.
+ἐξῆλθεν = uscì
+καὶ = e
+ἀπῆλθεν = se ne andò
+εἰς = in
+ἔρημον = deserto, solitario
+  + Intorno a Cafarnao non c’è un deserto. La parola riporta però il lettore ai versetti 3-13; più avanti sarà il luogo del riposo e dei pani ({Mc 6,31-32|ἔρημος}).
+τόπον = luogo
+κἀκεῖ = e là
+προσηύχετο = pregava; imperfetto: rimase a pregare
+  + Marco mostra Gesù che prega da solo tre volte, all’inizio, a metà e alla fine: qui, in {Mc 6,46|προσεύχομαι} e al Getsèmani ({Mc 14,35|προσεύχομαι}).
+
+## 36
+καὶ = e
+κατεδίωξεν = si mise a cercarlo, gli diede la caccia
+  + È un verbo forte: nella LXX indica quasi sempre l’inseguimento di un nemico, come il faraone in {Es 14,8|καταδιώκω}. In {Sal 23,6|καταδιώκω} è invece la misericordia di Dio a inseguire l’uomo.
+αὐτὸν = lui
+Σίμων = Simone
+καὶ = e
+οἱ = quelli
+μετ’ = con
+  + Marco non dice «discepoli», parola che comparirà solo in {Mc 2,15|μαθητής}.
+αὐτοῦ = lui
+
+## 37
+καὶ = e
+εὗρον = trovarono
+αὐτὸν = lui
+καὶ = e
+λέγουσιν = dicono
+αὐτῷ = a lui
+ὅτι = che; introduce il discorso diretto
+Πάντες = tutti
+ζητοῦσίν = cercano
+  + In Marco «cercare Gesù» ha spesso qualcosa di sbagliato: chi lo cerca vuole trattenerlo, metterlo alla prova o ucciderlo ({Mc 3,32|ζητέω}; {Mc 8,11|ζητέω}; {Mc 11,18|ζητέω}). L’ultima volta sarà detto alle donne: {Mc 16,6|ζητέω}.
+σε = te
+
+## 38
+καὶ = e
+λέγει = dice
+αὐτοῖς = a loro
+Ἄγωμεν = andiamo; congiuntivo esortativo
+  + La stessa parola chiude la preghiera del Getsèmani: {Mc 14,42|ἄγω}.
+ἀλλαχοῦ = altrove
+εἰς = in
+τὰς = i
+ἐχομένας = vicini; alla lettera «che si tengono accanto»
+κωμοπόλεις = villaggi grandi, borghi
+  + Parola unica nella Bibbia greca: più di un villaggio, meno di una città.
+ἵνα = perché, affinché
+καὶ = anche
+ἐκεῖ = là
+κηρύξω = io annunci
+  + Gesù mette al primo posto l’annuncio, non le guarigioni.
+εἰς = per; con τοῦτο indica lo scopo
+τοῦτο = questo
+γὰρ = infatti
+ἐξῆλθον = sono uscito
+  ? Uscito da dove?
+  - Da Cafarnao, quella mattina: riprende il verbo del versetto 35.
+  - Dal Padre: Gesù parla della sua missione, come in {Gv 8,42|ἐξέρχομαι}.
+  ~ Nel primo caso è una risposta pratica a Simone, nel secondo una parola su chi è Gesù. Luca intende nel secondo modo ({Lc 4,43|ἀποστέλλω}).
+  > Traduce con «venire», un verbo più ampio che lascia spazio alla seconda lettura.
+
+## 39
+καὶ = e
+ἦλθεν = andò
+κηρύσσων = proclamando
+εἰς = in
+τὰς = le
+συναγωγὰς = sinagoghe
+αὐτῶν = loro
+εἰς = per, attraverso
+ὅλην = tutta
+τὴν = la
+Γαλιλαίαν = Galilea
+καὶ = e
+τὰ = i
+δαιμόνια = demoni
+ἐκβάλλων = scacciando
+  + Parola e liberazione stanno insieme anche nell’incarico dato ai Dodici ({Mc 3,14-15|ἐκβάλλω}).
+
+## 40
+Καὶ = e
+ἔρχεται = viene; presente storico
+πρὸς = da
+αὐτὸν = lui
+λεπρὸς = un lebbroso
+  + Doveva tenersi lontano da tutti: {Lv 13,45-46|λεπρός}. Che si avvicini è già una trasgressione, o un atto di fiducia.
+παρακαλῶν = supplicando
+αὐτὸν = lui
+καὶ = e
+γονυπετῶν = cadendo in ginocchio
+  + Lo farà anche l’uomo ricco in {Mc 10,17|γονυπετέω}.
+λέγων = dicendo
+αὐτῷ = a lui
+ὅτι = che; introduce il discorso diretto
+Ἐὰν = se
+θέλῃς = vuoi; ἐάν con il congiuntivo lascia la cosa aperta
+  + Il lebbroso non dubita che Gesù possa, chiede se voglia. In {Mc 9,22|δύναμαι} un padre farà la domanda opposta: «se puoi».
+δύνασαί = puoi
+με = me
+καθαρίσαι = purificare
+  + Non chiede di essere «guarito» ma «reso puro», cioè riammesso fra gli altri e nel culto. Il verbo è quello di Naamàn: {2Re 5,10|καθαρίζω}.
+
+## 41
+καὶ = e
+ὀργισθεὶς = adirato, preso da sdegno
+  + Marco parla altrove senza imbarazzo dell’ira di Gesù ({Mc 3,5}) e della sua indignazione ({Mc 10,14}). La sua compassione è in {Mc 6,34} e {Mc 8,2}.
+  ? Gesù provò ira o compassione?
+  - Compassione, σπλαγχνισθείς: si legge in quasi tutti i manoscritti, compresi i più antichi. La parola viene da σπλάγχνα, «viscere».
+  - Ira, ὀργισθείς: in greco si legge solo nel codice di Beza, del V secolo circa, con pochi manoscritti latini antichi. Chi la difende, come Bart Ehrman, osserva che un copista avrebbe cambiato più facilmente «ira» in «compassione» che il contrario. Matteo e Luca, nel racconto parallelo, non hanno né l’una né l’altra.
+  ~ Se è ira, non è detto che sia contro il malato: può essere contro il male che lo ha escluso. Uno studio di Nathan Johnson (*New Testament Studies*, 2017) ha riesaminato i testimoni e conclude per la compassione. L’edizione SBL, il testo che leggi qui, sceglie l’ira; Nestle-Aland la compassione.
+  > Segue la compassione, come la grande maggioranza dei manoscritti.
+ἐκτείνας = tesa, avendo steso
+  + Nella LXX è il gesto con cui Dio, o Mosè, libera Israele: {Es 14,21|ἐκτείνω}. In {Mc 3,5|ἐκτείνω} sarà il malato a stendere la mano.
+τὴν = la
+χεῖρα = mano
+αὐτοῦ = lui; dipende da ἥψατο, oppure è «sua» e si unisce a χεῖρα
+ἥψατο = toccò
+  + Chi toccava un impuro diventava impuro ({Lv 5,3|ἅπτω}). Qui accade il contrario. In {Mc 5,27|ἅπτω} sarà una donna impura a toccare Gesù.
+καὶ = e
+λέγει = dice
+αὐτῷ = a lui
+Θέλω = lo voglio
+  + Risponde parola per parola alla richiesta: «se vuoi», «voglio».
+καθαρίσθητι = sii purificato
+  + Passivo: può sottintendere Dio come autore. Vedi {2Re 5,13|καθαρίζω}.
+
+## 42
+καὶ = e
+εὐθὺς = subito
+ἀπῆλθεν = se ne andò
+ἀπ’ = da
+αὐτοῦ = lui
+ἡ = la
+λέπρα = lebbra
+  + Il termine greco traduce l’ebraico *ṣāraʿat*, che riunisce varie malattie della pelle ({Lv 13,2|λέπρα}).
+καὶ = e
+ἐκαθαρίσθη = fu purificato
+
+## 43
+καὶ = e
+ἐμβριμησάμενος = ammonendo con durezza, quasi fremendo
+  + Nella LXX il verbo compare una sola volta, in una delle due versioni greche di Daniele ({Dn 11,30|ἐμβριμάομαι}). In {Mc 14,5|ἐμβριμάομαι} esprime irritazione contro la donna del profumo; in {Gv 11,33|ἐμβριμάομαι} è il fremito di Gesù davanti alla morte di Lazzaro.
+  ? Quanto è duro Gesù?
+  - Molto: il verbo indica collera o forte agitazione. Si accorda con «adirato» del versetto 41.
+  - Meno: è un ordine severo, reso così insistente dal divieto che segue.
+  ~ È il punto che ha spinto alcuni a preferire la lettura «ira», e altri a pensare che quella lettura sia nata proprio da qui.
+  > Segue la seconda via: un ammonimento severo.
+αὐτῷ = lui
+εὐθὺς = subito
+ἐξέβαλεν = mandò via, cacciò
+  + È di nuovo il verbo degli esorcismi, qui forse solo «congedò in fretta».
+αὐτόν = lui
+
+## 44
+καὶ = e
+λέγει = dice
+αὐτῷ = a lui
+Ὅρα = bada
+μηδενὶ = a nessuno
+μηδὲν = niente; la doppia negazione rinforza
+  + Il silenzio torna dopo altri miracoli: {Mc 5,43|μηδείς}; {Mc 7,36|μηδείς}.
+εἴπῃς = dire; congiuntivo aoristo di divieto
+ἀλλὰ = ma
+ὕπαγε = va’
+σεαυτὸν = te stesso
+δεῖξον = mostra
+  + In {Lv 13,49|δείκνυμι} è la macchia sospetta che va mostrata al sacerdote.
+τῷ = al
+ἱερεῖ = sacerdote
+  + La Legge affida a lui, non al medico, il giudizio sulla lebbra ({Lv 14,2-3|ἱερεύς}).
+καὶ = e
+προσένεγκε = offri
+  + È il verbo delle offerte rituali: {Lv 14,23|προσφέρω}.
+περὶ = per
+τοῦ = la
+καθαρισμοῦ = purificazione
+  + Il rito è descritto in {Lv 14,1-32|καθαρισμός}: due uccelli, uno sacrificato e uno lasciato libero, poi un’offerta all’ottavo giorno.
+σου = tua
+ἃ = ciò che
+προσέταξεν = ordinò
+  + Riprende la lingua del Levitico: {Lv 14,4|προστάσσω}.
+Μωϋσῆς = Mosè
+εἰς = come, a scopo di
+μαρτύριον = testimonianza
+αὐτοῖς = per loro
+  ? Testimonianza a favore o contro?
+  - A favore: per i sacerdoti e per tutti sarà la prova che l’uomo è guarito e può rientrare.
+  - Contro: se non credono, quel fatto li accuserà. In {Mc 6,11|μαρτύριον} la stessa espressione ha questo tono.
+  ~ Nel primo caso Gesù mostra di rispettare la Legge; nel secondo comincia già lo scontro con le autorità, che riempirà il capitolo seguente.
+  > Traduce «per loro», più vicino al primo senso.
+
+## 45
+ὁ = quello, lui; l’articolo con δέ indica il cambio di soggetto
+δὲ = ma
+ἐξελθὼν = uscito, andato via
+ἤρξατο = cominciò
+  + Marco usa spesso «cominciò a» davanti a un infinito, secondo un’abitudine che ricorda l’aramaico.
+κηρύσσειν = a proclamare
+  + Fa ciò che fanno Giovanni e Gesù, ma contro l’ordine ricevuto. Lo stesso accade in {Mc 7,36|κηρύσσω}.
+πολλὰ = molto, con insistenza; accusativo avverbiale
+καὶ = e
+διαφημίζειν = a diffondere
+τὸν = il
+λόγον = fatto, racconto; oppure parola
+  ? «Il fatto» o «la parola»?
+  - Il fatto: racconta a tutti ciò che gli è successo.
+  - La parola: diventa quasi un predicatore. In {Mc 2,2|λόγος} e {Mc 4,14|λόγος} «la parola» è l’annuncio di Gesù.
+  ~ Nel primo caso è un uomo che non sa tacere; nel secondo è il primo a fare, senza mandato, ciò che faranno i discepoli.
+  > Sceglie «il fatto».
+ὥστε = così che
+μηκέτι = non più
+αὐτὸν = lui, Gesù; soggetto dell’infinito
+δύνασθαι = poteva
+φανερῶς = apertamente, in pubblico
+εἰς = in
+πόλιν = una città
+εἰσελθεῖν = entrare
+ἀλλὰ = ma
+ἔξω = fuori
+  + È la condizione del lebbroso secondo {Lv 13,46|ἔξω}: ora è Gesù a stare fuori.
+ἐπ’ = in
+ἐρήμοις = deserti
+  + La parola che ha aperto il capitolo lo chiude. Nel deserto la gente andava da Giovanni ({Mc 1,5}), ora va da Gesù.
+τόποις = luoghi
+ἦν = stava
+καὶ = e
+ἤρχοντο = venivano, continuavano a venire
+πρὸς = da
+αὐτὸν = lui
+πάντοθεν = da ogni parte
