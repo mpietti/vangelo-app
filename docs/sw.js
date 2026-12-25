@@ -1,5 +1,5 @@
 // Service worker: tutta l'app in cache, prima la copia locale. VERSIONE e FILE li scrive strumenti/genera.mjs.
-const VERSIONE = '5f0d4cd1542e';
+const VERSIONE = '8fd5e572d942';
 const FILE = [
   './',
   'app.css',

@@ -1,0 +1,52 @@
+// Episodi del capitolo 15
+
+## 1-15 Gesù davanti a Pilato
+breve: Consegnato ai Romani, Gesù cambia accusa: non più «Figlio di Dio», ma «re dei Giudei», cioè ribelle. Pilato capisce che c’è di mezzo l’invidia, ma per accontentare la folla libera un uomo coinvolto in un omicidio e condanna lui. Gesù parla una volta sola, poi tace.
+storia: Ponzio Pilato governò la Giudea dal 26 al 36 circa. Giuseppe Flavio e Filone lo descrivono in conflitto con la popolazione e poco rispettoso dei suoi usi. Un’iscrizione con il suo nome e il titolo di prefetto è stata trovata a Cesarea nel 1961. Anche Tacito scrive che Cristo fu messo a morte sotto di lui.
+La crocifissione era la pena romana per schiavi e ribelli; Cicerone la chiama la più crudele e ripugnante. La flagellazione la precedeva di regola.
+ebraico: Il silenzio di Gesù e lo stupore di chi guarda ricordano il Servo di Isaia ({Is 53,7}; {Is 52,15|θαυμάζω}).
+aperte: L’usanza di liberare un prigioniero a Pasqua non è documentata fuori dai Vangeli. Alcuni storici la mettono in dubbio, altri osservano che un governatore poteva concedere grazie quando lo riteneva utile.
+Si discute anche sul ritratto di Pilato: Marco lo mostra debole, le altre fonti duro. Le due cose possono stare insieme: cede, ma perché gli costa poco.
+cattolica: Il Credo nomina Pilato per dire che la Passione è un fatto della storia, in un luogo e in un tempo. La folla di questa scena non è «il popolo ebraico»: il Catechismo parla di una folla manipolata e vieta di estendere la colpa ad altri ebrei (CCC 597). Barabba, il colpevole liberato mentre l’innocente muore, è diventato per i cristiani l’immagine di ciascuno.
+paralleli: {Mt 27,1-26}; {Lc 23,1-25}; {Gv 18,28-40}.
+at: {Is 53,7}; {Is 53,12}.
+
+## 16-20 Il re deriso
+breve: I soldati giocano all’incoronazione: porpora, corona, saluto, inginocchiamenti. Credono di fare una parodia. Il lettore di Marco sa che ogni gesto, senza volerlo, dice la verità.
+storia: Il pretorio era la residenza del governatore quando veniva da Cesarea a Gerusalemme. Gli studiosi lo collocano per lo più nel palazzo di Erode, a ovest della città; una tradizione più tarda lo pone nella fortezza Antonia, accanto al tempio. «Salve, re dei Giudei» imita il saluto all’imperatore.
+ebraico: Porpora e corona sono le insegne date a un re o a un suo amico: {1Mac 10,20|πορφύρα}. Le spine sono il segno della terra maledetta dopo il peccato, {Gen 3,18|ἄκανθα}.
+aperte: La corona di spine era uno strumento di tortura o una parodia? Alcuni pensano a una corona con le punte verso l’esterno, a imitazione dei raggi che ornavano il capo dei sovrani sulle monete. I due aspetti non si escludono.
+cattolica: Tutto il capitolo ripete la parola «re»: sei volte, sempre in bocca a chi non ci crede. Per il Vangelo la regalità di Gesù si vede proprio qui, dove non assomiglia a nessun’altra: aveva detto che il più grande è chi serve ({Mc 10,42-45}).
+paralleli: {Mt 27,27-31}; {Gv 19,2-3}.
+at: {Is 50,6}.
+
+## 21-32 La croce
+breve: Marco racconta la crocifissione in poche parole, senza descrivere il dolore. Insiste invece su ciò che si dice sotto la croce: passanti, sacerdoti e condannati ripetono tutti la stessa cosa, «salva te stesso». Gesù non lo fa, e proprio per questo salva gli altri.
+storia: Il condannato portava di solito la traversa, non tutta la croce. I nomi di Alessandro e Rufo, inutili al racconto, fanno pensare che la comunità di Marco li conoscesse; un Rufo è salutato a Roma in {Rm 16,13}. Nel 1968 a Gerusalemme è stato trovato l’osso del tallone di un crocifisso di quel secolo, ancora attraversato dal chiodo.
+Il luogo venerato oggi, nella basilica del Santo Sepolcro, era coperto da un tempio pagano voluto da Adriano verso il 135, e fu riscoperto sotto Costantino intorno al 325.
+ebraico: Il racconto è intessuto del Salmo 22: le vesti divise ({Sal 22,19|διαμερίζω}), le teste scosse ({Sal 22,8|κινέω}), l’invito a farsi salvare ({Sal 22,9|σῴζω}). Vedi anche {Sap 2,17-20}, sul giusto messo alla prova dai malvagi.
+aperte: Marco mette la crocifissione all’ora terza, le nove del mattino. Per {Gv 19,14} a mezzogiorno Gesù è ancora davanti a Pilato. Le ore antiche erano approssimative; può darsi anche che Giovanni pensi all’ora in cui si immolavano gli agnelli.
+I particolari presi dai salmi sono accaduti così, o i salmi hanno guidato il racconto? Probabilmente l’una e l’altra cosa: i primi cristiani hanno riletto i fatti con le parole che Israele usava per il giusto sofferente.
+cattolica: È l’amore fino alla fine, dice il Catechismo, a dare a questa morte il valore di salvezza (CCC 616). Simone porta la croce perché è costretto. La tradizione cristiana ha visto in lui il discepolo, che la prende ogni giorno ({Mc 8,34}).
+paralleli: {Mt 27,32-44}; {Lc 23,26-43}; {Gv 19,16-24}.
+at: {Sal 22,7-9.19}; {Is 53,12}; {Lam 2,15}.
+
+## 33-41 «Perché mi hai abbandonato?»
+breve: Per tre ore è buio. Poi Gesù grida nella sua lingua le prime parole di un salmo: «Dio mio, perché mi hai abbandonato?». Muore con un altro grido, e il primo a dire chi era è il soldato che ha comandato l’esecuzione. È il punto verso cui andava tutto il Vangelo.
+storia: Un crocifisso di solito moriva lentamente, per sfinimento e soffocamento, e quasi senza voce: il forte grido sorprende. Un’eclissi non spiega il buio, perché a Pasqua c’è la luna piena e le eclissi di sole avvengono con la luna nuova.
+ebraico: Il {Sal 22,2|ἐγκαταλείπω} comincia con l’abbandono e finisce con la lode: «non ha nascosto da me il volto, ma ha ascoltato il mio grido» ({Sal 22,25}). Il buio a mezzogiorno è il segno annunciato da {Am 8,9}, «come il lutto per un figlio unico». Il velo separava il luogo più santo, dove entrava solo il sommo sacerdote ({Es 26,33|καταπέτασμα}).
+aperte: Gesù si sentì davvero abbandonato, o pregava il salmo intero, che finisce nella fiducia? Vedi la scheda di ἐγκατέλιπές.
+Che cosa vuole dire il velo squarciato: che l’accesso a Dio è aperto a tutti, o che il tempio è finito? Il testo permette tutte e due le letture.
+cattolica: Il Catechismo dice che Gesù non è stato riprovato, come se avesse peccato lui. Ci ha assunti nella nostra lontananza da Dio, al punto di poter gridare così a nome nostro (CCC 603). In quel grido confluiscono tutte le angosce e le suppliche dell’umanità, e il Padre risponde risuscitando il Figlio (CCC 2606).
+Il Catechismo cita anche il centurione: solo nel mistero pasquale il titolo «Figlio di Dio» prende il suo pieno significato (CCC 444).
+paralleli: {Mt 27,45-56}; {Lc 23,44-49}; {Gv 19,28-30}.
+at: {Sal 22,2}; {Sal 69,22}; {Am 8,9}.
+
+## 42-47 La sepoltura
+breve: I discepoli non ci sono. A seppellire Gesù è un membro del sinedrio, che trova il coraggio di chiedere il corpo a Pilato. Tutto si fa in fretta, prima che cominci il sabato. Due donne guardano dove lo mettono: saranno loro a tornare.
+storia: Spesso i crocifissi restavano senza sepoltura. Ma l’osso del tallone trovato a Gerusalemme viene da una tomba di famiglia: almeno qualche volta il corpo era restituito. Tombe scavate nella roccia e chiuse da una pietra se ne conoscono molte attorno alla città.
+ebraico: La Legge ordina di seppellire il condannato lo stesso giorno: {Dt 21,22-23}. La Mishnah lo ribadisce (Sanhedrin 6,5). Il sabato cominciava al tramonto.
+aperte: Giuseppe era un discepolo? {Gv 19,38} e {Mt 27,57} dicono di sì. Marco dice solo che «aspettava il regno di Dio»: potrebbe essere stato semplicemente un ebreo pio che osservava la Legge.
+cattolica: «Fu sepolto» è nel Credo e nella professione di fede più antica, {1Cor 15,4}. Gesù è morto davvero, e ha conosciuto lo stato di chi è morto (CCC 624). Il Sabato santo la Chiesa resta in silenzio accanto a questa pietra.
+paralleli: {Mt 27,57-61}; {Lc 23,50-56}; {Gv 19,38-42}.
+at: {Dt 21,22-23}; {Is 53,9}.

@@ -1,0 +1,898 @@
+// Schede delle parole, capitolo 15
+
+## 1
+Καὶ = e
+εὐθὺς = subito
+  + È l’ultima volta che Marco usa «subito», la parola che ha dato il ritmo a tutto il Vangelo da {Mc 1,10|εὐθύς} in poi.
+πρωῒ = al mattino
+  + L’ultimo dei turni di veglia di {Mc 13,35|πρωΐ}. Al mattino, due giorni dopo, le donne andranno al sepolcro ({Mc 16,2|πρωΐ}).
+συμβούλιον = consiglio
+  + Il primo consiglio per farlo morire era stato in Galilea, dopo una guarigione di sabato: {Mc 3,6|συμβούλιον}.
+ποιήσαντες = dopo aver tenuto
+οἱ = i
+ἀρχιερεῖς = capi dei sacerdoti
+μετὰ = con
+τῶν = gli
+πρεσβυτέρων = anziani
+καὶ = e
+γραμματέων = scribi
+καὶ = e
+ὅλον = tutto
+τὸ = il
+συνέδριον = sinedrio
+δήσαντες = legato
+  + Lui che aveva detto di dover «legare» l’uomo forte: {Mc 3,27|δέω}.
+τὸν = -
+Ἰησοῦν = Gesù
+ἀπήνεγκαν = condussero via
+καὶ = e
+παρέδωκαν = consegnarono
+  + Terzo annuncio: «lo consegneranno ai pagani» ({Mc 10,33|παραδίδωμι}).
+Πιλάτῳ = a Pilato
+
+## 2
+καὶ = e
+ἐπηρώτησεν = interrogò
+αὐτὸν = lui
+ὁ = -
+Πιλᾶτος = Pilato
+Σὺ = tu
+εἶ = sei
+ὁ = il
+βασιλεὺς = re
+  + Fin qui in Marco «re» era solo Erode Antipa ({Mc 6,14|βασιλεύς}). In questo capitolo la parola torna sei volte, sempre per Gesù.
+τῶν = dei
+Ἰουδαίων = Giudei
+ὁ = egli
+δὲ = e
+ἀποκριθεὶς = rispondendo
+αὐτῷ = a lui
+λέγει = dice
+Σὺ = tu
+λέγεις = lo dici
+  + Al sommo sacerdote aveva risposto «io lo sono» ({Mc 14,62|εἰμί}). A Pilato risponde a metà: è vero, ma non nel senso che intendi tu.
+
+## 3
+καὶ = e
+κατηγόρουν = accusavano
+  + Avevano cominciato a cercare di «accusarlo» in una sinagoga: {Mc 3,2|κατηγορέω}.
+αὐτοῦ = lui
+οἱ = i
+ἀρχιερεῖς = capi dei sacerdoti
+πολλά = di molte cose
+
+## 4
+ὁ = -
+δὲ = ma
+Πιλᾶτος = Pilato
+πάλιν = di nuovo
+ἐπηρώτα = interrogava
+αὐτὸν = lui
+λέγων = dicendo
+Οὐκ = non
+ἀποκρίνῃ = rispondi
+  + Sono le stesse parole del sommo sacerdote: {Mc 14,60|ἀποκρίνομαι}.
+οὐδέν = nulla
+ἴδε = guarda
+πόσα = di quante cose
+σου = te
+κατηγοροῦσιν = accusano
+
+## 5
+ὁ = -
+δὲ = ma
+Ἰησοῦς = Gesù
+οὐκέτι = non più
+οὐδὲν = nulla
+ἀπεκρίθη = rispose
+  + Da qui fino al grido sulla croce Gesù non dice più una parola.
+ὥστε = tanto che
+θαυμάζειν = si meravigliò
+  + Da {Is 52,15|θαυμάζω}: «molti popoli si meraviglieranno di lui», e i re resteranno a bocca chiusa.
+τὸν = -
+Πιλᾶτον = Pilato
+
+## 6
+Κατὰ = a ogni
+δὲ = ora
+ἑορτὴν = festa
+ἀπέλυεν = era solito liberare
+αὐτοῖς = per loro
+ἕνα = uno
+δέσμιον = prigioniero
+ὃν = che
+παρῃτοῦντο = chiedevano
+
+## 7
+ἦν = c’era
+δὲ = ora
+ὁ = quello
+λεγόμενος = chiamato
+Βαραββᾶς = Barabba
+  + Il nome vuol dire «figlio del padre». Alcuni manoscritti di {Mt 27,16|Βαραββᾶς} lo chiamano addirittura «Gesù Barabba»: la folla sceglie fra due uomini che portano, in modo diverso, lo stesso titolo.
+μετὰ = con
+τῶν = i
+στασιαστῶν = rivoltosi
+δεδεμένος = in carcere, legato
+οἵτινες = che
+ἐν = durante
+τῇ = la
+στάσει = rivolta
+φόνον = un omicidio
+πεποιήκεισαν = avevano commesso
+  + Il verbo è al plurale: Marco non dice chiaramente se Barabba avesse ucciso di mano sua. Di quale rivolta si tratti non lo sappiamo.
+
+## 8
+καὶ = e
+ἀναβὰς = salita
+  ? «Salita» o «gridando»?
+  - «Salita»: la folla va su verso la residenza del governatore. Così i manoscritti più antichi.
+  - «Gridando»: così la maggior parte dei manoscritti, con una parola greca molto simile, ἀναβοήσας.
+  ~ Cambia solo il colore della scena.
+  > Traduce liberamente: la folla «si era radunata».
+ὁ = la
+ὄχλος = folla
+ἤρξατο = cominciò
+αἰτεῖσθαι = a chiedere
+  + Il verbo «chiedere» aveva già portato alla morte un innocente, quando la figlia di Erodìade chiese la testa di Giovanni: {Mc 6,24|αἰτέω}.
+καθὼς = come
+ἐποίει = era solito fare
+αὐτοῖς = per loro
+
+## 9
+ὁ = -
+δὲ = e
+Πιλᾶτος = Pilato
+ἀπεκρίθη = rispose
+αὐτοῖς = a loro
+λέγων = dicendo
+Θέλετε = volete
+ἀπολύσω = che io liberi
+ὑμῖν = per voi
+τὸν = il
+βασιλέα = re
+τῶν = dei
+Ἰουδαίων = Giudei
+
+## 10
+ἐγίνωσκεν = sapeva, capiva
+γὰρ = infatti
+ὅτι = che
+διὰ = per
+φθόνον = invidia
+  + «Per l’invidia del diavolo la morte è entrata nel mondo»: {Sap 2,24|φθόνος}.
+παραδεδώκεισαν = avevano consegnato
+αὐτὸν = lui
+οἱ = i
+ἀρχιερεῖς = capi dei sacerdoti
+
+## 11
+οἱ = i
+δὲ = ma
+ἀρχιερεῖς = capi dei sacerdoti
+ἀνέσεισαν = aizzarono, scossero
+  + Contiene «scuotere», come in «sisma». La folla che «lo ascoltava volentieri» ({Mc 12,37|ὄχλος}) si lascia spostare.
+τὸν = la
+ὄχλον = folla
+ἵνα = perché
+μᾶλλον = piuttosto
+τὸν = -
+Βαραββᾶν = Barabba
+ἀπολύσῃ = liberasse
+αὐτοῖς = per loro
+
+## 12
+ὁ = -
+δὲ = ma
+Πιλᾶτος = Pilato
+πάλιν = di nuovo
+ἀποκριθεὶς = rispondendo
+ἔλεγεν = diceva
+αὐτοῖς = a loro
+Τί = che cosa
+οὖν = dunque
+θέλετε = volete
+  + «Che cosa volete che io faccia?»: è la domanda che Gesù rivolgeva a chi aveva bisogno di lui ({Mc 10,36|θέλω}; {Mc 10,51|θέλω}). Pilato la usa per decidere che cosa fare di Gesù.
+ποιήσω = che io faccia
+ὃν = di colui che
+λέγετε = chiamate
+τὸν = il
+βασιλέα = re
+τῶν = dei
+Ἰουδαίων = Giudei
+
+## 13
+οἱ = quelli
+δὲ = ma
+πάλιν = di nuovo
+ἔκραξαν = gridarono
+  + Pochi giorni prima, all’ingresso in città, avevano gridato «osanna»: {Mc 11,9|κράζω}. Non sappiamo se fossero le stesse persone.
+Σταύρωσον = crocifiggi
+αὐτόν = lui
+
+## 14
+ὁ = -
+δὲ = ma
+Πιλᾶτος = Pilato
+ἔλεγεν = diceva
+αὐτοῖς = a loro
+Τί = che cosa
+γὰρ = dunque
+ἐποίησεν = ha fatto
+κακόν = di male
+  + Il giudizio delle folle in Galilea era stato un altro: «ha fatto bene ogni cosa» ({Mc 7,37|ποιέω}).
+οἱ = quelli
+δὲ = ma
+περισσῶς = ancora di più
+ἔκραξαν = gridarono
+Σταύρωσον = crocifiggi
+αὐτόν = lui
+
+## 15
+ὁ = -
+δὲ = allora
+Πιλᾶτος = Pilato
+βουλόμενος = volendo
+τῷ = alla
+ὄχλῳ = folla
+τὸ = -
+ἱκανὸν = soddisfazione, quanto basta
+ποιῆσαι = dare; l’espressione ricalca un modo di dire latino, *satisfacere*
+ἀπέλυσεν = liberò
+αὐτοῖς = per loro
+τὸν = -
+Βαραββᾶν = Barabba
+καὶ = e
+παρέδωκεν = consegnò
+  + La catena si chiude: Giuda, i sacerdoti, Pilato. La stessa parola, in {Is 53,12|παραδίδωμι}, è detta del Servo consegnato alla morte.
+τὸν = -
+Ἰησοῦν = Gesù
+φραγελλώσας = dopo averlo fatto flagellare
+  + Una sola parola, senza commenti. Era nel terzo annuncio: {Mc 10,34|μαστιγόω}.
+ἵνα = perché
+σταυρωθῇ = fosse crocifisso
+
+## 16
+Οἱ = i
+δὲ = allora
+στρατιῶται = soldati
+ἀπήγαγον = condussero
+αὐτὸν = lui
+ἔσω = dentro
+τῆς = il
+αὐλῆς = cortile, palazzo
+ὅ = che
+ἐστιν = è
+πραιτώριον = pretorio
+  + Marco usa più parole latine degli altri evangelisti: pretorio, centurione, flagellare. È uno degli indizi a favore di un pubblico romano.
+καὶ = e
+συγκαλοῦσιν = convocano
+ὅλην = tutta
+τὴν = la
+σπεῖραν = coorte, truppa; a ranghi completi, circa seicento uomini
+
+## 17
+καὶ = e
+ἐνδιδύσκουσιν = vestono
+αὐτὸν = lui
+πορφύραν = di porpora
+  + È il colore dei re: {Est 8,15|πορφυροῦς}; {1Mac 10,20|πορφύρα}. Probabilmente un mantello rosso da soldato.
+καὶ = e
+περιτιθέασιν = mettono attorno
+αὐτῷ = a lui
+πλέξαντες = dopo averla intrecciata
+ἀκάνθινον = di spine
+  + Le spine soffocavano il seme della parola: {Mc 4,7|ἄκανθα}. E crescono dalla terra maledetta: {Gen 3,18|ἄκανθα}.
+στέφανον = una corona
+
+## 18
+καὶ = e
+ἤρξαντο = cominciarono
+ἀσπάζεσθαι = a salutare
+αὐτόν = lui
+Χαῖρε = salve
+  + È il saluto comune greco, alla lettera «rallegrati». In {Lc 1,28|χαίρω} è la prima parola dell’angelo a Maria.
+βασιλεῦ = re
+τῶν = dei
+Ἰουδαίων = Giudei
+
+## 19
+καὶ = e
+ἔτυπτον = battevano
+αὐτοῦ = a lui
+τὴν = la
+κεφαλὴν = testa
+  + La testa che una donna aveva unto di profumo pochi giorni prima: {Mc 14,3|κεφαλή}.
+καλάμῳ = con una canna
+καὶ = e
+ἐνέπτυον = sputavano
+  + {Is 50,6}; {Mc 10,34|ἐμπτύω}.
+αὐτῷ = addosso a lui
+καὶ = e
+τιθέντες = piegando
+τὰ = le
+γόνατα = ginocchia
+προσεκύνουν = si prostravano
+  + Il gesto dell’indemoniato di Gerasa: {Mc 5,6|προσκυνέω}. Là era riconoscimento, qui scherno.
+αὐτῷ = davanti a lui
+
+## 20
+καὶ = e
+ὅτε = quando
+ἐνέπαιξαν = ebbero deriso
+  + Terzo annuncio, alla lettera: {Mc 10,34|ἐμπαίζω}.
+αὐτῷ = lui
+ἐξέδυσαν = spogliarono
+αὐτὸν = lui
+τὴν = della
+πορφύραν = porpora
+καὶ = e
+ἐνέδυσαν = rivestirono
+αὐτὸν = lui
+τὰ = -
+ἱμάτια = vesti
+τὰ = -
+ἴδια = delle sue
+καὶ = e
+ἐξάγουσιν = conducono fuori
+  + Le esecuzioni avvenivano fuori dalla città. In {Lv 24,14|ἐξάγω} si porta fuori dall’accampamento chi ha bestemmiato; vedi {Eb 13,12}.
+αὐτὸν = lui
+ἵνα = per
+σταυρώσωσιν = crocifiggere
+αὐτόν = lui
+
+## 21
+Καὶ = e
+ἀγγαρεύουσιν = costringono
+  + È il diritto dei soldati di requisire un passante: {Mt 5,41|ἀγγαρεύω}, «se uno ti costringerà ad accompagnarlo per un miglio…».
+παράγοντά = che passava
+  + Passando, Gesù aveva chiamato i primi discepoli: {Mc 1,16|παράγω}.
+τινα = un tale
+Σίμωνα = Simone
+  + C’era un altro Simone, che aveva giurato di seguirlo fino alla morte ({Mc 14,31}). Al suo posto c’è questo.
+Κυρηναῖον = di Cirene
+ἐρχόμενον = che veniva
+ἀπ’ = da
+ἀγροῦ = la campagna
+τὸν = il
+πατέρα = padre
+Ἀλεξάνδρου = di Alessandro
+καὶ = e
+Ῥούφου = di Rufo
+  + Un Rufo è salutato da Paolo nella lettera ai cristiani di Roma, {Rm 16,13|Ῥοῦφος}. Che sia lui è possibile, non dimostrabile.
+ἵνα = perché
+ἄρῃ = porti
+  + Le stesse parole greche dell’invito a chi vuole andare dietro a Gesù: {Mc 8,34|αἴρω}.
+τὸν = la
+σταυρὸν = croce
+αὐτοῦ = sua
+
+## 22
+καὶ = e
+φέρουσιν = portano
+  + È il verbo dei malati portati da Gesù ({Mc 1,32|φέρω}; {Mc 2,3|φέρω}). Forse ormai bisognava sorreggerlo.
+αὐτὸν = lui
+ἐπὶ = al
+τὸν = il
+Γολγοθᾶν = Golgota
+τόπον = luogo
+ὅ = che
+ἐστιν = è
+μεθερμηνευόμενον = tradotto
+Κρανίου = del Cranio
+  + In latino *calvaria*, da cui «Calvario». Il nome viene forse dalla forma dell’altura.
+Τόπος = luogo
+
+## 23
+καὶ = e
+ἐδίδουν = davano, volevano dare
+αὐτῷ = a lui
+ἐσμυρνισμένον = aromatizzato con mirra
+οἶνον = vino
+  + In {Pr 31,6|οἶνος} il vino si dà «a chi è amareggiato», perché dimentichi. Era un sollievo offerto ai condannati.
+ὃς = egli
+δὲ = ma
+οὐκ = non
+ἔλαβεν = prese
+  + Aveva promesso di non bere più vino fino al regno di Dio ({Mc 14,25}), e vuole restare lucido.
+
+## 24
+καὶ = e
+σταυροῦσιν = crocifiggono
+  + Tre parole in greco. Chi leggeva sapeva fin troppo bene che cosa volesse dire.
+αὐτὸν = lui
+καὶ = e
+διαμερίζονται = si dividono
+  + Da {Sal 22,19|διαμερίζω}: «si dividono le mie vesti, sulla mia tunica gettano la sorte».
+τὰ = le
+ἱμάτια = vesti
+  + Le vesti che bastava toccare per guarire: {Mc 5,28|ἱμάτιον}; {Mc 6,56|ἱμάτιον}.
+αὐτοῦ = sue
+βάλλοντες = gettando
+κλῆρον = la sorte
+ἐπ’ = su
+αὐτὰ = esse
+τίς = chi
+τί = che cosa
+ἄρῃ = prendesse
+
+## 25
+Ἦν = era
+δὲ = ora
+ὥρα = ora
+τρίτη = terza: circa le nove del mattino
+  + Marco scandisce la giornata di tre ore in tre ore: terza, sesta ({Mc 15,33|ἕκτος}), nona ({Mc 15,34|ἔνατος}), sera ({Mc 15,42|ὀψία}).
+καὶ = quando
+ἐσταύρωσαν = crocifissero
+αὐτόν = lui
+
+## 26
+καὶ = e
+ἦν = c’era
+ἡ = la
+ἐπιγραφὴ = iscrizione
+  + La moneta portava l’iscrizione di Cesare ({Mc 12,16|ἐπιγραφή}); la croce porta quella di un altro re.
+τῆς = del
+αἰτίας = motivo, accusa
+αὐτοῦ = sua
+ἐπιγεγραμμένη = scritta
+Ὁ = il
+βασιλεὺς = re
+  + Il motivo della condanna romana è politico. Per molti storici questa scritta è uno dei dati più solidi della Passione.
+τῶν = dei
+Ἰουδαίων = Giudei
+
+## 27
+καὶ = e
+σὺν = con
+αὐτῷ = lui
+σταυροῦσιν = crocifiggono
+δύο = due
+λῃστάς = briganti, ribelli
+  + Con la stessa parola Giuseppe Flavio indica i ribelli armati. Vedi {Mc 14,48|λῃστής}.
+ἕνα = uno
+ἐκ = a
+δεξιῶν = destra
+  + Giacomo e Giovanni avevano chiesto i due posti accanto a lui nella gloria ({Mc 10,37|δεξιός}). Eccoli, e sono occupati.
+καὶ = e
+ἕνα = uno
+ἐξ = a
+εὐωνύμων = sinistra
+  + Il termine è quello usato nella risposta: {Mc 10,40|εὐώνυμος}.
+αὐτοῦ = di lui
+
+## 28
+Καὶ = e
+ἐπληρώθη = si compì
+  ? Questo versetto fa parte di Marco?
+  - No: manca nei manoscritti più antichi e migliori. Marco di solito non commenta così le Scritture.
+  - Sì: si legge nella maggior parte dei manoscritti più tardi e nelle Bibbie tradizionali.
+  ~ Fu aggiunto quasi certamente ricordando {Lc 22,37|ἄνομος}. Il pensiero è comunque vero anche per Marco: Gesù muore tra i malfattori, come il Servo.
+  > Omette il versetto: si passa dal 27 al 29.
+ἡ = la
+γραφὴ = Scrittura
+ἡ = quella
+λέγουσα = che dice
+Καὶ = e
+μετὰ = con
+ἀνόμων = senza legge, malfattori
+  + Da {Is 53,12|ἄνομος}.
+ἐλογίσθη = fu annoverato
+
+## 29
+Καὶ = e
+οἱ = quelli
+παραπορευόμενοι = che passavano
+  + Da {Lam 2,15}: «contro di te battono le mani quanti passano per la via… scrollano il capo».
+ἐβλασφήμουν = insultavano, bestemmiavano
+  + È la parola con cui Gesù è stato condannato, {Mc 14,64|βλασφημία}: per il lettore a bestemmiare sono loro.
+αὐτὸν = lui
+κινοῦντες = scuotendo
+  + Da {Sal 22,8|κινέω}: «storcono le labbra, scuotono il capo».
+τὰς = le
+κεφαλὰς = teste
+αὐτῶν = loro
+καὶ = e
+λέγοντες = dicendo
+Οὐὰ = ah!
+ὁ = tu che
+καταλύων = demolisci
+  + L’accusa dei falsi testimoni, {Mc 14,58|καταλύω}, è diventata una battuta per i passanti.
+τὸν = il
+ναὸν = santuario
+καὶ = e
+οἰκοδομῶν = costruisci
+ἐν = in
+τρισὶν = tre
+ἡμέραις = giorni
+
+## 30
+σῶσον = salva
+  + Il verbo vuol dire anche «guarire»: a tanti aveva detto «la tua fede ti ha salvato» ({Mc 5,34|σῴζω}; {Mc 10,52|σῴζω}).
+σεαυτὸν = te stesso
+  + Salvare se stessi è proprio il modo di perdersi, aveva insegnato ({Mc 8,35|σῴζω}). Gli chiedono di fare il contrario.
+καταβὰς = scendendo
+ἀπὸ = da
+τοῦ = la
+σταυροῦ = croce
+
+## 31
+ὁμοίως = allo stesso modo
+καὶ = anche
+οἱ = i
+ἀρχιερεῖς = capi dei sacerdoti
+ἐμπαίζοντες = deridendo
+πρὸς = fra
+ἀλλήλους = loro
+μετὰ = con
+τῶν = gli
+γραμματέων = scribi
+ἔλεγον = dicevano
+Ἄλλους = altri
+ἔσωσεν = ha salvato
+ἑαυτὸν = se stesso
+οὐ = non
+δύναται = può
+  + Dicono la verità senza saperlo. Non può salvare se stesso *e* salvare gli altri: è venuto a «dare la propria vita in riscatto» ({Mc 10,45|ψυχή}).
+σῶσαι = salvare
+
+## 32
+ὁ = il
+χριστὸς = Cristo, Messia
+ὁ = il
+βασιλεὺς = re
+Ἰσραὴλ = d’Israele
+  + Pilato diceva «re dei Giudei», il nome usato dagli stranieri. I sacerdoti usano quello sacro, «Israele»; vedi {Sof 3,15|βασιλεύς}, dove il re d’Israele è il Signore.
+καταβάτω = scenda
+νῦν = ora
+ἀπὸ = da
+τοῦ = la
+σταυροῦ = croce
+ἵνα = perché
+ἴδωμεν = vediamo
+  + Chiedono di vedere per credere. È il segno rifiutato in {Mc 8,12|σημεῖον}. Fra poco qualcuno crederà vedendolo morire: {Mc 15,39|ὁράω}.
+καὶ = e
+πιστεύσωμεν = crediamo
+καὶ = e
+οἱ = quelli
+συνεσταυρωμένοι = crocifissi insieme
+  + Paolo riprenderà la parola per sé: «sono stato crocifisso con Cristo» ({Gal 2,19|συσταυρόομαι}).
+σὺν = con
+αὐτῷ = lui
+ὠνείδιζον = insultavano
+  + Da {Sal 69,10|ὀνειδίζω}: «gli insulti di chi ti insulta ricadono su di me». In {Lc 23,40-43} uno dei due cambia; Marco non ne parla.
+αὐτόν = lui
+
+## 33
+Καὶ = e
+γενομένης = venuta; genitivo assoluto
+ὥρας = ora
+ἕκτης = sesta: mezzogiorno
+σκότος = buio
+  + La penultima piaga d’Egitto furono tre giorni di tenebre, prima della morte dei primogeniti e della Pasqua: {Es 10,22|σκότος}. {Am 8,9} annuncia il sole che tramonta a mezzogiorno.
+ἐγένετο = si fece
+ἐφ’ = su
+ὅλην = tutta
+τὴν = la
+γῆν = terra, regione
+ἕως = fino a
+ὥρας = ora
+ἐνάτης = nona: le tre del pomeriggio
+
+## 34
+καὶ = e
+τῇ = all’
+ἐνάτῃ = nona
+  + L’ora del sacrificio della sera e della preghiera nel tempio: {At 3,1|ἔνατος}.
+ὥρᾳ = ora
+ἐβόησεν = gridò
+  + Il Vangelo si era aperto con il grido di Giovanni nel deserto: {Mc 1,3|βοάω}. Marco usa questo verbo solo per loro due.
+ὁ = -
+Ἰησοῦς = Gesù
+φωνῇ = con voce
+μεγάλῃ = grande
+Ἐλωῒ = mio Dio; aramaico
+  + Marco conserva l’aramaico nei momenti decisivi: {Mc 5,41}; {Mc 7,34}; {Mc 14,36|αββα}.
+ἐλωῒ = mio Dio
+λεμὰ = perché
+σαβαχθάνι = mi hai abbandonato
+ὅ = che
+ἐστιν = è
+μεθερμηνευόμενον = tradotto
+Ὁ = -
+θεός = Dio
+μου = mio
+  + Nell’orto lo chiamava «Abbà». Qui, per l’unica volta in Marco, dice «Dio mio»: è la preghiera di tutti, non più quella che era solo sua. Ma è ancora «mio».
+ὁ = -
+θεός = Dio
+μου = mio
+εἰς = a
+τί = che scopo; più «a che fine?» che «per quale causa?»
+ἐγκατέλιπές = hai abbandonato
+  + È {Sal 22,2|ἐγκαταλείπω}.
+  ? Che cosa esprime questo grido?
+  - Un abbandono reale: Gesù sente la lontananza di Dio e la grida, senza addolcirla.
+  - La preghiera del giusto: cita l’inizio per intendere tutto il salmo, che finisce nella fiducia e nella lode.
+  ~ La prima lettura prende sul serio il grido, la seconda ricorda che è una preghiera. Molti le tengono insieme: solo chi si fida può chiedere «perché» a Dio.
+  > Traduce «perché mi hai abbandonato?».
+με = me
+
+## 35
+καί = e
+τινες = alcuni
+τῶν = dei
+παρεστηκότων = presenti
+ἀκούσαντες = sentendo
+ἔλεγον = dicevano
+Ἴδε = ecco
+Ἠλίαν = Elia
+  + «Mio Dio» ed «Elia» in aramaico ed ebraico suonano simili. Si credeva che Elia sarebbe tornato ({Ml 3,23}); per Gesù è già venuto, nella persona di Giovanni: {Mc 9,13|Ἠλίας}.
+φωνεῖ = chiama
+
+## 36
+δραμὼν = correndo
+δέ = allora
+τις = uno
+καὶ = e
+γεμίσας = inzuppata
+σπόγγον = una spugna
+ὄξους = di vino acido
+  + Da {Sal 69,22|ὄξος}: «quando avevo sete mi hanno dato aceto». Era la bevanda comune dei soldati: può essere pietà o scherno.
+περιθεὶς = messala attorno
+καλάμῳ = a una canna
+ἐπότιζεν = gli dava da bere
+αὐτόν = lui
+λέγων = dicendo
+Ἄφετε = aspettate, lasciate
+ἴδωμεν = vediamo
+εἰ = se
+ἔρχεται = viene
+Ἠλίας = Elia
+καθελεῖν = a tirare giù
+αὐτόν = lui
+
+## 37
+ὁ = -
+δὲ = ma
+Ἰησοῦς = Gesù
+ἀφεὶς = emesso, lasciato andare
+φωνὴν = una voce
+  + Dal cielo una voce lo aveva chiamato Figlio ({Mc 1,11|φωνή}; {Mc 9,7|φωνή}). Ora il cielo tace, e la voce è la sua.
+μεγάλην = grande
+ἐξέπνευσεν = spirò
+  + Contiene la parola «spirito», πνεῦμα. Al battesimo lo Spirito era disceso in lui ({Mc 1,10|πνεῦμα}): qui il soffio esce.
+
+## 38
+καὶ = e
+τὸ = il
+καταπέτασμα = velo
+  ? Quale velo?
+  - Quello interno, davanti al Santo dei Santi: l’accesso a Dio è aperto. Così lo intende la lettera agli Ebrei, {Eb 10,20|καταπέτασμα}.
+  - Quello esterno, visibile a tutti: è l’annuncio pubblico della fine del tempio.
+  ~ La parola può indicare l’uno e l’altro. In entrambi i casi Dio non è più dietro una tenda.
+  > Traduce «il velo del tempio».
+τοῦ = del
+ναοῦ = santuario
+ἐσχίσθη = si squarciò
+  + Marco usa questo verbo solo due volte: per i cieli squarciati al battesimo, {Mc 1,10|σχίζω}, e qui. Subito dopo, ogni volta, qualcuno dice «Figlio». Sono i due estremi del Vangelo.
+εἰς = in
+δύο = due
+ἀπ’ = da
+ἄνωθεν = in alto
+  + Dall’alto: dove nessuna mano d’uomo arriva. Il passivo sottintende Dio.
+ἕως = fino a
+κάτω = in basso
+
+## 39
+ἰδὼν = vedendo
+  + I sacerdoti chiedevano di vederlo scendere per credere ({Mc 15,32|ὁράω}). Il centurione crede vedendolo morire.
+δὲ = allora
+ὁ = il
+κεντυρίων = centurione
+  + Un pagano, un nemico, il responsabile dell’esecuzione. È il primo essere umano in Marco che dice «Figlio di Dio».
+ὁ = quello
+παρεστηκὼς = che stava lì
+ἐξ = di
+ἐναντίας = fronte
+αὐτοῦ = a lui
+ὅτι = che
+οὕτως = in quel modo
+  ? Che cosa vede?
+  - Il modo in cui muore: «avendolo visto spirare così». Non un miracolo, ma come un uomo affronta la morte.
+  - Che spira dopo un grido: così la maggior parte dei manoscritti, che aggiunge «gridando».
+  ~ Il testo breve è più sobrio, e più forte.
+  > Segue il testo breve.
+ἐξέπνευσεν = era spirato
+εἶπεν = disse
+Ἀληθῶς = davvero
+οὗτος = questo
+ὁ = -
+ἄνθρωπος = uomo
+υἱὸς = Figlio
+  ? «Il Figlio di Dio» o «un figlio di Dio»?
+  - «Il Figlio di Dio»: in greco, in questa posizione, l’articolo può mancare anche quando si intende quel Figlio.
+  - «Un figlio di Dio», un uomo giusto o un eroe: è ciò che poteva pensare un soldato pagano.
+  ~ Che cosa pensasse il soldato non lo sappiamo. Che cosa intenda Marco sì: è la risposta al primo versetto, {Mc 1,1}, e completa la confessione di Pietro in {Mc 8,29}.
+  > Traduce «era Figlio di Dio», senza articolo.
+θεοῦ = di Dio
+ἦν = era
+  + Dice «era», al passato. Per il «è» bisogna aspettare il mattino di Pasqua.
+
+## 40
+Ἦσαν = c’erano
+δὲ = ora
+καὶ = anche
+γυναῖκες = donne
+  + Compaiono solo adesso, ma Marco dice che c’erano sempre state. Quando i discepoli maschi sono fuggiti, restano loro.
+ἀπὸ = da
+μακρόθεν = lontano
+  + Come Pietro, {Mc 14,54|μακρόθεν}. Ma lui non c’è più.
+θεωροῦσαι = che guardavano
+  + Lo stesso verbo alla croce, alla sepoltura ({Mc 15,47|θεωρέω}) e al sepolcro vuoto ({Mc 16,4|θεωρέω}): le testimoni sono sempre loro.
+ἐν = fra
+αἷς = le quali
+καὶ = anche
+Μαρία = Maria
+ἡ = la
+Μαγδαληνὴ = Maddalena, di Màgdala
+καὶ = e
+Μαρία = Maria
+ἡ = quella
+Ἰακώβου = di Giacomo
+τοῦ = il
+μικροῦ = piccolo, minore
+καὶ = e
+Ἰωσῆτος = di Ioses
+  + Un Giacomo e un Ioses sono fra i «fratelli» di Gesù in {Mc 6,3|Ἰωσῆς}. Se sono gli stessi, la loro madre è questa Maria, e non la madre di Gesù: è uno degli argomenti di chi li ritiene parenti.
+μήτηρ = madre
+καὶ = e
+Σαλώμη = Salome
+
+## 41
+αἳ = che
+ὅτε = quando
+ἦν = era
+ἐν = in
+τῇ = -
+Γαλιλαίᾳ = Galilea
+ἠκολούθουν = seguivano
+  + È il verbo dei discepoli, {Mc 1,18|ἀκολουθέω}.
+αὐτῷ = lui
+καὶ = e
+διηκόνουν = servivano
+  + È il verbo degli angeli nel deserto ({Mc 1,13|διακονέω}) e di Gesù stesso ({Mc 10,45|διακονέω}). Nessun discepolo maschio, in Marco, è mai detto «servire».
+αὐτῷ = lui
+καὶ = e
+ἄλλαι = altre
+πολλαὶ = molte
+αἱ = quelle
+συναναβᾶσαι = salite insieme
+αὐτῷ = con lui
+εἰς = a
+Ἱεροσόλυμα = Gerusalemme
+
+## 42
+Καὶ = e
+ἤδη = ormai
+ὀψίας = sera
+γενομένης = venuta; genitivo assoluto
+ἐπεὶ = poiché
+ἦν = era
+παρασκευή = Parasceve, preparazione
+  + In greco moderno è ancora il nome del venerdì.
+ὅ = che
+ἐστιν = è
+προσάββατον = vigilia del sabato
+
+## 43
+ἐλθὼν = venuto
+Ἰωσὴφ = Giuseppe
+ὁ = quello
+ἀπὸ = di
+Ἁριμαθαίας = Arimatea
+εὐσχήμων = autorevole, stimato
+βουλευτής = membro del sinedrio
+ὃς = che
+καὶ = anche
+αὐτὸς = lui
+ἦν = era
+προσδεχόμενος = in attesa
+  + Come Simeone, che «aspettava la consolazione d’Israele»: {Lc 2,25|προσδέχομαι}.
+τὴν = il
+βασιλείαν = regno
+  + È l’ultima volta che Marco nomina il regno. La prima era «è vicino»: {Mc 1,15|βασιλεία}.
+τοῦ = di
+θεοῦ = Dio
+τολμήσας = avendo coraggio, osando
+  + Chiedere il corpo di un condannato per ribellione era un rischio. Nel tempio «nessuno osava più interrogarlo» ({Mc 12,34|τολμάω}).
+εἰσῆλθεν = entrò
+πρὸς = da
+τὸν = -
+Πιλᾶτον = Pilato
+καὶ = e
+ᾐτήσατο = chiese
+τὸ = il
+σῶμα = corpo
+  + «Prendete, questo è il mio corpo» ({Mc 14,22|σῶμα}).
+τοῦ = di
+Ἰησοῦ = Gesù
+
+## 44
+ὁ = -
+δὲ = ma
+Πιλᾶτος = Pilato
+ἐθαύμασεν = si meravigliò
+  + Si era già meravigliato del suo silenzio, {Mc 15,5|θαυμάζω}. Ora della sua morte, così rapida.
+εἰ = che
+ἤδη = già
+τέθνηκεν = fosse morto
+καὶ = e
+προσκαλεσάμενος = chiamato a sé
+τὸν = il
+κεντυρίωνα = centurione
+ἐπηρώτησεν = interrogò
+αὐτὸν = lui
+εἰ = se
+πάλαι = da tempo
+ἀπέθανεν = era morto
+
+## 45
+καὶ = e
+γνοὺς = saputolo
+ἀπὸ = da
+τοῦ = il
+κεντυρίωνος = centurione
+  + Chi lo ha chiamato Figlio di Dio è anche il testimone ufficiale che è morto davvero.
+ἐδωρήσατο = donò, concesse
+τὸ = il
+πτῶμα = cadavere, salma
+  + Giuseppe aveva chiesto il «corpo», σῶμα; Pilato concede il «cadavere». La stessa parola per Giovanni Battista, sepolto dai suoi discepoli: {Mc 6,29|πτῶμα}.
+τῷ = a
+Ἰωσήφ = Giuseppe
+
+## 46
+καὶ = e
+ἀγοράσας = comprato
+σινδόνα = un lenzuolo
+  + Il ragazzo dell’orto aveva lasciato un lenzuolo nelle mani di chi lo afferrava ({Mc 14,52|σινδών}).
+καθελὼν = deposto, tirato giù
+αὐτὸν = lui
+  + Elia non è venuto a «tirarlo giù» ({Mc 15,36|καθαιρέω}). Lo fa un uomo del sinedrio.
+ἐνείλησεν = avvolse
+τῇ = nel
+σινδόνι = lenzuolo
+καὶ = e
+ἔθηκεν = depose
+αὐτὸν = lui
+ἐν = in
+μνημείῳ = un sepolcro
+ὃ = che
+ἦν = era
+λελατομημένον = scavato nella pietra
+  + Da {Is 22,16|λατομέω}: il funzionario superbo che «si scava nella roccia una dimora».
+ἐκ = da
+πέτρας = la roccia
+καὶ = e
+προσεκύλισεν = fece rotolare
+λίθον = una pietra
+  + Sarà la preoccupazione delle donne: {Mc 16,3|λίθος}. Intanto è la «pietra scartata» a essere chiusa dietro una pietra: {Mc 12,10|λίθος}.
+ἐπὶ = davanti a
+τὴν = la
+θύραν = porta, entrata
+τοῦ = del
+μνημείου = sepolcro
+
+## 47
+ἡ = -
+δὲ = ora
+Μαρία = Maria
+ἡ = la
+Μαγδαληνὴ = Maddalena
+καὶ = e
+Μαρία = Maria
+ἡ = quella
+Ἰωσῆτος = di Ioses
+ἐθεώρουν = osservavano
+  + Hanno visto dove. Non potranno sbagliare tomba: {Mc 16,1|Μαρία}.
+ποῦ = dove
+τέθειται = era stato deposto

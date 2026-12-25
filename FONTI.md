@@ -262,3 +262,24 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 - [Nardo](https://en.wikipedia.org/wiki/Spikenard); [Getsemani](https://en.wikipedia.org/wiki/Gethsemane), significato del nome; [Caifa](https://en.wikipedia.org/wiki/Caiaphas), date e ossario.
 - [Ultima Cena](https://en.wikipedia.org/wiki/Last_Supper): cronologia e ipotesi dei due calendari (Annie Jaubert).
 - [Processo davanti al sinedrio](https://en.wikipedia.org/wiki/Sanhedrin_trial_of_Jesus); [Marco 14](https://en.wikipedia.org/wiki/Mark_14): ipotesi sul giovane nudo.
+
+## Marco 15
+
+**Fonti antiche**
+- Mishnah, [Sanhedrin 6,5](https://www.sefaria.org/Mishnah_Sanhedrin.6.5): sepoltura del condannato nello stesso giorno.
+- Tacito, *Annali* XV, 44, citato in [Tacitus on Jesus](https://en.wikipedia.org/wiki/Tacitus_on_Jesus).
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 15,8; 15,28; 15,39. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/15): versetto 28, flagellazione, corona, Golgota, velo.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Magistero**
+- *Catechismo*: 444, 597, 603, 616, 624, 2606.
+
+**Storia e studi**
+- [Ponzio Pilato](https://en.wikipedia.org/wiki/Pontius_Pilate) e [iscrizione di Cesarea](https://en.wikipedia.org/wiki/Pilate_stone); [Barabba](https://en.wikipedia.org/wiki/Barabbas), usanza non attestata altrove.
+- [Crocifissione](https://en.wikipedia.org/wiki/Crucifixion): Cicerone, traversa; [Yehohanan](https://en.wikipedia.org/wiki/Jehohanan), osso del tallone.
+- [Pretorio](https://en.wikipedia.org/wiki/Praetorium); [Simone di Cirene](https://en.wikipedia.org/wiki/Simon_of_Cyrene).
+- [Buio alla crocifissione](https://en.wikipedia.org/wiki/Crucifixion_darkness): perché non può essere un’eclissi.
+- [Parole di Gesù sulla croce](https://en.wikipedia.org/wiki/Sayings_of_Jesus_on_the_cross): forma aramaica.
+- [Santo Sepolcro](https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre): tempio di Adriano, riscoperta sotto Costantino.

@@ -1253,3 +1253,79 @@
 λαλιά | parlata, accento | da λαλέω «parlare» | ecolalia
 ὁμοιάζω | somigliare | da ὅμοιος «simile» | omeopatia, omologo
 ἀναθεματίζω | maledire, legarsi con una maledizione | da ἀνάθεμα «cosa votata alla distruzione» | anatema
+// --- capitolo 15 ---
+ἀποφέρω | portare via | ἀπό e φέρω «portare» | -
+Πιλᾶτος | Pilato | dal latino *Pilatus* | Pilato
+δέσμιος | prigioniero | da δέω «legare» | -
+παραιτέομαι | chiedere, richiedere; altrove, rifiutare | παρά e αἰτέω «chiedere» | -
+Βαραββᾶς | Barabba | aramaico *bar ʾabbā*, «figlio del padre» | Barabba
+στασιαστής | rivoltoso | da στάσις «rivolta» | -
+στάσις | rivolta, sommossa | dalla radice di ἵστημι «stare, sollevarsi» | stasi
+φθόνος | invidia | - | -
+ἀνασείω | aizzare, sobillare | ἀνά «su» e σείω «scuotere» | sisma, da σείω
+σταυρόω | crocifiggere | da σταυρός «palo, croce» | -
+βούλομαι | volere, decidere | - | abulia
+φραγελλόω | flagellare | dal latino *flagellum* | flagello, dal latino
+στρατιώτης | soldato | da στρατός «esercito» | stratega, strategia
+πραιτώριον | pretorio, residenza del governatore | dal latino *praetorium* | pretorio
+συγκαλέω | convocare | σύν e καλέω «chiamare» | -
+σπεῖρα | coorte, reparto di soldati | in origine «cosa avvolta», ciò che è raccolto insieme | spirale
+ἐνδιδύσκω | vestire, far indossare | da ἐνδύω «vestire» | -
+πορφύρα | porpora, veste color porpora | dal nome del mollusco da cui si ricavava la tinta | porpora
+πλέκω | intrecciare | parente del latino *plecto* | plesso, attraverso il latino
+ἀκάνθινος | di spine | da ἄκανθα «spina» | acanto
+στέφανος | corona | da στέφω «cingere» | Stefano
+τύπτω | colpire, battere | - | tipo, timpano
+κάλαμος | canna | - | calamaio, calamo
+γόνυ | ginocchio | stessa radice del latino *genu* | gonartrosi
+ἐκδύω | spogliare | ἐκ «fuori» e δύω «entrare» | -
+ἐξάγω | condurre fuori | ἐκ e ἄγω «condurre» | -
+ἀγγαρεύω | requisire, costringere a un servizio | parola di origine persiana, dal servizio dei corrieri del re | angheria
+Κυρηναῖος | di Cirene, in Libia | da Κυρήνη «Cirene» | Cireneo
+Ἀλέξανδρος | Alessandro | ἀλέξω «difendere» e ἀνήρ «uomo» | Alessandro
+Ῥοῦφος | Rufo | dal latino *Rufus*, «rosso» | Rufo
+Γολγοθᾶ | Golgota | aramaico *gulgultā*, «cranio» | Golgota
+κρανίον | cranio, teschio | - | cranio
+σμυρνίζω | aromatizzare con mirra | da σμύρνα «mirra» | -
+διαμερίζω | dividere, spartire | διά e μερίζω, da μέρος «parte» | polimero, da μέρος
+κλῆρος | sorte, parte avuta in sorte | - | clero
+αἰτία | motivo, accusa | - | eziologia
+ἐπιγράφω | scrivere sopra | ἐπί e γράφω «scrivere» | epigrafe
+ἄνομος | senza legge, malfattore | ἀ- privativo e νόμος «legge» | anomia
+λογίζομαι | calcolare, considerare | da λόγος «conto, parola» | logica, logistica
+κινέω | muovere, scuotere | - | cinema, cinetica
+οὐά | ah! | esclamazione, come il latino *vah* | -
+συσταυρόομαι | essere crocifisso insieme | σύν e σταυρόω «crocifiggere» | -
+ὀνειδίζω | insultare | da ὄνειδος «vergogna» | -
+ἕκτος | sesto | da ἕξ «sei» | esagono, da ἕξ
+σκότος | buio, tenebra | - | scotoma
+ἔνατος | nono | da ἐννέα «nove» | enneagono, da ἐννέα
+ἐλωΐ | mio Dio | aramaico *ʾĕlāhî* | -
+λεμά | perché? | aramaico *ləmā* | -
+σαβαχθάνι | mi hai abbandonato | aramaico *šəbaqtanî* | -
+ἐγκαταλείπω | abbandonare | ἐν, κατά e λείπω «lasciare» | ellissi, da λείπω
+σπόγγος | spugna | - | spugna
+ὄξος | vino acido, aceto | da ὀξύς «acuto, acido» | ossigeno, ossidare, da ὀξύς
+καθαιρέω | tirare giù | κατά «giù» e αἱρέω «prendere» | -
+ἐκπνέω | spirare, emettere l’ultimo respiro | ἐκ «fuori» e πνέω «soffiare» | pneumatico, dalla stessa radice
+καταπέτασμα | velo, tenda | da καταπετάννυμι «stendere giù» | petalo, dalla stessa radice
+ἄνωθεν | dall’alto | da ἄνω «su» | -
+κεντυρίων | centurione | dal latino *centurio* | centurione
+Μαγδαληνή | Maddalena, di Magdala | da Magdala, città sul lago di Galilea | Maddalena
+Σαλώμη | Salome | dalla radice ebraica di *šālôm* «pace» | Salomè
+συναναβαίνω | salire insieme | σύν, ἀνά e βαίνω «andare» | -
+ἐπεί | poiché | - | -
+παρασκευή | preparazione; il venerdì, vigilia del sabato | da παρασκευάζω «preparare» | Parasceve
+προσάββατον | vigilia del sabato | πρό «prima» e σάββατον «sabato» | sabato
+Ἰωσήφ | Giuseppe | ebraico *Yôsēp*, «Dio aggiunga» | Giuseppe
+Ἁριμαθαία | Arimatea | nome di una città della Giudea | Arimatea
+εὐσχήμων | ragguardevole, di buona posizione | εὖ «bene» e σχῆμα «aspetto» | schema
+βουλευτής | membro del consiglio | da βουλή «consiglio» | -
+προσδέχομαι | attendere, accogliere | πρός e δέχομαι «accogliere» | -
+θνῄσκω | morire | dalla radice di θάνατος «morte» | eutanasia, tanatologia
+πάλαι | da tempo | - | paleolitico, paleontologia
+δωρέομαι | donare, concedere | da δῶρον «dono» | Teodoro, Isidoro
+ἐνειλέω | avvolgere | ἐν e εἰλέω «avvolgere» | -
+λατομέω | scavare nella pietra | λᾶας «pietra» e τέμνω «tagliare» | atomo, da τέμνω
+πέτρα | roccia | - | pietra, petrolio
+προσκυλίω | far rotolare davanti | πρός e κυλίω «rotolare» | cilindro, da κυλίω
