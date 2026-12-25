@@ -987,3 +987,32 @@
 ἀποβάλλω | gettare via | ἀπό e βάλλω «gettare» | -
 ἀναπηδάω | balzare in piedi | ἀνά e πηδάω «saltare» | -
 ραββουνι | maestro mio | aramaico, forma solenne di «rabbì» | rabbino
+// --- capitolo 11 ---
+Βηθφαγή | Bètfage, villaggio sul monte degli Ulivi | aramaico, «casa dei fichi acerbi» | Bètfage
+Βηθανία | Betània, villaggio a est di Gerusalemme | nome semitico; il significato è discusso | Betania
+ἐλαία | olivo, oliva | - | oliva, attraverso il latino
+κατέναντι | di fronte | κατά ed ἔναντι «davanti» | -
+πῶλος | puledro, asinello | parente del latino *pullus* «piccolo di un animale» | -
+ἄμφοδον | strada, crocicchio | ἀμφί «intorno» e ὁδός «via» | -
+στρώννυμι | stendere a terra | parente del latino *sterno* | -
+στιβάς | fronda, strame | da στείβω «calpestare» | -
+κόπτω | tagliare, battere | - | comma, sincope, apocope
+ὡσαννά | osanna; in origine «salva, ti prego» | ebraico *hôšîʿāh nnāʾ* | osanna
+ἱερός | sacro; al neutro, τὸ ἱερόν, tempio | - | gerarchia, geroglifico, ieratico
+ὀψέ | tardi, a sera | - | -
+ἐπαύριον | l’indomani | ἐπί e αὔριον «domani» | -
+συκῆ | pianta di fico | da σῦκον «fico» | sicomoro
+φύλλον | foglia | parente del latino *folium* | clorofilla, fillossera
+σῦκον | fico, il frutto | - | sicofante, sicomoro
+κολλυβιστής | cambiavalute | da κόλλυβος, una piccola moneta | -
+καθέδρα | sedile, sedia | κατά ed ἕδρα «sedile» | cattedra, sedia, cattedrale
+καταστρέφω | rovesciare | κατά e στρέφω «volgere» | catastrofe
+διαφέρω | portare attraverso; essere diverso | διά e φέρω «portare» | -
+σπήλαιον | grotta, covo | - | speleologia, spelonca
+λῃστής | brigante, ribelle armato | da λεία «bottino» | -
+ἀναμιμνῄσκω | ricordare, far ricordare | ἀνά e μιμνῄσκω «ricordare» | anamnesi
+καταράομαι | maledire | κατά e ἀρά «maledizione» | -
+διακρίνω | distinguere; al medio, dubitare, esitare | διά e κρίνω «separare» | diacritico
+παράπτωμα | colpa, passo falso | παρά e la radice di πίπτω «cadere» | -
+ποῖος | quale, di che genere | - | -
+ὄντως | veramente, davvero | dal participio di εἰμί «essere» | ontologia

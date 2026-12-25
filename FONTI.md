@@ -191,3 +191,20 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 
 **Storia e studi**
 - [Cruna di un ago](https://en.wikipedia.org/wiki/Eye_of_a_needle): la porta di Gerusalemme è priva di prove; il paragone talmudico con l’elefante.
+
+## Marco 11
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 11,3; 11,24-26. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/11): monte degli Ulivi, senso di «osanna», «oggetti» di 11,16, Ger 7,11, testimoni di 11,26.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Mishnà, [*Berakhot* 9, 5](https://www.sefaria.org/Mishnah_Berakhot.9.5): non si attraversa il tempio come scorciatoia.
+- Mishnà, [*Sanhedrin* 2, 5](https://www.sefaria.org/Mishnah_Sanhedrin.2.5): la cavalcatura del re.
+- Giovanni Crisostomo, [*Omelie su Matteo* 67](https://www.newadvent.org/fathers/200167.htm): il fico.
+
+**Magistero**
+- *Catechismo*: 559, 560, 584, 586, 2610, 2840.
+
+**Storia e studi**
+- [Cacciata dei mercanti](https://en.wikipedia.org/wiki/Cleansing_of_the_Temple): cambiavalute e moneta di Tiro.
