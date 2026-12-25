@@ -175,3 +175,19 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 **Storia e studi**
 - [Geenna](https://en.wikipedia.org/wiki/Gehenna): la spiegazione della discarica risale a David Kimhi, intorno al 1200.
 - [Trasfigurazione](https://en.wikipedia.org/wiki/Transfiguration_of_Jesus): monti proposti.
+
+## Marco 10
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 10,2; 10,7; 10,24; 10,34. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/10): testimoni di 10,2, 10,7, 10,24; ripudio da parte della moglie; senso di «riscatto» e di «schiavo».
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Mishnà, [*Gittin* 9, 10](https://www.sefaria.org/Mishnah_Gittin.9.10): Shammai, Hillel e il piatto bruciato.
+- Giovanni Crisostomo, [*Omelie su Matteo* 63](https://www.newadvent.org/fathers/200163.htm).
+
+**Magistero**
+- *Catechismo*: 557, 605, 608, 1244, 1614, 1615, 1650, 2053, 2235, 2382, 2544, 2667.
+
+**Storia e studi**
+- [Cruna di un ago](https://en.wikipedia.org/wiki/Eye_of_a_needle): la porta di Gerusalemme è priva di prove; il paragone talmudico con l’elefante.

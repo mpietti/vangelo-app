@@ -915,3 +915,75 @@
 ἀρτύω | condire, preparare | - | -
 ἅλα | sale | altra forma di ἅλας | alogeno
 εἰρηνεύω | vivere in pace | da εἰρήνη «pace» | irenico
+// --- capitolo 10 ---
+συμπορεύομαι | andare insieme, accorrere | σύν e πορεύομαι «andare» | -
+εἴωθα | essere solito | dalla radice di ἔθος «abitudine» | dalla stessa radice: etica
+ἐντέλλομαι | comandare, dare ordini | - | -
+βιβλίον | rotolo, libro, documento | da βύβλος «papiro» | Bibbia, biblioteca, bibliografia
+ἀποστάσιον | ripudio, divorzio | da ἀφίσταμαι «allontanarsi» | apostasia
+σκληροκαρδία | durezza di cuore | σκληρός «duro» e καρδία «cuore» | sclerosi, cardiologia
+κτίσις | creazione, creatura | da κτίζω «fondare, creare» | -
+ἄρσην | maschio | - | -
+θῆλυς | femmina | dalla radice di θηλή «capezzolo» | -
+καταλείπω | lasciare, abbandonare | κατά e λείπω «lasciare» | ellissi, eclissi, da λείπω
+προσκολλάομαι | unirsi strettamente, aderire | πρός e κόλλα «colla» | colla, protocollo
+σάρξ | carne; la persona nella sua fragilità | - | sarcofago, sarcasmo
+οὖν | dunque | - | -
+συζεύγνυμι | aggiogare insieme, unire | σύν e ζεύγνυμι «mettere al giogo» | sizigia; parente del latino *iungo*
+χωρίζω | separare | da χωρίς «separatamente» | -
+μοιχάομαι | commettere adulterio | da μοιχός «adultero» | -
+ἀγανακτέω | indignarsi | - | -
+κατευλογέω | benedire con effusione | κατά, che rafforza, ed εὐλογέω «benedire» | -
+ἀγαθός | buono | - | Agata
+κληρονομέω | ereditare, ricevere in sorte | κλῆρος «sorte, parte» e νέμω «distribuire» | da κλῆρος: clero, clericale
+φονεύω | uccidere, commettere omicidio | da φόνος «omicidio» | -
+μοιχεύω | commettere adulterio | da μοιχός «adultero» | -
+κλέπτω | rubare | - | cleptomane, clessidra
+ψευδομαρτυρέω | dare falsa testimonianza | ψευδής «falso» e μαρτυρέω «testimoniare» | pseudonimo, martire
+ἀποστερέω | frodare, privare qualcuno del dovuto | ἀπό e στερέω «privare» | -
+φυλάσσω | custodire, osservare | da φύλαξ «guardiano» | profilassi, filatterio
+νεότης | giovinezza | da νέος «giovane» | neologismo
+ἀγαπάω | amare, voler bene, avere caro | - | agape
+ὑστερέω | mancare, essere in ritardo | da ὕστερος «che viene dopo» | -
+πωλέω | vendere | - | monopolio, oligopolio
+πτωχός | povero, mendicante | dalla radice di πτώσσω «rannicchiarsi» | pitocco
+θησαυρός | tesoro | - | tesoro, tesauro
+δεῦρο | qui, vieni qui | - | -
+στυγνάζω | incupirsi, rabbuiarsi | da στυγνός «odioso, cupo» | Stige, il fiume «odioso»
+λυπέω | rattristare | da λύπη «dolore» | -
+κτῆμα | bene posseduto, terreno | da κτάομαι «acquistare» | -
+δυσκόλως | difficilmente | da δύσκολος «difficile» | -
+χρῆμα | bene, denaro | dalla radice di χράομαι «usare» | crematistica
+δύσκολος | difficile; in origine, di cattivo carattere | δυσ- «male» | -
+τρυμαλιά | foro, cruna | da τρύω «consumare, forare» | -
+ῥαφίς | ago | da ῥάπτω «cucire» | rapsodia
+πλούσιος | ricco | da πλοῦτος «ricchezza» | plutocrazia
+περισσῶς | ancora di più, oltre misura | da περισσός «sovrabbondante» | -
+ἀδύνατος | impossibile, incapace | ἀ- privativo e δυνατός «possibile» | -
+ἑκατονταπλασίων | cento volte tanto | da ἑκατόν «cento» | ettolitro
+νῦν | ora | stessa parola antica del latino *nunc* | -
+μέλλω | stare per, essere sul punto di | - | -
+συμβαίνω | accadere | σύν e βαίνω «andare» | -
+κατακρίνω | condannare | κατά «contro» e κρίνω «giudicare» | critica, crisi
+ἔθνος | popolo; al plurale, i pagani | - | etnia, etnologia
+ἐμπαίζω | schernire, prendersi gioco | ἐν e παίζω «giocare», da παῖς «bambino» | -
+ἐμπτύω | sputare addosso | ἐν e πτύω «sputare» | -
+μαστιγόω | flagellare | da μάστιξ «frusta» | -
+προσπορεύομαι | avvicinarsi | πρός e πορεύομαι «andare» | -
+δεξιός | destro | stessa radice del latino *dexter* | -
+ἀριστερός | sinistro; propriamente «migliore», per scongiuro | da ἄριστος «ottimo» | aristocrazia
+πίνω | bere | stessa radice antica del latino *bibo* | simposio
+εὐώνυμος | sinistro; propriamente «di buon nome», per scongiuro | εὖ «bene» e ὄνομα «nome» | -
+δέκα | dieci | stessa radice del latino *decem* | decalogo, decametro
+κατακυριεύω | spadroneggiare, dominare | κατά e κυριεύω, da κύριος «signore» | -
+κατεξουσιάζω | far sentire il proprio potere, opprimere | κατά ed ἐξουσία «autorità» | -
+δοῦλος | schiavo, servo | - | -
+λύτρον | riscatto, prezzo pagato per liberare uno schiavo o un prigioniero | da λύω «sciogliere» | -
+ἀντί | al posto di, in cambio di | stessa radice del latino *ante* | antidoto, antitesi, antipodi
+Ἰεριχώ | Gerico | ebraico Yərîḥô | Gerico
+Τιμαῖος | Timeo | nome greco, da τιμή «onore», o aramaico | Timeo
+Βαρτιμαῖος | Bartimeo | aramaico *bar* «figlio» e il nome Timeo | Bartimeo
+προσαίτης | mendicante | πρός e αἰτέω «chiedere» | -
+ἀποβάλλω | gettare via | ἀπό e βάλλω «gettare» | -
+ἀναπηδάω | balzare in piedi | ἀνά e πηδάω «saltare» | -
+ραββουνι | maestro mio | aramaico, forma solenne di «rabbì» | rabbino
