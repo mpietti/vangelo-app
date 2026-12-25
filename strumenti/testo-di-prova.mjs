@@ -7,7 +7,7 @@ const { libri } = JSON.parse(await readFile(join(RADICE, 'docs/data/libri.json')
 const PAROLE = 'il vento muoveva appena le foglie lungo la strada e un viandante contava i passi verso la collina mentre dalla casa vicina usciva odore di pane caldo nessuno parlava perché la sera era già scesa sulle acque del lago poi una voce chiamò due volte e tutti si voltarono a guardare'.split(' ');
 let k = 0;
 const frase = n => { const p = Array.from({ length: n }, () => PAROLE[k++ % PAROLE.length]).join(' '); return p[0].toUpperCase() + p.slice(1); };
-for (const libro of libri) {
+for (const libro of libri.filter(l => !l.gruppo)) {
 const capitoli = {};
 libro.versetti.forEach((n, i) => {
   const c = i + 1;

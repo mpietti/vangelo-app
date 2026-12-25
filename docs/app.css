@@ -87,6 +87,12 @@ main:focus, dialog:focus, #contenuto:focus { outline: none; }
 .parola.discussa { text-decoration: underline dotted var(--rubrica) 1.5px; text-underline-offset: .26em; }
 .parola.aggiunta { color: var(--tenue); }
 .parola.scelta { color: var(--rubrica); }
+/* Apocrifi: capoversi al posto dei versetti, con le pagine del manoscritto */
+p.versetto { margin-bottom: .75em; }
+.pagina { font-size: .62em; line-height: 1; vertical-align: .46em; color: var(--rubrica); padding: 0 .3em 0 .1em; }
+.integrato { color: var(--tenue); }
+.avvertenza { color: var(--tenue); font-style: italic; font-size: .82em; min-height: 44px; padding: 8px 0; }
+.gruppo-libri { color: var(--tenue); font-style: italic; margin-top: 2.2em; padding-top: 1em; border-top: 1px solid var(--filo); }
 .stato { display: block; font-size: .8em; line-height: 1.4; font-style: italic; color: var(--tenue); padding-bottom: .5em; hyphens: auto; }
 
 .invito { margin-bottom: 2.2em; padding-bottom: 1.6em; border-bottom: 1px solid var(--filo); font-size: .92em; line-height: 1.5; }
@@ -136,7 +142,8 @@ dialog.su::backdrop { opacity: 1; }
 .approfondisci { margin-top: .4em; }
 
 /* Elenchi e comandi */
-.libri { display: flex; flex-wrap: wrap; gap: 0 1.4em; margin-bottom: .8em; }
+.libri { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.4em; margin-bottom: .8em; }
+.libri span { font-style: italic; margin-right: -.9em; }
 .libri button { color: var(--rubrica); font-style: italic; padding: 11px 0; min-height: 44px; }
 .elenco { list-style: none; padding: 0; }
 .elenco li + li { border-top: 1px solid var(--filo); }

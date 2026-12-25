@@ -5,7 +5,7 @@ import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { join, relative, sep } from 'node:path';
 import { RADICE, nuovoTestamento, settanta, chiaviLxx, bizantino, westcottHort, senzaSegni } from './dati.mjs';
-import { leggiParole, leggiNote, leggiLessico } from './contenuti.mjs';
+import { leggiParole, leggiNote, leggiLessico, leggiTesto, leggiIntroduzione } from './contenuti.mjs';
 
 const DOCS = join(RADICE, 'docs');
 const { libri } = JSON.parse(await readFile(join(DOCS, 'data/libri.json'), 'utf8'));
@@ -25,6 +25,7 @@ const CATEGORIE = { COND: ['C-', 'X-'], CONJ: ['C-', 'D-', 'X-'], PRT: ['D-', 'X
   A: ['A-'], T: ['RA'], X: ['RI'], P: ['RP'], PREP: ['P-'], V: ['V-'], D: ['RD'], R: ['RR'], I: ['RI'], ART: ['RA'] };
 
 for (const libro of libri) {
+  if (libro.gruppo === 'Apocrifi') { await apocrifo(libro); continue; }
   const nLibro = conta(nt.filter(p => p.sigla === libro.sigla).map(p => p.lemma));
   const varianti = JSON.parse(await readFile(join(RADICE, 'contenuti', libro.id, 'varianti.json'), 'utf8'));
   const biz = varianti.assenti.length ? await bizantino(libro.id) : null;
@@ -72,6 +73,30 @@ for (const libro of libri) {
 await aggiornaServiceWorker();
 
 // ---------------------------------------------------------------------------
+
+// Un apocrifo ha solo testo italiano e note. Il testo è pubblico e sta fra i dati, nello stesso formato di quello importato.
+async function apocrifo(libro) {
+  const capitoli = {}, indice = {}, pagine = [];
+  let pagina;
+  for (let c = 1; c <= libro.versetti.length; c++) {
+    const righe = await leggiTesto(libro.id, c), note = await leggiNote(libro.id, c);
+    if (righe.length !== libro.versetti[c - 1]) throw new Error(`${libro.nome} ${c}: ${righe.length} capoversi, attesi ${libro.versetti[c - 1]}`);
+    capitoli[c] = righe.map((t, i) => [i + 1, t]);
+    // Pagina in cui comincia ogni capoverso: serve a citarlo.
+    pagine.push(righe.map(t => {
+      const segni = [...t.matchAll(/\{(\d+)\}/g)];
+      const inizio = segni[0]?.index === 0 ? Number(segni[0][1]) : pagina;
+      if (segni.length) pagina = Number(segni.at(-1)[1]);
+      return inizio;
+    }));
+    indice[c] = note.map(n => n.titolo);
+    await scrivi(`data/${libro.id}/${c}.json`, { capitolo: c, pericopi: note, versetti: righe.map((_, i) => ({ v: i + 1, parole: [] })) });
+  }
+  await scrivi(`data/${libro.id}/indice.json`, indice);
+  await scrivi(`data/${libro.id}/testo.json`, { traduzione: 'Traduzione inclusa nell’app', capitoli, pagine });
+  await scrivi(`data/${libro.id}/introduzione.json`, await leggiIntroduzione(libro.id));
+  console.log(`${libro.nome}: ${libro.versetti.length} parti, pagine ${pagine[0][0]}-${pagina}`);
+}
 
 function conta(lista) {
   const m = new Map();

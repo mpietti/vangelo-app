@@ -1,0 +1,12 @@
+// Introduzione al Vangelo di Filippo
+
+## 1-1 Che cos’è questo testo
+breve: Non è un Vangelo come quelli di Marco e di Giovanni: non racconta la vita di Gesù. È una raccolta di riflessioni e di detti, nata in un ambiente gnostico fra il II e il III secolo. Non fa parte della Bibbia di nessuna Chiesa, e serve a conoscere un altro modo in cui alcuni antichi hanno pensato il cristianesimo.
+storia: Si conserva in un solo manoscritto, il Codice II di Nag Hammadi, trovato in Egitto nel 1945 dentro una giara. Il codice è del IV secolo e contiene anche il Vangelo di Tommaso. La lingua è il copto: quasi certamente è la traduzione di un originale greco che non abbiamo più.
+Il titolo si trova solo alla fine. Il testo non dice mai di essere opera di Filippo, che è nominato una volta soltanto (p. 73).
+interpretazioni: Lo studioso Bentley Layton lo considera un’antologia di un centinaio di brani presi da opere diverse. Per Wesley Isenberg deriva da una catechesi sui riti di iniziazione. Altri, come Elaine Pagels e Martha Lee Turner, vi trovano invece un pensiero unitario.
+La maggior parte lo collega ai valentiniani, i seguaci di Valentino, un maestro cristiano attivo a Roma verso la metà del II secolo. Secondo Ireneo insegnavano che da Dio, la «pienezza», è uscita per un errore la Sapienza, che dal suo smarrimento è nato il mondo, e che la salvezza è il ritorno all’unità perduta.
+aperte: Sulla data non c’è accordo: Isenberg pensa alla seconda metà del III secolo, Hans-Martin Schenke preferisce il II. Il luogo potrebbe essere la Siria, perché si spiegano parole siriache.
+cattolica: La Chiesa ha riconosciuto come ispirati i ventisette libri del Nuovo Testamento guardando a ciò che veniva dagli apostoli (CCC 120). Questo testo è più tardo, e su punti essenziali dice altro: il mondo nato da un errore, il creatore distinto dal vero Dio, la salvezza come conoscenza. Il Catechismo ricorda che la fede cristiana ha dovuto confrontarsi presto con idee simili (CCC 285).
+traduzione: La traduzione italiana è stata fatta per questa app. Non viene direttamente dal copto, ma dalla versione inglese di Mark M. Mattison, di pubblico dominio: è quindi una traduzione di una traduzione. Per studiare il testo serve un’edizione scientifica.
+I numeri a margine sono le pagine del codice, da 51 a 86: è così che si cita. […] indica una lacuna del papiro; le parole fra parentesi quadre sono ricostruite dagli studiosi. La divisione in parti e i titoli sono di questa app.

@@ -51,6 +51,13 @@ async function con(deposito, modo, fai) {
 }
 
 const testi = new Map(); // libro → Map('c,v' → testo)
+export const introduzione = libro => json(`data/${libro}/introduzione.json`);
+// Gli apocrifi hanno il testo dentro l'app: non si importa.
+export async function caricaInclusi() {
+  for (const l of await libri()) if (l.gruppo) testi.set(l.id, prepara(await json(`data/${l.id}/testo.json`)));
+}
+// Come si cita un passo: capitolo e versetto, oppure la pagina del manoscritto.
+export const luogo = (libro, c, v) => libro?.gruppo ? `${libro.nome}, p. ${testi.get(libro.id)?.pagine[c - 1]?.[v - 1] ?? ''}` : `${libro?.nome} ${c},${v}`;
 export async function caricaTesti() {
   for (const t of await con('testi', 'readonly', s => s.getAll())) testi.set(t.libro, prepara(t));
 }
@@ -64,7 +71,7 @@ export async function importaTesto(file) {
   if (d?.formato !== 'vangelo-app/testo') throw new Error('Questo non è il file preparato dallo script per l’app.');
   if (d.versione !== 1) throw new Error('Il file è di una versione che l’app non conosce.');
   const libro = (await libri()).find(l => l.id === d.libro);
-  if (!libro) throw new Error('Il file riguarda un libro che l’app non contiene.');
+  if (!libro || libro.gruppo) throw new Error('Il file riguarda un libro che l’app non contiene.');
   let versetti = 0;
   const mancanti = [];
   libro.versetti.forEach((n, i) => {

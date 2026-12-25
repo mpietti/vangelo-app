@@ -1,4 +1,4 @@
-import { libri, caricaTesti, caricaSegni, posizione, italiano, proteggi } from './dati.js';
+import { libri, caricaInclusi, caricaTesti, caricaSegni, posizione, italiano, proteggi } from './dati.js';
 import { stato, mostra, mantieni, ricorda, impostaInvito } from './lettura.js';
 import { apriIndice, apriRicerca, apriSegni, apriAspetto, invito, tema, scegliFile } from './pannelli.js';
 
@@ -9,7 +9,7 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change', tema);
 impostaInvito(invito);
 
 stato.libri = await libri();
-await Promise.all([caricaTesti(), caricaSegni()]).catch(() => {});
+await Promise.all([caricaInclusi(), caricaTesti(), caricaSegni()].map(p => p.catch(() => {})));
 await Promise.all([document.fonts.load('21px "EB Garamond"'), document.fonts.load('italic 21px "EB Garamond"')]).catch(() => {});
 
 const p = posizione();

@@ -639,3 +639,25 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 
 **Storia e studi**
 - [Atti di Pietro](https://en.wikipedia.org/wiki/Acts_of_Peter): la croce capovolta.
+
+## Vangelo di Filippo
+
+**Testo**
+- Traduzione inglese di [Mark M. Mattison](https://gospels.net/philip), dal copto del Codice II, 3 di Nag Hammadi, dedicata al pubblico dominio. La versione italiana è stata fatta su quella inglese; le lacune e le integrazioni sono le sue.
+
+**Datazione, genere, interpretazioni**
+- [Early Christian Writings, «The Gospel of Philip»](https://www.earlychristianwritings.com/gospelphilip.html): estratti di Isenberg (catechesi sacramentale), Schenke (data, originale greco) e di chi lo ritiene un’antologia valentiniana.
+- [Vangelo di Filippo](https://en.wikipedia.org/wiki/Gospel_of_Philip): Isenberg, Layton, Pagels, Turner; significati di *koinōnós*; ricostruzioni del passo sul bacio.
+- S. Gathercole, *The Gospel of Jesus’ Wife: Constructing a Context*, NTS 61 (2015): letto il [sommario](https://doi.org/10.1017/S0028688515000107).
+- [Maria Maddalena](https://en.wikipedia.org/wiki/Mary_Magdalene): attendibilità storica dei testi gnostici.
+- [Valentinianesimo](https://en.wikipedia.org/wiki/Valentinianism); [Demiurgo](https://en.wikipedia.org/wiki/Demiurge); [Vangelo della verità](https://en.wikipedia.org/wiki/Gospel_of_Truth): il Figlio è il nome del Padre; [Codice II di Nag Hammadi](https://en.wikipedia.org/wiki/Nag_Hammadi_Codex_II).
+- Vangelo di Tommaso, detti [11](https://www.earlychristianwritings.com/thomas/gospelthomas11.html), [19](https://www.earlychristianwritings.com/thomas/gospelthomas19.html), [22](https://www.earlychristianwritings.com/thomas/gospelthomas22.html).
+- [Genere dello Spirito Santo](https://en.wikipedia.org/wiki/Gender_of_the_Holy_Spirit): uso siriaco, Afraate ed Efrem.
+- [Caino e Abele](https://en.wikipedia.org/wiki/Cain_and_Abel): Caino figlio del serpente. [Conosci te stesso](https://en.wikipedia.org/wiki/Know_thyself).
+
+**Fonti antiche**
+- Ireneo, *Contro le eresie* I, [4](https://www.newadvent.org/fathers/0103104.htm) (Achamoth), [6](https://www.newadvent.org/fathers/0103106.htm) (l’oro nel fango, il luogo di mezzo), [7](https://www.newadvent.org/fathers/0103107.htm) (camera nuziale e angeli), [21](https://www.newadvent.org/fathers/0103121.htm) (redenzione e nozze spirituali); III, [3](https://www.newadvent.org/fathers/0103303.htm) (successione).
+- Giustino, [*Dialogo con Trifone* 88](https://www.newadvent.org/fathers/01286.htm): il fuoco nel Giordano.
+
+**Magistero**
+- *Catechismo*: 42-43, 60, 120, 285, 299, 311, 364-365, 385, 430, 436, 460, 465, 484-485, 535-536, 839, 982, 1002-1003, 1015, 1128, 1212, 1227, 1265, 1289, 1333, 1428, 1603-1605, 1617, 1661, 1733, 1813, 1848, 1850, 1963, 2782.

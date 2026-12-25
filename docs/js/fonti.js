@@ -5,6 +5,7 @@ export const FONTI = [
   'Versetti assenti nel testo critico: *The New Testament in the Original Greek: Byzantine Textform*, a cura di Maurice A. Robinson e William G. Pierpont. Pubblico dominio.',
   'Racconto dell’adultera (Gv 7,53–8,11): *The New Testament in the Original Greek*, a cura di B. F. Westcott e F. J. A. Hort, con l’analisi di Maurice A. Robinson. Pubblico dominio.',
   'Conteggi nella Settanta: lemmi dell’Open Scriptures Septuagint Project, sul testo di Rahlfs. Licenza CC BY 4.0. Dei libri trasmessi in due forme se ne conta una sola: Giosuè e Giudici secondo B, Tobia secondo BA, Daniele secondo Teodozione.',
+  '*Vangelo di Filippo*: traduzione italiana fatta per questa app sulla versione inglese di Mark M. Mattison, dal copto del Codice II di Nag Hammadi. La versione inglese è di pubblico dominio.',
   'I conteggi del Nuovo Testamento seguono l’edizione SBL, compresa la conclusione lunga di Marco. Il racconto dell’adultera, che quell’edizione non stampa, non è contato.',
   'Nella traslitterazione l’accento indica solo la sillaba tonica.',
   'Carattere: EB Garamond, © 2017 The EB Garamond Project Authors. Licenza SIL Open Font 1.1.',

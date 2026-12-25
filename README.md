@@ -1,6 +1,6 @@
 # Vangelo
 
-App di lettura dei Vangeli di Marco e di Giovanni per iPhone: testo italiano importato sul dispositivo, greco parola per parola, note. Sito statico, senza dipendenze.
+App di lettura dei Vangeli di Marco e di Giovanni per iPhone: testo italiano importato sul dispositivo, greco parola per parola, note. A parte, fra gli apocrifi, il Vangelo di Filippo: testo e interpretazioni. Sito statico, senza dipendenze.
 
 - `docs/` è il sito pubblicato: GitHub Pages, ramo `main`, cartella `/docs`.
 - `contenuti/` contiene lessico, schede e note scritti a mano ([formato](contenuti/LEGGIMI.md)).
@@ -20,5 +20,7 @@ Il testo CEI 2008 è protetto da diritto d’autore e non sta nel repository: `t
 Prima di ogni pubblicazione: `genera`, `verifica`, poi commit. Senza `genera` l’iPhone non si accorge della versione nuova.
 
 **Un altro Vangelo**: una voce in `docs/data/libri.json`, una cartella in `contenuti/` con `varianti.json` e i capitoli, un file di testo da importare. L’app non cambia. Le schede si scrivono in un foglio compatto, che `strumenti/espandi.mjs` allinea al greco.
+
+**Un apocrifo**: una voce in `libri.json` con `gruppo: "Apocrifi"`, e in `contenuti/` i file `NN-testo.txt`, `NN-note.txt` e `introduzione.txt`. Il testo deve essere di libero uso, perché viene pubblicato con l’app.
 
 I dati grammaticali derivati da MorphGNT (`docs/data/*/*.json`) sono sotto CC BY-SA 3.0; il testo SBLGNT sotto CC BY 4.0.

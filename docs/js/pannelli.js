@@ -1,9 +1,9 @@
 // Fogli generali: indice, ricerca, segni, aspetto e dati, fonti.
 import { apriFoglio, chiudiFoglio } from './foglio.js';
 import { stato, mostra, mantieni, disegna, ricorda } from './lettura.js';
-import { html, italianoHtml, grecoPiano, prosa } from './testo.js';
+import { html, italianoHtml, grecoPiano, prosa, capoversoPiano } from './testo.js';
 import { senzaSegni } from './greco.js';
-import { preferenze, salvaPreferenze, italiano, importaTesto, tuttiISegni, copiaSegni, capitolo, indice, protetto } from './dati.js';
+import { preferenze, salvaPreferenze, italiano, importaTesto, tuttiISegni, copiaSegni, capitolo, indice, protetto, luogo } from './dati.js';
 import { FONTI } from './fonti.js';
 
 const vai = (idLibro, c, v, greco) => {
@@ -20,11 +20,11 @@ const apri = (corpo, opzioni) => apriFoglio(contenitore(corpo), opzioni).firstEl
 export async function apriIndice() {
   const parti = await Promise.all(stato.libri.map(async l => {
     const titoli = await indice(l.id);
-    return `<h2 data-titolo="${l.id}">${l.nome}</h2><ul class="elenco indice">${l.versetti.map((_, i) => `
+    return `${l.gruppo ? `<p class="gruppo-libri" data-titolo="${l.id}">${l.gruppo}</p><h2>` : `<h2 data-titolo="${l.id}">`}${l.nome}</h2><ul class="elenco indice">${l.versetti.map((_, i) => `
       <li><button type="button" data-libro="${l.id}" data-c="${i + 1}" ${l === stato.libro && i + 1 === stato.c ? 'aria-current="page"' : ''}>
         <span class="n">${i + 1}</span><span class="titoli">${(titoli[i + 1] ?? []).join(' · ')}</span></button></li>`).join('')}</ul>`;
   }));
-  const salti = `<nav class="libri" aria-label="Libri">${stato.libri.map(l => `<button type="button" data-salta="${l.id}">${l.nome}</button>`).join('')}</nav>`;
+  const salti = `<nav class="libri" aria-label="Libri">${stato.libri.map(l => `${l.gruppo ? `<span class="muto">${l.gruppo}:</span>` : ''}<button type="button" data-salta="${l.id}">${l.nome}</button>`).join('')}</nav>`;
   const el = apri(salti + parti.join(''), { alto: true, nome: 'Indice dei capitoli' });
   alClic(el, '[data-salta]', b => el.querySelector(`[data-titolo="${b.dataset.salta}"]`).scrollIntoView({ behavior: 'smooth' }));
   alClic(el, '[data-c]', b => vai(b.dataset.libro, Number(b.dataset.c)));
@@ -61,15 +61,22 @@ async function risultati(q) {
   if (rif) {
     const libro = rif[1] ? stato.libri.find(l => [l.sigla, l.nome].some(n => nuda(n) === nuda(rif[1]))) : stato.libro;
     const c = Number(rif[2]), v = Number(rif[3] ?? 0);
+    if (libro?.gruppo) {
+      const doc = italiano(libro.id).pagine, i = doc.findIndex(x => x.includes(c) || x.at(-1) >= c);
+      if (i < 0 || c < doc[0][0]) return '<p class="muto">Le pagine del manoscritto vanno da 51 a 86.</p>';
+      const j = Math.max(0, doc[i].findIndex(p => p >= c));
+      return `<ul class="elenco"><li><button type="button" data-libro="${libro.id}" data-c="${i + 1}" data-v="${j + 1}">Vai a ${libro.nome}, p. ${c}</button></li></ul>`;
+    }
     if (!libro || !libro.versetti[c - 1] || v > libro.versetti[c - 1]) return '<p class="muto">Questo passo non esiste.</p>';
     return `<ul class="elenco"><li><button type="button" data-libro="${libro.id}" data-c="${c}" data-v="${v || ''}">Vai a ${libro.nome} ${c}${v ? ',' + v : ''}</button></li></ul>`;
   }
   const chiave = nuda(q);
   if (chiave.length < 2) return '';
   const greca = /\p{Script=Greek}/u.test(q);
-  if (!greca && !stato.libri.some(l => italiano(l.id))) return '<p class="muto">Per cercare in italiano serve prima importare il testo. In greco si può cercare già ora.</p>';
+  const manca = !greca && !stato.libri.some(l => !l.gruppo && italiano(l.id)) ? '<p class="muto">Per cercare in italiano nei Vangeli serve prima importare il testo. In greco si può cercare già ora.</p>' : '';
   const trovati = [];
   for (const libro of stato.libri) {
+    if (greca && libro.gruppo) continue;
     const capitoli = await Promise.all(libro.versetti.map((_, i) => capitolo(libro.id, i + 1)));
     if (greca) {
       for (const cap of capitoli) for (const x of cap.versetti) {
@@ -83,14 +90,14 @@ async function risultati(q) {
     } else {
       const it = italiano(libro.id);
       if (it) for (const [cv, testo] of it.versi) {
-        const n = ` ${nuda(testo.replace(/\*/g, ''))}`.includes(` ${chiave}`);
-        if (n) { const [c, v] = cv.split(',').map(Number); trovati.push([libro, c, v, segnaItaliano(testo, chiave)]); }
+        const n = ` ${nuda(capoversoPiano(testo).replace(/[*[\]]/g, ''))}`.includes(` ${chiave}`);
+        if (n) { const [c, v] = cv.split(',').map(Number); trovati.push([libro, c, v, segnaItaliano(capoversoPiano(testo), chiave)]); }
       }
     }
   }
-  if (!trovati.length) return '<p class="muto">Nessun versetto.</p>';
-  return `<p class="muto">${trovati.length === 1 ? 'Un versetto' : `${trovati.length} versetti`}</p><ul class="elenco">${trovati.map(([l, c, v, t]) =>
-    `<li><button type="button" data-libro="${l.id}" data-c="${c}" data-v="${v}" ${greca ? 'data-greco' : ''}><span class="luogo">${l.nome} ${c},${v}</span><span class="esito"${greca ? ' lang="grc"' : ''}>${t}</span></button></li>`).join('')}</ul>`;
+  if (!trovati.length) return manca || '<p class="muto">Nessun versetto.</p>';
+  return `${manca}<p class="muto">${trovati.length === 1 ? 'Un passo' : `${trovati.length} passi`}</p><ul class="elenco">${trovati.map(([l, c, v, t]) =>
+    `<li><button type="button" data-libro="${l.id}" data-c="${c}" data-v="${v}" ${greca ? 'data-greco' : ''}><span class="luogo">${luogo(l, c, v)}</span><span class="esito"${greca ? ' lang="grc"' : ''}>${t}</span></button></li>`).join('')}</ul>`;
 }
 
 function segnaGreco(x, chiave) {
@@ -116,8 +123,8 @@ export function apriSegni() {
     const l = stato.libri.find(l => l.id === s.libro);
     const t = italiano(s.libro)?.versi.get(`${s.c},${s.v}`);
     const tipo = [s.segnalibro && 'segnalibro', s.evidenziato && 'evidenziato'].filter(Boolean).join(', ');
-    return `<li><button type="button" data-libro="${s.libro}" data-c="${s.c}" data-v="${s.v}"><span class="luogo">${l?.nome} ${s.c},${s.v}</span> <span class="muto">${tipo}</span>
-      ${t ? `<span class="esito">${italianoHtml(t.replace(/\n/g, ' '))}</span>` : ''}</button></li>`;
+    return `<li><button type="button" data-libro="${s.libro}" data-c="${s.c}" data-v="${s.v}"><span class="luogo">${luogo(l, s.c, s.v)}</span> <span class="muto">${tipo}</span>
+      ${t ? `<span class="esito">${italianoHtml(capoversoPiano(t).replace(/\n/g, ' '))}</span>` : ''}</button></li>`;
   };
   const el = apri(`<h2>Segni</h2>
     ${segni.length ? `<ul class="elenco">${segni.map(riga).join('')}</ul>` : '<p class="muto">Tieni premuto un versetto per mettere un segnalibro o evidenziarlo.</p>'}
@@ -191,9 +198,9 @@ export async function apriAspetto() {
       <button type="button" data-passo="1" aria-label="Testo più grande" style="font-size:27px">A</button></div>
     <div class="scelte" role="group" aria-label="Tema">${scelte.map(([k, n]) => `<button type="button" data-tema="${k}" aria-pressed="${(preferenze.tema ?? '') === k}">${n}</button>`).join('')}</div>
     <div class="gruppo"><h3>Testo italiano</h3>
-      <p class="muto">${t ? `${html(t.traduzione)}, ${t.versi.size} versetti, conservato su questo dispositivo${await protetto() ? ' in uno spazio protetto' : ''}.` : 'Non ancora importato.'}</p>
+      <p class="muto">${stato.libro.gruppo ? 'Il testo di questo libro è già nell’app: è tradotto dalla versione inglese di Mark M. Mattison, di pubblico dominio.' : t ? `${html(t.traduzione)}, ${t.versi.size} versetti, conservato su questo dispositivo${await protetto() ? ' in uno spazio protetto' : ''}.` : 'Non ancora importato.'}</p>
       ${installata() ? '' : '<p class="muto">Per averlo nell’app sulla schermata Home, importalo aprendola da lì: Safari ha uno spazio separato.</p>'}
-      <button type="button" class="azione" data-importa>${t ? 'Importa di nuovo' : 'Importa testo'}</button>
+      <button type="button" class="azione" data-importa>${t && !stato.libro.gruppo ? 'Importa di nuovo' : 'Importa testo'}</button>
       <p class="muto avviso" role="status"></p></div>
     <button type="button" class="azione" data-fonti>Fonti</button>`, { nome: 'Aspetto e dati' });
   const cursore = el.querySelector('input');

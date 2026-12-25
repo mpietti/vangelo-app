@@ -21,7 +21,7 @@ for (const p of nt) {
   maxNt.set(`${p.sigla} ${p.c}`, Math.max(maxNt.get(`${p.sigla} ${p.c}`) ?? 0, p.v));
 }
 // Versetti che l'edizione SBL non stampa ma l'app sì (Mc 7,16; Gv 7,53–8,11…).
-for (const l of libri) for (let c = 1; c <= l.versetti.length; c++) for (const x of (await leggi(`${l.id}/${c}.json`)).versetti) {
+for (const l of libri.filter(l => !l.gruppo)) for (let c = 1; c <= l.versetti.length; c++) for (const x of (await leggi(`${l.id}/${c}.json`)).versetti) {
   const k = `${l.sigla} ${c},${x.v}`;
   if (lemmiNt.has(k) || x.parte) continue;
   lemmiNt.set(k, new Set(x.parole.map(p => p.l)));
@@ -93,9 +93,19 @@ function controllaTesto(s, dove) {
 }
 
 // --- Contenuti ---
+const CAMPI = ['breve', 'storia', 'ebraico', 'aperte', 'cattolica', 'paralleli', 'at', 'interpretazioni', 'confronto', 'traduzione'];
+function controllaApocrifo(libro, testo, intro) {
+  for (const k of CAMPI) intro[k]?.forEach(s => controllaTesto(s, `${libro.nome}, introduzione ${k}`));
+  const tutto = Object.values(testo.capitoli).flat().map(([, t]) => t).join('\n');
+  const pagine = [...tutto.matchAll(/\{(\d+)\}/g)].map(m => Number(m[1]));
+  if (pagine.some((p, i) => i && p !== pagine[i - 1] + 1)) errore(libro.nome, 'pagine del manoscritto fuori sequenza');
+  if (/["']|  |\{\D|TODO/.test(tutto)) errore(libro.nome, 'segni di lavorazione nel testo');
+  for (const riga of tutto.split('\n')) if ((riga.match(/\[/g) ?? []).length !== (riga.match(/\]/g) ?? []).length || (riga.match(/«/g) ?? []).length !== (riga.match(/»/g) ?? []).length) errore(libro.nome, `parentesi o virgolette spaiate: ${riga.slice(0, 50)}`);
+}
 let parole = 0, schedeRicche = 0, dibattiti = 0, pericopi = 0, scritti = 0;
 for (const libro of libri) {
-  const lessico = await leggi(`${libro.id}/lessico.json`);
+  const lessico = libro.gruppo ? {} : await leggi(`${libro.id}/lessico.json`);
+  if (libro.gruppo) controllaApocrifo(libro, await leggi(`${libro.id}/testo.json`), await leggi(`${libro.id}/introduzione.json`));
   const fonti = await readFile(join(RADICE, 'FONTI.md'), 'utf8').catch(() => '');
   for (let c = 1; c <= libro.versetti.length; c++) {
     const cap = await leggi(`${libro.id}/${c}.json`);
@@ -117,10 +127,10 @@ for (const libro of libri) {
       if (!e.titolo || !e.breve?.length) errore(dove, 'manca il titolo o la spiegazione breve');
       const frasi = (e.breve ?? []).join(' ').replace(/\{[^}]*\}/g, '').split(/[.!?](?:»)?\s+(?=[A-ZÈ«])/).length;
       if (frasi < 2 || frasi > 4) errore(dove, `spiegazione breve di ${frasi} frasi (da 2 a 4)`);
-      for (const k of ['breve', 'storia', 'ebraico', 'aperte', 'cattolica', 'paralleli', 'at']) e[k]?.forEach(s => controllaTesto(s, `${dove} ${k}`));
+      for (const k of CAMPI) e[k]?.forEach(s => controllaTesto(s, `${dove} ${k}`));
     }
     if (atteso !== libro.versetti[c - 1] + 1) errore(qui, 'gli episodi non coprono tutto il capitolo');
-    if (!new RegExp(`^## ${libro.nome} ${c}$`, 'm').test(fonti)) errore(qui, 'fonti mancanti in FONTI.md');
+    if (!new RegExp(libro.gruppo ? `^## ${libro.titolo}$` : `^## ${libro.nome} ${c}$`, 'm').test(fonti)) errore(qui, 'fonti mancanti in FONTI.md');
     for (const x of cap.versetti) x.parole.forEach((p, i) => {
       parole++;
       const dove = `${qui},${x.v}${x.parte ?? ''} ${p.t} (${i + 1})`;
@@ -143,7 +153,7 @@ for (const libro of libri) {
 }
 
 // --- Il testo CEI non deve finire fra i file pubblicabili ---
-const privati = (await Promise.all(libri.map(l => readFile(join(RADICE, `testo-privato/${l.id}-cei2008.json`), 'utf8')
+const privati = (await Promise.all(libri.filter(l => !l.gruppo).map(l => readFile(join(RADICE, `testo-privato/${l.id}-cei2008.json`), 'utf8')
   .then(t => [l.sigla, JSON.parse(t)]).catch(() => null)))).filter(Boolean);
 if (privati.length) {
   const liscio = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -168,7 +178,7 @@ if (privati.length) {
   }
 }
 
-console.log(`${scritti} capitoli scritti, ${pericopi} episodi, ${parole} parole con scheda, ${schedeRicche} con rimandi, ${dibattiti} punti discussi, ${rimandi} rimandi (${prove} con lemma verificato)${privati.length === libri.length ? ', nessun confronto saltato con la CEI' : `; confronto con la CEI solo per ${privati.length} libri su ${libri.length}`}`);
+console.log(`${scritti} capitoli scritti, ${pericopi} episodi, ${parole} parole con scheda, ${schedeRicche} con rimandi, ${dibattiti} punti discussi, ${rimandi} rimandi (${prove} con lemma verificato)${privati.length === libri.filter(l => !l.gruppo).length ? ', nessun confronto saltato con la CEI' : `; confronto con la CEI solo per ${privati.length} libri su ${libri.length}`}`);
 if (errori.length) {
   console.error(`\n${errori.length} errori:\n` + errori.slice(0, 60).map(e => '- ' + e).join('\n'));
   process.exit(1);

@@ -33,10 +33,16 @@ export async function leggiParole(libro, c) {
 }
 
 const CAMPI = { breve: 'breve', storia: 'storia', ebraico: 'ebraico', aperte: 'aperte', cattolica: 'cattolica',
-  paralleli: 'paralleli', at: 'at' };
+  paralleli: 'paralleli', at: 'at', interpretazioni: 'interpretazioni', confronto: 'confronto', traduzione: 'traduzione' }; // gli ultimi tre per gli apocrifi
 
-export async function leggiNote(libro, c) {
-  const testo = await leggi(`${libro}/${due(c)}-note.txt`);
+// Testi senza greco (apocrifi): un capoverso per riga, {63} segna l'inizio della pagina 63 del manoscritto.
+export async function leggiTesto(libro, c) {
+  return (await leggi(`${libro}/${due(c)}-testo.txt`)).split(/\r?\n/).filter(r => r.trim() && !r.startsWith('//'));
+}
+export const leggiIntroduzione = async libro => (await leggiNote(libro, null, 'introduzione.txt'))[0];
+
+export async function leggiNote(libro, c, nome = `${due(c)}-note.txt`) {
+  const testo = await leggi(`${libro}/${nome}`);
   if (testo === null) return null;
   const pericopi = [];
   let campo;
@@ -50,7 +56,7 @@ export async function leggiNote(libro, c) {
       campo = m[1];
       pericopi.at(-1)[campo] = m[2] ? [m[2]] : [];
     } else if (riga.trim()) {
-      if (!campo) throw new Error(`${libro}/${due(c)}-note.txt:${n + 1}: testo fuori posto`);
+      if (!campo) throw new Error(`${libro}/${nome}:${n + 1}: testo fuori posto`);
       pericopi.at(-1)[campo].push(riga.trim());
     }
   });

@@ -1,6 +1,6 @@
 // La pagina: un capitolo alla volta, versetti, greco, gesti, posizione.
-import { capitolo, lessico, italiano, segno, salvaPosizione } from './dati.js';
-import { italianoHtml, grecoHtml } from './testo.js';
+import { capitolo, lessico, italiano, segno, salvaPosizione, introduzione } from './dati.js';
+import { italianoHtml, grecoHtml, capoversoHtml } from './testo.js';
 import { schedaParola, noteEpisodio, segniVersetto } from './schede.js';
 import { altezzaFoglio, chiudiFoglio } from './foglio.js';
 
@@ -14,7 +14,7 @@ export const impostaInvito = f => { invito = f; };
 export async function mostra(libro, c, { v, greco = false, posizione } = {}) {
   const dati = await capitolo(libro.id, c);
   Object.assign(stato, { libro, c, dati });
-  lessico(libro.id).catch(() => {}); // pronto per il primo tocco
+  if (!libro.gruppo) lessico(libro.id).catch(() => {}); // pronto per il primo tocco
   aperti.clear();
   for (const id of posizione?.aperti ?? []) aperti.add(id);
   if (v && greco) aperti.add(String(v));
@@ -31,16 +31,18 @@ export function disegna() {
   const { libro, c, dati } = stato;
   const it = italiano(libro.id);
   document.getElementById('apri-indice').textContent = `${libro.nome} ${c}`;
+  const parola = libro.parte ?? 'Capitolo';
   const parti = dati.pericopi.length ? dati.pericopi : [{ da: 1, a: Infinity }];
   pagina.innerHTML = `
-    <header class="testata"><p>${libro.titolo}</p><h1 aria-label="Capitolo ${c}">${c}</h1></header>
+    <header class="testata"><p>${libro.titolo}</p><h1 aria-label="${parola} ${c}">${c}</h1>
+      ${libro.avviso ? `<button type="button" class="avvertenza" data-introduzione>${libro.avviso}<span class="richiamo" aria-hidden="true">*</span></button>` : ''}</header>
     ${it ? '' : invito()}
     ${parti.map((e, i) => `<section class="pericope">
       ${e.titolo ? `<h2><button type="button" data-episodio="${i}">${e.titolo}<span class="richiamo" aria-hidden="true">*</span></button></h2>` : ''}
       <div class="testo">${dati.versetti.filter(x => x.v >= e.da && x.v <= e.a).map(x => versetto(x, it)).join(' ')}</div>
     </section>`).join('')}
-    <nav class="piede">${c > 1 ? `<button type="button" data-vai="${c - 1}">‹ Capitolo ${c - 1}</button>` : ''}
-      ${c < libro.versetti.length ? `<button type="button" data-vai="${c + 1}">Capitolo ${c + 1} ›</button>` : ''}</nav>`;
+    <nav class="piede">${c > 1 ? `<button type="button" data-vai="${c - 1}">‹ ${parola} ${c - 1}</button>` : ''}
+      ${c < libro.versetti.length ? `<button type="button" data-vai="${c + 1}">${parola} ${c + 1} ›</button>` : ''}</nav>`;
 }
 
 const chiaveDi = x => `${x.v}${x.parte ?? ''}`;
@@ -53,6 +55,7 @@ function versetto(x, it) {
   const nastro = s?.segnalibro ? '<span class="segnalibro" role="img" aria-label="Segnalibro"></span>' : '';
   const nota = x.stato ? `<span class="stato">${x.stato}</span>` : '';
   const testo = it?.versi.get(`${c},${x.v}`);
+  if (libro.gruppo) return `<p class="${classi}" data-v="${id}">${nastro}<span class="it">${capoversoHtml(testo)}</span></p>`;
   // Prima dell'importazione si legge direttamente il greco.
   if (!it) {
     return `<span class="${classi}" data-v="${id}">${nastro}${nota}<span class="numero">${x.parte ? '' : x.v}</span><span class="greco corrente" style="display:inline" lang="grc">${grecoHtml(x)}</span></span>`;
@@ -105,10 +108,11 @@ export function ridisegnaVersetto(v) {
 let ignoraTocco = false;
 pagina.addEventListener('click', e => {
   if (ignoraTocco) { ignoraTocco = false; e.preventDefault(); return; }
-  const t = e.target.closest('[data-numero], [data-p], [data-episodio], [data-vai]');
+  const t = e.target.closest('[data-numero], [data-p], [data-episodio], [data-vai], [data-introduzione]');
   if (!t) return;
   if (t.dataset.numero) alterna(t.dataset.numero);
   else if (t.dataset.p) apriParola(t);
+  else if ('introduzione' in t.dataset) introduzione(stato.libro.id).then(e => noteEpisodio(e, stato.libri));
   else if (t.dataset.episodio) noteEpisodio(stato.dati.pericopi[t.dataset.episodio], stato.libri);
   else cambia(Number(t.dataset.vai));
 });
@@ -189,7 +193,7 @@ export async function cambia(c) {
 }
 
 // --- Posizione: versetto in cima allo schermo e sua distanza dal bordo ---
-const cima = el => (el.querySelector('.numero')?.getClientRects()[0] ?? el.getBoundingClientRect()).top;
+const cima = el => (el.querySelector('.numero')?.getClientRects()[0] ?? el.getBoundingClientRect()).top; // i capoversi degli apocrifi non hanno numero
 export function punto() {
   if (!stato.dati) return null;
   const soglia = 60;

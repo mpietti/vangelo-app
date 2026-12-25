@@ -2,7 +2,7 @@
 import { analisi, traslittera } from './greco.js';
 import { apriFoglio } from './foglio.js';
 import { prosa, leggiRif, anteprimaHtml } from './testo.js';
-import { capitolo, segno, cambiaSegno } from './dati.js';
+import { capitolo, segno, cambiaSegno, luogo } from './dati.js';
 
 const voce = (etichetta, corpo) => corpo ? `<div class="voce"><span class="etichetta">${etichetta}</span>${corpo}</div>` : '';
 const volte = n => n === 1 ? 'una volta' : `${n.toLocaleString('it')} volte`;
@@ -29,11 +29,13 @@ export function schedaParola(p, lessico, libro, libri, chiuso) {
     <p class="conteggi">${conteggi}</p>`, { nome: p.t, chiuso }));
 }
 
-const PARTI = [['storia', 'Contesto storico'], ['ebraico', 'Sfondo ebraico'], ['aperte', 'Questioni aperte'], ['cattolica', 'Lettura cattolica']];
+const PARTI = [['interpretazioni', 'Interpretazione'], ['confronto', 'Con la Bibbia'], ['storia', 'Contesto storico'], ['ebraico', 'Sfondo ebraico'], ['aperte', 'Questioni aperte'],
+  ['cattolica', 'Lettura cattolica'], ['traduzione', 'Questa traduzione']];
+const nomeDi = (k, nome, e) => k === 'cattolica' && (e.interpretazioni) ? 'Confronto con la fede cattolica' : nome;
 
 export function noteEpisodio(e, libri) {
   const paragrafi = x => x.map(s => `<p>${prosa(s, libri)}</p>`).join('');
-  const oltre = PARTI.filter(([k]) => e[k]).map(([k, nome]) => voce(nome, paragrafi(e[k]))).join('');
+  const oltre = PARTI.filter(([k]) => e[k]).map(([k, nome]) => voce(nomeDi(k, nome, e), paragrafi(e[k]))).join('');
   const el = apriFoglio(`
     <h2>${e.titolo}</h2>
     ${paragrafi(e.breve)}
@@ -49,9 +51,9 @@ export function noteEpisodio(e, libri) {
 export function segniVersetto(libro, c, v, cambiato) {
   const disegna = () => {
     const s = segno(libro.id, c, v);
-    const el = apriFoglio(`<h2>${libro.nome} ${c},${v}</h2><ul class="elenco">
+    const el = apriFoglio(`<h2>${luogo(libro, c, v)}</h2><ul class="elenco">
       <li><button type="button" data-tipo="segnalibro">${s?.segnalibro ? 'Togli il segnalibro' : 'Metti un segnalibro'}</button></li>
-      <li><button type="button" data-tipo="evidenziato">${s?.evidenziato ? 'Togli l’evidenziazione' : 'Evidenzia il versetto'}</button></li></ul>`, { nome: 'Segni' });
+      <li><button type="button" data-tipo="evidenziato">${s?.evidenziato ? 'Togli l’evidenziazione' : libro.gruppo ? 'Evidenzia il capoverso' : 'Evidenzia il versetto'}</button></li></ul>`, { nome: 'Segni' });
     el.querySelectorAll('[data-tipo]').forEach(b => b.addEventListener('click', async () => {
       await cambiaSegno(libro.id, c, v, b.dataset.tipo);
       cambiato();

@@ -18,8 +18,15 @@ export const grecoPiano = versetto => versetto.parole.map(p => `${p.a ?? ''}${p.
 
 // {Is 40,3} o {Is 40,3|lemma}: il lemma serve solo ai controlli automatici.
 // I passi di un vangelo presente nell'app si aprono sul posto, senza lasciare la pagina.
+// Capoverso di un apocrifo: {63} è l'inizio di una pagina del manoscritto, […] una lacuna, [parola] un'integrazione.
+export const capoversoHtml = t => html(t)
+  .replace(/\{(\d+)\}/g, '<span class="pagina" role="img" aria-label="pagina $1">$1</span>')
+  .replace(/\[[^\]]*\]|…/g, '<span class="integrato">$&</span>');
+export const capoversoPiano = t => t.replace(/\{\d+\}/g, '');
+
 export function prosa(s, libri) {
   return html(s)
+    .replace(/\bp\. (?=\d)/g, 'p.\u00a0')
     .replace(/\*([^*]+)\*/g, '<em>$1</em>')
     .replace(/\{([^}|]+)(?:\|[^}]*)?\}/g, (_, rif) => {
       const libro = libri.find(l => rif.startsWith(l.sigla + ' '));

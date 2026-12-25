@@ -1,5 +1,5 @@
 // Prova l'app in un vero browser (Edge o Chrome già installato), a misura di iPhone, senza pacchetti da installare.
-//   node strumenti/prova-app.mjs [lettura|aspetto|dati|libri|capitoli|gv-1|gv-11] [--foto cartella]
+//   node strumenti/prova-app.mjs [lettura|aspetto|dati|libri|filippo|capitoli|gv-1|gv-11] [--foto cartella]
 // Senza gruppo li esegue tutti, due alla volta. Usa solo versetti inventati (.prova/). «dati» prova importazione, segni, uso offline e aggiornamento.
 import { spawn } from 'node:child_process';
 import { cp, mkdtemp, readFile, writeFile, mkdir, rm } from 'node:fs/promises';
@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const RADICE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CAPITOLI = { capitoli: ['mc', 1, 16], 'gv-1': ['gv', 1, 10], 'gv-11': ['gv', 11, 21] };
-const GRUPPI = ['lettura', 'aspetto', 'dati', 'libri', ...Object.keys(CAPITOLI)];
+const GRUPPI = ['lettura', 'aspetto', 'dati', 'libri', 'filippo', ...Object.keys(CAPITOLI)];
 const gruppo = GRUPPI.find(g => process.argv.includes(g));
 if (!gruppo) { // i gruppi sono indipendenti: girano insieme, ma due alla volta: sotto carico le prove dei gesti sbagliano i tempi
   const esiti = [], coda = [...GRUPPI];
@@ -240,6 +240,39 @@ try {
       const ok = await finche(() => js(`return document.querySelector('.anteprima')?.innerText.length>30`)); await chiudi(); return ok;
     });
     await prova('note di Giovanni', async () => { await js(`scrollTo(0,0)`); await tocca('[data-episodio="0"]'); await tocca('.approfondisci'); await scatta('35-note-giovanni'); const t = await foglio(); await chiudi(); return t.includes('Lettura cattolica'); });
+  } else if (gruppo === 'filippo') {
+    await prova('indice: sotto Apocrifi, dopo i Vangeli; si apre senza importare nulla', async () => {
+      await tocca('#apri-indice'); await scatta('40-indice-inizio'); await tocca('[data-salta=fil]'); await attendi(600); await scatta('41-indice-apocrifi');
+      const ordine = await js(`return [...document.querySelectorAll('#contenuto .gruppo-libri, #contenuto h2')].map(x=>x.textContent).join()`);
+      await tocca('[data-libro=fil][data-c="1"]'); await attendi(400); await scatta('42-filippo-1');
+      return ordine === 'Marco,Giovanni,Apocrifi,Filippo' && await js(`return !document.querySelector('.invito') && document.querySelectorAll('p.versetto').length===5 && document.querySelector('.avvertenza').textContent.includes('non fa parte della Bibbia') && !document.querySelector('.parola,.numero')`);
+    });
+    await prova('introduzione', async () => { await tocca('[data-introduzione]'); await tocca('.approfondisci'); await scatta('43-introduzione'); const t = await foglio(); await chiudi(); return t.includes('Nag Hammadi') && t.includes('traduzione di una traduzione') && t.includes('Confronto con la fede cattolica') && !t.includes('Lettura cattolica'); });
+    await prova('tutte le parti: testo, pagine, note, nessuna sbavatura', async () => {
+      const r = await js(`const l=await import('./js/lettura.js'), {chiudiFoglio}=await import('./js/foglio.js'), f=l.stato.libro; const pagine=[], male=[]; let n=0; const k=document.querySelector('#contenuto');
+        for(let c=1;c<=f.versetti.length;c++){ await l.mostra(f,c); const t=document.querySelector('#pagina').innerText; if(/[{}]|undefined|NaN/.test(t)) male.push('testo '+c); pagine.push(...[...document.querySelectorAll('.pagina')].map(x=>+x.textContent));
+          if(document.querySelectorAll('p.versetto').length!==f.versetti[c-1]||document.documentElement.scrollWidth>390) male.push('capoversi '+c);
+          for(const e of document.querySelectorAll('[data-episodio]')){ k.textContent=''; e.click(); await new Promise(r=>setTimeout(r,5)); n++; if(!k.innerText.includes('Approfondisci')||/[{}]|undefined/.test(k.textContent)) male.push('nota '+c+'.'+e.dataset.episodio); } }
+        chiudiFoglio(); return {pagine:pagine.join()===Array.from({length:36},(_,i)=>51+i).join(),n,male}`);
+      if (!r.pagine || r.male.length) throw new Error(JSON.stringify(r)); await attendi(500); return `${r.n} note`;
+    });
+    await prova('la pagina sulla Maddalena: lacuna visibile, nota, rimando a Giovanni', async () => {
+      await js(`const l=await import('./js/lettura.js'); await l.mostra(l.stato.libro, 10, {v:'12'})`); await attendi(300); await scatta('44-maddalena');
+      const t = await js(`return document.querySelector('[data-v="12"]').innerText`); await tocca('[data-episodio="3"]'); await tocca('.approfondisci'); await scatta('45-nota-maddalena');
+      await tocca('#contenuto .rif'); const ok = await finche(() => js(`return document.querySelector('.anteprima')?.innerText.length>30`)); await chiudi(); return ok && t.includes('sulla […]');
+    });
+    await prova('segnalibro con la pagina, ricerca nel testo e per pagina', async () => {
+      await premi('[data-v="12"] .it'); const m = await foglio(); await tocca('[data-tipo=segnalibro]'); await js(`scrollTo(0,0)`); await attendi(400);
+      await tocca('#apri-segni'); const s = await foglio(); await scatta('46-segni'); await chiudi(); await js(`scrollTo(0,0)`); await attendi(300);
+      await tocca('#apri-ricerca'); const a = await scrivi('tintore'); await scatta('47-ricerca'); const b = await scrivi('Filippo 63'); const c = await scrivi('Filippo 12'); await js(`(await import('./js/foglio.js')).chiudiFoglio()`); await attendi(450);
+      if (!(m.includes('Filippo, p. 63') && s.includes('Filippo, p. 63') && parseInt(a) === 2 && b.includes('p. 63') && c.includes('51 a 86'))) throw new Error([m, s, a, b, c].join(' // ')); return true;
+    });
+    await prova('si riapre in Filippo allo stesso punto, e anche senza rete', async () => {
+      await js(`const l=await import('./js/lettura.js'); await l.mostra(l.stato.libro, 15)`); await js(`scrollTo(0,500)`); await attendi(400); const y = await js(`return scrollY`);
+      await finche(() => js(`const [k]=await caches.keys(); return k && (await (await caches.open(k)).keys()).length>=78`)); server.kill(); await attendi(300); await ricarica();
+      const r = await js(`return [scrollY,document.querySelector('#apri-indice').textContent].join()`); return Math.abs(parseFloat(r) - y) <= 1 && r.endsWith('Filippo 15');
+    });
+    await tema('dark'); await js(`scrollTo(0,0)`); await scatta('48-filippo-scuro');
   } else if (CAPITOLI[gruppo]) { // tutto il Vangelo nell'app vera: ogni parola e ogni episodio
     const [idLibro, primo, ultimoCap] = CAPITOLI[gruppo];
     await js(`const l=await import('./js/lettura.js'); await l.mostra(l.stato.libri.find(x=>x.id==='${idLibro}'), ${primo})`);
