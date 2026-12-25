@@ -361,3 +361,281 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 
 **Storia e studi**
 - [Pozzo di Giacobbe](https://en.wikipedia.org/wiki/Jacob%27s_Well); [Samaritani](https://en.wikipedia.org/wiki/Samaritans): tempio sul Garizim, *Taheb*.
+
+## Giovanni 5
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 5,1-4. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/5): articolo in 5,1; nomi della piscina e testimoni; aggiunta di 5,3b-4; «scrutate»; Sir 48,1.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Giovanni Crisostomo, [*Omelie su Giovanni* 36](https://www.newadvent.org/fathers/240136.htm).
+- Tertulliano, [*Il battesimo* 5](https://www.newadvent.org/fathers/0321.htm): l’angelo della piscina.
+- Mishnà, [*Shabbat* 7, 2](https://www.sefaria.org/Mishnah_Shabbat.7.2); [*Avot* 2, 7](https://www.sefaria.org/Pirkei_Avot.2.7).
+
+**Magistero**
+- *Catechismo*: 129, 594, 597, 859, 998, 1038.
+
+**Storia e studi**
+- [Piscina di Betesda](https://en.wikipedia.org/wiki/Pool_of_Bethesda): scavi, santuario di Serapide.
+- [Escatologia realizzata](https://en.wikipedia.org/wiki/Realized_eschatology) e [Vangelo di Giovanni](https://en.wikipedia.org/wiki/Gospel_of_John): ipotesi di Bultmann.
+
+## Giovanni 6
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 6,23; 6,69. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/6): valore dei duecento denari, distanza in stadi, testimoni di 6,23 e 6,69, τρώγω ed ἐσθίω, nome «Iscariota».
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, *Commento a Giovanni* [24](https://www.newadvent.org/fathers/1701024.htm), [25](https://www.newadvent.org/fathers/1701025.htm), [26](https://www.newadvent.org/fathers/1701026.htm), [27](https://www.newadvent.org/fathers/1701027.htm).
+- Giovanni Crisostomo, [*Omelie su Giovanni* 47](https://www.newadvent.org/fathers/240147.htm).
+- [*Didachè* 9](https://www.newadvent.org/fathers/0714.htm).
+
+**Magistero**
+- *Catechismo*: 1335, 1336, 1338, 1384, 1391.
+
+**Storia e studi**
+- [Tiberiade](https://en.wikipedia.org/wiki/Tiberias): fondazione. [Teuda](https://en.wikipedia.org/wiki/Theudas).
+
+## Giovanni 7
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 7,8; 7,39; 7,52. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/7): «non salgo», punteggiatura di 7,37-38, passi proposti per la citazione, «non c’era ancora Spirito», P66 in 7,52, *Yoma* 85b e *Sanhedrin* 97a.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Mishnà, [*Sukka* 4, 9](https://www.sefaria.org/Mishnah_Sukkah.4.9): rito dell’acqua.
+- Giovanni Crisostomo, [*Omelie su Giovanni* 51](https://www.newadvent.org/fathers/240151.htm).
+
+**Magistero**
+- *Catechismo*: 500, 575, 592, 694, 728.
+
+## Giovanni 8
+
+**Testo e varianti**
+- 7,53–8,11: testo di [Westcott e Hort](https://github.com/byztxt/greektext-westcott-hort) (pubblico dominio), accenti e lemmi confrontati con [Nestle 1904](https://github.com/biblicalhumanities/Nestle1904).
+- Apparato dell’edizione SBL: 8,25; 8,38; 8,39. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/8): testimoni del racconto dell’adultera e sue collocazioni, καταγράφω, candelabri, 8,24-25, 8,38.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, *Commento a Giovanni* [33](https://www.newadvent.org/fathers/1701033.htm), [41](https://www.newadvent.org/fathers/1701041.htm).
+- Girolamo, [*Contro i Pelagiani* II, 17](https://www.newadvent.org/fathers/30112.htm): i nomi scritti per terra.
+- Ireneo, [*Contro le eresie* II, 22](https://www.newadvent.org/fathers/0103222.htm): l’età di Gesù.
+- Mishnà, [*Sukka* 5, 3](https://www.sefaria.org/Mishnah_Sukkah.5.3): i candelabri.
+- Flavio Giuseppe, [*Guerra giudaica* III, 8, 5](https://penelope.uchicago.edu/josephus/war-3.html): sul suicidio.
+
+**Magistero**
+- *Catechismo*: 590, 653, 2466.
+- Concilio Vaticano II, [*Nostra aetate* 4](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_it.html).
+
+## Giovanni 9
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 9,4; 9,35; 9,38-39. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/9): Siloe e il verbo «mandare», esclusione dalla sinagoga, testimoni di 9,35 e di 9,38-39a.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Ireneo, [*Contro le eresie* V, 15](https://www.newadvent.org/fathers/0103515.htm).
+- Agostino, [*Commento a Giovanni* 44](https://www.newadvent.org/fathers/1701044.htm).
+- Giovanni Crisostomo, *Omelie su Giovanni* [58](https://www.newadvent.org/fathers/240158.htm), [59](https://www.newadvent.org/fathers/240159.htm).
+- Mishnà, [*Shabbat* 7, 2](https://www.sefaria.org/Mishnah_Shabbat.7.2).
+
+**Magistero**
+- *Catechismo*: 596, 1216, 1504.
+
+**Storia e studi**
+- [Piscina di Siloe](https://en.wikipedia.org/wiki/Pool_of_Siloam): scavi del 2004.
+
+## Giovanni 10
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 10,8; 10,29. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/10): recinto, παροιμία, «entrare e uscire», «togliere l’anima», ἕν, Sal 82.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, *Commento a Giovanni* [36](https://www.newadvent.org/fathers/1701036.htm), [46](https://www.newadvent.org/fathers/1701046.htm).
+
+**Magistero**
+- *Catechismo*: 590, 609, 754, 896.
+
+**Storia e studi**
+- [Hanukkà](https://en.wikipedia.org/wiki/Hanukkah); [Antioco IV](https://en.wikipedia.org/wiki/Antiochus_IV_Epiphanes).
+
+## Giovanni 11
+
+**Testo e varianti**
+- Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/11): ἐμβριμάομαι, δακρύω, «il luogo», Èfraim.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, [*Commento a Giovanni* 49](https://www.newadvent.org/fathers/1701049.htm).
+- [*Genesi Rabba* 100, 7](https://www.sefaria.org/Bereshit_Rabbah.100.7): l’anima e i tre giorni.
+
+**Magistero**
+- *Catechismo*: 60, 596, 646, 706, 994, 2604.
+
+**Storia e studi**
+- [Caifa](https://en.wikipedia.org/wiki/Caiaphas): durata in carica e ossario.
+- [Betania](https://en.wikipedia.org/wiki/Bethany).
+
+## Giovanni 12
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 12,7; 12,32. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/12): nardo, 12,7-8, palme, Greci «timorati di Dio», citazione della folla, Is 6,10.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, [*Commento a Giovanni* 50](https://www.newadvent.org/fathers/1701050.htm).
+- Giovanni Crisostomo, [*Omelie su Giovanni* 68](https://www.newadvent.org/fathers/240168.htm).
+
+**Magistero**
+- *Catechismo*: 559, 607, 662, 712, 1037, 2449, 2731.
+
+**Storia e studi**
+- [Iscrizione del tempio](https://en.wikipedia.org/wiki/Temple_Warning_inscription): divieto ai pagani, due esemplari.
+- [Nardo](https://en.wikipedia.org/wiki/Spikenard).
+
+## Giovanni 13
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 13,10; 13,32. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/13): vesti e asciugamano, «chi ha fatto il bagno», Sal 41, posizione a tavola, discepolo amato.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, [*Commento a Giovanni* 56](https://www.newadvent.org/fathers/1701056.htm).
+- Giovanni Crisostomo, [*Omelie su Giovanni* 70](https://www.newadvent.org/fathers/240170.htm).
+- [*Mekhilta*, Nezikin 1](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Nezikin.1): lo schiavo ebreo e i piedi.
+- Tertulliano, [*Apologetico* 39](https://www.newadvent.org/fathers/0301.htm): «guardate come si amano».
+
+**Magistero**
+- *Catechismo*: 597, 1337, 1823, 1970, 2842.
+
+**Storia e studi**
+- [Discepolo amato](https://en.wikipedia.org/wiki/Disciple_whom_Jesus_loved): identificazioni proposte.
+
+## Giovanni 14
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 14,2; 14,4; 14,7; 14,17. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/14): imperativi in 14,1, «dimore», 14,2, 14,7, Paraclito.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, [*Commento a Giovanni* 78](https://www.newadvent.org/fathers/1701078.htm).
+
+**Magistero**
+- *Catechismo*: 243-244, 260, 459, 516, 847, 1099.
+
+**Storia e studi**
+- [Paraclito](https://en.wikipedia.org/wiki/Paraclete): uso greco e *peraqlît*.
+
+## Giovanni 15
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 15,8. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/15): passi sulla vigna, αἴρω e καθαίρω, 15,8, Sal 35 e 69.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, [*Commento a Giovanni* 81](https://www.newadvent.org/fathers/1701081.htm).
+- [*Didachè* 9](https://www.newadvent.org/fathers/0714.htm): la vite di Davide.
+- Flavio Giuseppe, *Antichità giudaiche* [XV, 11, 3](https://penelope.uchicago.edu/josephus/ant-15.html): la vite d’oro del tempio.
+- Plinio il Giovane, *Lettere* X, 96, e Tacito, *Annali* XV, 44, citati in [Plinio sui cristiani](https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians) e [Tacito su Cristo](https://en.wikipedia.org/wiki/Tacitus_on_Jesus).
+
+**Magistero**
+- *Catechismo*: 248, 729, 787, 1972, 2074.
+
+## Giovanni 16
+
+**Testo e varianti**
+- Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/16): 16,8-11, «un poco», παροιμία, Is 66,14.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, [*Commento a Giovanni* 101](https://www.newadvent.org/fathers/1701101.htm).
+
+**Magistero**
+- *Catechismo*: 1117, 1848, 2466, 2614-2615.
+
+## Giovanni 17
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 17,11; 17,12; 17,24. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/17): 17,1, 17,3, «figlio della perdizione», «il Maligno».
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- [*Didachè* 10](https://www.newadvent.org/fathers/0714.htm): «Padre santo».
+- [*A Diogneto* 6](https://www.newadvent.org/fathers/0101.htm).
+- Agostino, [*Commento a Giovanni* 110](https://www.newadvent.org/fathers/1701110.htm).
+- Mishnà, [*Yoma* 6, 2](https://www.sefaria.org/Mishnah_Yoma.6.2): il nome di Dio nel giorno dell’Espiazione.
+
+**Magistero**
+- *Catechismo*: 611, 820-821, 1721, 2747, 2749, 2750, 2850.
+
+## Giovanni 18
+
+**Testo e varianti**
+- Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/18): coorte e tribuno, Anna, «l’altro discepolo», pretorio, diritto di condannare a morte, Barabba.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, *Commento a Giovanni* [112](https://www.newadvent.org/fathers/1701112.htm), [113](https://www.newadvent.org/fathers/1701113.htm).
+
+**Magistero**
+- *Catechismo*: 597, 609, 1429, 2471.
+
+**Storia e studi**
+- [Anna](https://en.wikipedia.org/wiki/Annas): date, figli e genero.
+- [Ponzio Pilato](https://en.wikipedia.org/wiki/Pontius_Pilate): date e giudizio degli autori ebraici.
+- [Sinedrio](https://en.wikipedia.org/wiki/Sanhedrin): i quarant’anni prima della distruzione del tempio.
+
+## Giovanni 19
+
+**Testo e varianti**
+- Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/19): *Ave, Caesar*, «amico di Cesare», Lastricato, Parasceve e ora sesta, palo trasversale, issopo, spezzare le gambe, citazioni di 19,36-37, peso della libbra.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, *Commento a Giovanni* [119](https://www.newadvent.org/fathers/1701119.htm), [120](https://www.newadvent.org/fathers/1701120.htm).
+- Flavio Giuseppe, *Antichità giudaiche* [III, 7, 4](https://penelope.uchicago.edu/josephus/ant-3.html): la tunica del sommo sacerdote.
+
+**Magistero**
+- *Catechismo*: 478, 598, 766, 964, 1225, 1851, 1899, 2605, 2618.
+
+**Storia e studi**
+- [Yehohanan](https://en.wikipedia.org/wiki/Jehohanan): il crocifisso ritrovato nel 1968.
+- [Gabbatà](https://en.wikipedia.org/wiki/Gabbatha); [Santo Sepolcro](https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre): la cava.
+- [Ponzio Pilato](https://en.wikipedia.org/wiki/Pontius_Pilate): la protesta raccontata da Filone.
+
+## Giovanni 20
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 20,31. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/20): tomba e panni, sudario, ἐμφυσάω e Gen 2,7, testimoni di 20,31.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, *Commento a Giovanni* [120](https://www.newadvent.org/fathers/1701120.htm): «vide e credette».
+- Giovanni Crisostomo, [*Omelie su Giovanni* 85](https://www.newadvent.org/fathers/240185.htm).
+
+**Magistero**
+- *Catechismo*: 448, 640, 641, 645, 660, 976, 1441, 1461.
+- Concilio di Trento, sessione XIV, citato in [Catholic Encyclopedia, «The Sacrament of Penance»](https://www.newadvent.org/cathen/11618c.htm).
+
+**Storia e studi**
+- [Iscrizione di Nazaret](https://en.wikipedia.org/wiki/Nazareth_Inscription); [Domiziano](https://en.wikipedia.org/wiki/Domitian): *dominus et deus*.
+- [Maria Maddalena](https://en.wikipedia.org/wiki/Mary_Magdalene): «apostola degli apostoli», festa dal 2016.
+
+## Giovanni 21
+
+**Testo e varianti**
+- Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/21): προσφάγιον, γυμνός, cubiti, 153, ἀγαπάω e φιλέω nei Padri greci.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, *Commento a Giovanni* [122](https://www.newadvent.org/fathers/1701122.htm), [123](https://www.newadvent.org/fathers/1701123.htm).
+- Tertulliano, [*Scorpiace* 15](https://www.newadvent.org/fathers/0318.htm): Pietro «cinto da un altro».
+
+**Magistero**
+- *Catechismo*: 448, 553, 645, 881, 1429.
+
+**Storia e studi**
+- [Pesca miracolosa](https://en.wikipedia.org/wiki/Miraculous_catch_of_fish): Girolamo e il numero 153.
+- [Atti di Pietro](https://en.wikipedia.org/wiki/Acts_of_Peter): la croce capovolta.

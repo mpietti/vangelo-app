@@ -1,0 +1,29 @@
+// Episodi del capitolo 7
+
+## 1-13 Di nascosto alla festa
+breve: Si avvicina la festa delle Capanne, e i parenti di Gesù lo spingono ad andare a farsi vedere a Gerusalemme. Lui rifiuta, poi va da solo, senza farsi notare. In città tutti parlano di lui, ma a bassa voce: c’è chi lo dice buono e chi lo dice un impostore.
+storia: Le Capanne erano una delle tre feste di pellegrinaggio, e per molti la più allegra. Cadevano fra settembre e ottobre, circa sei mesi prima della Pasqua.
+ebraico: La festa ringraziava per il raccolto e ricordava le tende del deserto ({Lv 23,33-43|σκηνή}; {Dt 16,13-15|σκηνή}). Zaccaria l’aveva legata agli ultimi tempi, quando tutti i popoli sarebbero saliti a Gerusalemme per celebrarla ({Zc 14,16|σκηνοπηγία}).
+aperte: Al versetto 8 i manoscritti sono divisi fra «non salgo» e «non salgo ancora»: vedi la scheda di οὐκ. Sul significato di «fratelli» vedi {Gv 2,12|ἀδελφός}.
+cattolica: La Chiesa ha sempre ritenuto che i «fratelli» non siano altri figli di Maria (CCC 500). Che i parenti non credessero è ricordato anche da Marco: la vicinanza di sangue non basta per la fede.
+paralleli: {Mc 3,21}; {Mc 6,3-4}; {Mt 4,5-7}.
+at: {Lv 23,33-43}; {Dt 13,2-6}.
+
+## 14-36 Da dove viene?
+breve: A metà della festa Gesù si mette a insegnare nel tempio. Si discute di tre cose: chi gli ha dato questa dottrina, se è lecito guarire di sabato, da dove viene. La gente crede di conoscere la sua origine, e proprio per questo non la vede. Qualcuno vorrebbe arrestarlo, ma la sua ora non è ancora venuta.
+storia: Un maestro di solito citava i propri maestri: l’autorità passava di bocca in bocca. Gesù non ne cita nessuno. Le guardie sono la polizia del tempio, agli ordini dei sacerdoti; i Romani non c’entrano.
+ebraico: L’argomento sulla circoncisione è nello stile dei maestri: se per una parte del corpo si può superare il sabato, tanto più per l’uomo intero. La precedenza della circoncisione era regola accettata ({Lv 12,3|περιτέμνω}).
+aperte: Quanto fosse diffusa l’idea di un Messia nascosto è discusso: le testimonianze sono in parte più tarde. Accanto c’era l’attesa opposta, che nascesse a Betlemme.
+cattolica: Il Catechismo precisa che con «i Giudei» Giovanni indica spesso le autorità religiose di Gerusalemme, e non il popolo (CCC 575). Ricorda anche che Gesù non ha abolito la Legge, ma l’ha portata a compimento (CCC 592).
+paralleli: {Mc 1,22|διδαχή}; {Mc 6,2-3|σοφία}; {Lc 4,22}.
+at: {Gen 17,10-12}; {Is 11,3}; {Ml 3,1}.
+
+## 37-53 Chi ha sete
+breve: L’ultimo giorno, il più solenne, Gesù si alza in piedi e grida: chi ha sete venga da me. L’evangelista spiega che parlava dello Spirito, che sarebbe stato dato dopo la sua morte e risurrezione. La gente si divide ancora. Le guardie tornano senza di lui, e fra i capi solo Nicodemo chiede che almeno lo si ascolti.
+storia: Ogni giorno della festa si portava in una brocca d’oro l’acqua della piscina di Siloe, al suono delle trombe, e la si versava sull’altare (Mishnà, *Sukka* 4, 9). Era anche una preghiera per le piogge d’autunno.
+ebraico: Il gesto richiamava la roccia da cui Mosè fece uscire l’acqua ({Es 17,6|ὕδωρ}), la sorgente che Ezechiele vede uscire dal tempio ({Ez 47,1-12|ὕδωρ}) e le acque vive di {Zc 14,8|ὕδωρ}. L’acqua come Spirito è in {Is 44,3|πνεῦμα}.
+aperte: Non è sicuro da chi scorrano i fiumi, né quale passo si stia citando: vedi le schede di αὐτοῦ e di γραφή. Si discute anche se il giorno sia il settimo, con il rito dell’acqua, o l’ottavo, quando il rito non si faceva più.
+cattolica: Per il Catechismo Gesù lascia capire lo Spirito per gradi, e solo dopo la Pasqua lo rivela pienamente (CCC 728). L’acqua viva è simbolo del battesimo e dello Spirito che sgorga da Cristo crocifisso (CCC 694).
+Crisostomo intende il «ventre» come il cuore, e i fiumi al plurale come l’abbondanza della grazia (*Omelie su Giovanni* 51).
+paralleli: {Gv 4,10-14}; {Gv 19,34}; {Ap 22,1|ὕδωρ}.
+at: {Is 55,1}; {Zc 14,8}; {Ez 47,1-12}; {Es 17,6}; {Mi 5,1}.

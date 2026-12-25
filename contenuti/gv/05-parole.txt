@@ -1,0 +1,963 @@
+// Schede delle parole, capitolo 5
+
+## 1
+Μετὰ = dopo
+ταῦτα = queste cose
+ἦν = ci fu
+ἑορτὴ = una festa
+  + Senza nome. Se molti manoscritti avessero ragione a leggere «la festa», sarebbe la Pasqua; altri pensano alla Pentecoste, che ricordava il dono della Legge.
+τῶν = dei
+Ἰουδαίων = Giudei
+καὶ = e
+ἀνέβη = salì
+Ἰησοῦς = Gesù
+εἰς = a
+Ἱεροσόλυμα = Gerusalemme
+
+## 2
+ἔστιν = c’è
+  + Al presente, «c’è»: qualcuno ne ha dedotto che il Vangelo sia stato scritto prima del 70. Ma Giovanni usa spesso il presente anche per cose passate.
+δὲ = e
+ἐν = a
+τοῖς = -
+Ἱεροσολύμοις = Gerusalemme
+ἐπὶ = presso
+τῇ = la
+προβατικῇ = porta delle pecore
+κολυμβήθρα = una piscina
+ἡ = -
+ἐπιλεγομένη = chiamata
+Ἑβραϊστὶ = in ebraico
+Βηθεσδά = Betzatà, Betesda
+  ? Come si chiamava la piscina?
+  - Betesda, forse «casa della misericordia»: così molti manoscritti, e l’edizione SBL.
+  - Betzatà, dal nome del quartiere: così il codice Sinaitico.
+  - Betsaida: così i papiri P66 e P75 e il codice Vaticano, forse per influsso del villaggio dei pescatori.
+  ~ Il senso del racconto non cambia. Un rotolo di rame di Qumran sembra ricordare un luogo dal nome simile a Betesda.
+  > Segue la seconda.
+πέντε = cinque
+στοὰς = portici
+  + I cinque portici sembravano un’invenzione simbolica, finché gli scavi presso la chiesa di Sant’Anna hanno trovato due vasche contigue: quattro lati più quello che le separava.
+ἔχουσα = che ha
+
+## 3
+ἐν = sotto
+ταύταις = questi
+κατέκειτο = giaceva
+πλῆθος = una moltitudine
+τῶν = di
+ἀσθενούντων = malati
+τυφλῶν = ciechi
+χωλῶν = zoppi
+ξηρῶν = con arti secchi, paralitici
+  + Alcuni manoscritti più tardi aggiungono «che aspettavano il movimento dell’acqua», e poi tutto il versetto 4.
+
+## 4
+Ἄγγελος = un angelo
+  + È una spiegazione popolare aggiunta per chiarire il versetto 7. Manca nei papiri P66 e P75 e nei codici Sinaitico e Vaticano. Tertulliano, però, all’inizio del III secolo già la conosceva.
+γὰρ = infatti
+κατὰ = in
+καιρὸν = certi tempi
+κατέβαινεν = scendeva
+ἐν = nella
+τῇ = -
+κολυμβήθρᾳ = piscina
+καὶ = e
+ἐτάρασσεν = agitava
+τὸ = l’
+ὕδωρ = acqua
+ὁ = chi
+οὖν = dunque
+πρῶτος = per primo
+ἐμβὰς = entrava
+μετὰ = dopo
+τὴν = l’
+ταραχὴν = agitazione
+τοῦ = dell’
+ὕδατος = acqua
+ὑγιὴς = sano
+ἐγίνετο = diventava
+ᾧ = da qualunque
+δήποτε = -
+κατείχετο = fosse colpito
+νοσήματι = malattia
+
+## 5
+ἦν = c’era
+δέ = e
+τις = un
+ἄνθρωπος = uomo
+ἐκεῖ = là
+τριάκοντα = trenta
+  + Trentotto anni durò, secondo {Dt 2,14|τριάκοντα}, il cammino d’Israele nel deserto dopo la ribellione. Forse un caso, forse un’allusione.
+ὀκτὼ = otto
+ἔτη = anni
+ἔχων = che aveva
+ἐν = nella
+τῇ = -
+ἀσθενείᾳ = malattia
+αὐτοῦ = sua
+
+## 6
+τοῦτον = questo
+ἰδὼν = visto
+ὁ = -
+Ἰησοῦς = Gesù
+κατακείμενον = che giaceva
+καὶ = e
+γνοὺς = saputo
+ὅτι = che
+πολὺν = molto
+ἤδη = già
+χρόνον = tempo
+ἔχει = ha
+λέγει = dice
+αὐτῷ = a lui
+Θέλεις = vuoi
+  + Domanda strana, a un malato. L’uomo non risponde «sì»: spiega perché non è possibile.
+ὑγιὴς = sano
+γενέσθαι = diventare
+
+## 7
+ἀπεκρίθη = rispose
+αὐτῷ = a lui
+ὁ = il
+ἀσθενῶν = malato
+Κύριε = signore
+ἄνθρωπον = un uomo
+  + «Non ho nessuno»: la solitudine pesa più della malattia.
+οὐκ = non
+ἔχω = ho
+ἵνα = che
+ὅταν = quando
+ταραχθῇ = è agitata
+τὸ = l’
+ὕδωρ = acqua
+βάλῃ = getti
+με = me
+εἰς = nella
+τὴν = -
+κολυμβήθραν = piscina
+ἐν = mentre
+ᾧ = -
+δὲ = ma
+ἔρχομαι = vado
+ἐγὼ = io
+ἄλλος = un altro
+πρὸ = prima di
+ἐμοῦ = me
+καταβαίνει = scende
+
+## 8
+λέγει = dice
+αὐτῷ = a lui
+ὁ = -
+Ἰησοῦς = Gesù
+Ἔγειρε = alzati
+  + Le stesse parole dette al paralitico di Cafarnao: {Mc 2,9|κράβαττος}. Il verbo è anche quello della risurrezione, e tornerà al versetto 21.
+ἆρον = prendi
+τὸν = il
+κράβαττόν = lettuccio
+σου = tuo
+καὶ = e
+περιπάτει = cammina
+
+## 9
+καὶ = e
+εὐθέως = subito
+ἐγένετο = divenne
+ὑγιὴς = sano
+ὁ = l’
+ἄνθρωπος = uomo
+καὶ = e
+ἦρε = prese
+τὸν = il
+κράβαττον = lettuccio
+αὐτοῦ = suo
+καὶ = e
+περιεπάτει = camminava
+Ἦν = era
+δὲ = e
+σάββατον = sabato
+  + Il particolare arriva alla fine e cambia tutto, come in {Gv 9,14|σάββατον}.
+ἐν = in
+ἐκείνῃ = quello
+τῇ = -
+ἡμέρᾳ = giorno
+
+## 10
+ἔλεγον = dicevano
+οὖν = dunque
+οἱ = i
+Ἰουδαῖοι = Giudei
+τῷ = a colui che
+τεθεραπευμένῳ = era stato guarito
+Σάββατόν = sabato
+ἐστιν = è
+καὶ = e
+οὐκ = non
+ἔξεστίν = è lecito
+σοι = a te
+ἆραι = portare
+  + Trasportare oggetti di sabato era vietato: {Ger 17,21-22|σάββατον}. La Mishnà lo mette fra i trentanove lavori proibiti (*Shabbat* 7, 2).
+τὸν = il
+κράβαττον = lettuccio
+
+## 11
+ὃς = egli
+δὲ = ma
+ἀπεκρίθη = rispose
+αὐτοῖς = a loro
+Ὁ = colui che
+ποιήσας = ha reso
+με = me
+ὑγιῆ = sano
+ἐκεῖνός = quello
+μοι = a me
+εἶπεν = disse
+Ἆρον = prendi
+τὸν = il
+κράβαττόν = lettuccio
+σου = tuo
+καὶ = e
+περιπάτει = cammina
+
+## 12
+ἠρώτησαν = domandarono
+οὖν = dunque
+αὐτόν = a lui
+Τίς = chi
+ἐστιν = è
+ὁ = l’
+ἄνθρωπος = uomo
+ὁ = che
+εἰπών = ha detto
+  + Non chiedono «chi ti ha guarito», ma «chi ti ha detto di portarlo».
+σοι = a te
+Ἆρον = prendi
+καὶ = e
+περιπάτει = cammina
+
+## 13
+ὁ = colui che
+δὲ = ma
+ἰαθεὶς = era stato guarito
+οὐκ = non
+ᾔδει = sapeva
+τίς = chi
+ἐστιν = è
+ὁ = -
+γὰρ = infatti
+Ἰησοῦς = Gesù
+ἐξένευσεν = si era allontanato
+ὄχλου = folla
+ὄντος = essendoci
+ἐν = in
+τῷ = quel
+τόπῳ = luogo
+
+## 14
+μετὰ = dopo
+ταῦτα = queste cose
+εὑρίσκει = trova
+αὐτὸν = lui
+ὁ = -
+Ἰησοῦς = Gesù
+ἐν = nel
+τῷ = -
+ἱερῷ = tempio
+καὶ = e
+εἶπεν = disse
+αὐτῷ = a lui
+Ἴδε = ecco
+ὑγιὴς = sano
+γέγονας = sei diventato
+μηκέτι = non più
+ἁμάρτανε = peccare
+  + Non dice che la malattia venisse da un peccato: in {Gv 9,3|ἁμαρτάνω} Gesù respinge questa idea. C’è qualcosa di peggio di trentotto anni di malattia: perdere la vita vera.
+ἵνα = affinché
+μὴ = non
+χεῖρόν = di peggio
+σοί = a te
+τι = qualcosa
+γένηται = avvenga
+
+## 15
+ἀπῆλθεν = andò
+ὁ = l’
+ἄνθρωπος = uomo
+καὶ = e
+ἀνήγγειλεν = riferì
+  + Denuncia o testimonianza? Il testo non lo dice. Il cieco nato, al capitolo 9, farà una scelta ben diversa.
+τοῖς = ai
+Ἰουδαίοις = Giudei
+ὅτι = che
+Ἰησοῦς = Gesù
+ἐστιν = è
+ὁ = colui che
+ποιήσας = ha reso
+αὐτὸν = lui
+ὑγιῆ = sano
+
+## 16
+καὶ = e
+διὰ = per
+τοῦτο = questo
+ἐδίωκον = perseguitavano
+  + L’imperfetto indica un’abitudine: non fu un caso isolato.
+οἱ = i
+Ἰουδαῖοι = Giudei
+τὸν = -
+Ἰησοῦν = Gesù
+ὅτι = perché
+ταῦτα = queste cose
+ἐποίει = faceva
+ἐν = di
+σαββάτῳ = sabato
+
+## 17
+ὁ = egli
+δὲ = ma
+ἀπεκρίνατο = rispose
+αὐτοῖς = a loro
+Ὁ = il
+πατήρ = Padre
+μου = mio
+ἕως = fino a
+ἄρτι = ora
+ἐργάζεται = opera
+  + Dio si riposò il settimo giorno ({Gen 2,2}), ma i maestri osservavano che anche di sabato si nasce e si muore: quindi Dio continua a dare la vita e a giudicare. Gesù rivendica proprio queste due opere.
+κἀγὼ = e io
+ἐργάζομαι = opero
+
+## 18
+διὰ = per
+τοῦτο = questo
+οὖν = dunque
+μᾶλλον = ancor più
+ἐζήτουν = cercavano
+αὐτὸν = lui
+οἱ = i
+Ἰουδαῖοι = Giudei
+ἀποκτεῖναι = di uccidere
+ὅτι = perché
+οὐ = non
+μόνον = solo
+ἔλυε = violava
+τὸ = il
+σάββατον = sabato
+ἀλλὰ = ma
+καὶ = anche
+πατέρα = padre
+ἴδιον = proprio
+ἔλεγε = diceva
+τὸν = -
+θεόν = Dio
+ἴσον = uguale
+  + L’accusa contiene, senza volerlo, la verità detta al prologo. Gesù però non «si fa» uguale: riceve tutto dal Padre, come spiega subito dopo. Vedi {Fil 2,6|ἴσος}.
+ἑαυτὸν = se stesso
+ποιῶν = facendo
+τῷ = a
+θεῷ = Dio
+
+## 19
+Ἀπεκρίνατο = rispose
+οὖν = dunque
+ὁ = -
+Ἰησοῦς = Gesù
+καὶ = e
+ἔλεγεν = diceva
+αὐτοῖς = a loro
+Ἀμὴν = amen, in verità
+ἀμὴν = in verità
+λέγω = dico
+ὑμῖν = a voi
+οὐ = non
+δύναται = può
+ὁ = il
+υἱὸς = Figlio
+ποιεῖν = fare
+ἀφ’ = da
+ἑαυτοῦ = se stesso
+οὐδὲν = nulla
+ἐὰν = se
+μή = non
+τι = qualcosa
+βλέπῃ = vede
+  + Forse un piccolo paragone preso dalla bottega: il figlio di un artigiano impara guardando il padre.
+τὸν = il
+πατέρα = Padre
+ποιοῦντα = fare
+ἃ = le cose che
+γὰρ = infatti
+ἂν = -
+ἐκεῖνος = quello
+ποιῇ = fa
+ταῦτα = queste
+καὶ = anche
+ὁ = il
+υἱὸς = Figlio
+ὁμοίως = allo stesso modo
+ποιεῖ = fa
+
+## 20
+ὁ = il
+γὰρ = infatti
+πατὴρ = Padre
+φιλεῖ = ama
+  + Qui φιλέω, in {Gv 3,35|ἀγαπάω} per la stessa idea c’è ἀγαπάω: un indizio che Giovanni usa i due verbi quasi come sinonimi. Vedi {Gv 21,15|φιλέω}.
+τὸν = il
+υἱὸν = Figlio
+καὶ = e
+πάντα = tutto
+δείκνυσιν = mostra
+αὐτῷ = a lui
+ἃ = ciò che
+αὐτὸς = egli
+ποιεῖ = fa
+καὶ = e
+μείζονα = più grandi
+τούτων = di queste
+δείξει = mostrerà
+αὐτῷ = a lui
+ἔργα = opere
+ἵνα = affinché
+ὑμεῖς = voi
+θαυμάζητε = vi meravigliate
+
+## 21
+ὥσπερ = come
+γὰρ = infatti
+ὁ = il
+πατὴρ = Padre
+ἐγείρει = risuscita
+τοὺς = i
+νεκροὺς = morti
+καὶ = e
+ζῳοποιεῖ = dà la vita
+  + Dare la vita ai morti è cosa di Dio solo: {Dt 32,39|ζάω}; {2Re 5,7|ζῳοποιέω}.
+οὕτως = così
+καὶ = anche
+ὁ = il
+υἱὸς = Figlio
+οὓς = a chi
+θέλει = vuole
+ζῳοποιεῖ = dà la vita
+
+## 22
+οὐδὲ = nemmeno
+γὰρ = infatti
+ὁ = il
+πατὴρ = Padre
+κρίνει = giudica
+οὐδένα = nessuno
+ἀλλὰ = ma
+τὴν = il
+κρίσιν = giudizio
+πᾶσαν = tutto
+δέδωκεν = ha dato
+τῷ = al
+υἱῷ = Figlio
+
+## 23
+ἵνα = affinché
+πάντες = tutti
+τιμῶσι = onorino
+τὸν = il
+υἱὸν = Figlio
+καθὼς = come
+τιμῶσι = onorano
+τὸν = il
+πατέρα = Padre
+ὁ = chi
+μὴ = non
+τιμῶν = onora
+τὸν = il
+υἱὸν = Figlio
+οὐ = non
+τιμᾷ = onora
+τὸν = il
+πατέρα = Padre
+τὸν = che
+πέμψαντα = ha mandato
+  + L’inviato vale come chi lo manda: era una regola del diritto ebraico. Qui l’inviato è il Figlio.
+αὐτόν = lui
+
+## 24
+Ἀμὴν = amen, in verità
+ἀμὴν = in verità
+λέγω = dico
+ὑμῖν = a voi
+ὅτι = -
+ὁ = chi
+τὸν = la
+λόγον = parola
+μου = mia
+ἀκούων = ascolta
+καὶ = e
+πιστεύων = crede
+τῷ = a colui che
+πέμψαντί = ha mandato
+με = me
+ἔχει = ha
+ζωὴν = vita
+αἰώνιον = eterna
+καὶ = e
+εἰς = in
+κρίσιν = giudizio
+οὐκ = non
+ἔρχεται = va
+ἀλλὰ = ma
+μεταβέβηκεν = è passato
+  + Perfetto: il passaggio è già avvenuto. Vedi {1Gv 3,14|μεταβαίνω}, dove il segno è l’amore per i fratelli.
+ἐκ = dalla
+τοῦ = -
+θανάτου = morte
+εἰς = alla
+τὴν = -
+ζωήν = vita
+
+## 25
+Ἀμὴν = amen, in verità
+ἀμὴν = in verità
+λέγω = dico
+ὑμῖν = a voi
+ὅτι = che
+ἔρχεται = viene
+ὥρα = un’ora
+καὶ = e
+νῦν = ora
+ἐστιν = è
+ὅτε = quando
+οἱ = i
+νεκροὶ = morti
+  + Per ora sono i morti nello spirito; al versetto 28 si parlerà di chi è nei sepolcri. Lazzaro, al capitolo 11, mostrerà le due cose insieme.
+ἀκούσουσιν = udranno
+τῆς = la
+φωνῆς = voce
+τοῦ = del
+υἱοῦ = Figlio
+τοῦ = di
+θεοῦ = Dio
+καὶ = e
+οἱ = quelli che
+ἀκούσαντες = avranno udito
+ζήσουσιν = vivranno
+
+## 26
+ὥσπερ = come
+γὰρ = infatti
+ὁ = il
+πατὴρ = Padre
+ἔχει = ha
+ζωὴν = vita
+ἐν = in
+ἑαυτῷ = se stesso
+οὕτως = così
+καὶ = anche
+τῷ = al
+υἱῷ = Figlio
+ἔδωκεν = diede
+ζωὴν = vita
+ἔχειν = di avere
+ἐν = in
+ἑαυτῷ = se stesso
+
+## 27
+καὶ = e
+ἐξουσίαν = potere
+ἔδωκεν = diede
+αὐτῷ = a lui
+κρίσιν = il giudizio
+ποιεῖν = di fare
+ὅτι = perché
+υἱὸς = figlio
+  + Qui senza articoli, come in {Dn 7,13|υἱός}: «uno simile a un figlio d’uomo» a cui è dato il potere.
+ἀνθρώπου = dell’uomo
+ἐστίν = è
+
+## 28
+μὴ = non
+θαυμάζετε = meravigliatevi
+τοῦτο = di questo
+ὅτι = perché
+ἔρχεται = viene
+ὥρα = un’ora
+ἐν = in
+ᾗ = cui
+πάντες = tutti
+οἱ = quelli
+ἐν = nei
+τοῖς = -
+μνημείοις = sepolcri
+  + Vedi {Dn 12,2} e {Is 26,19|μνημεῖον}. Manca «e ora è»: questa volta si parla della fine.
+ἀκούσουσιν = udranno
+τῆς = la
+φωνῆς = voce
+αὐτοῦ = di lui
+
+## 29
+καὶ = e
+ἐκπορεύσονται = usciranno
+οἱ = quelli che
+τὰ = il
+ἀγαθὰ = bene
+ποιήσαντες = hanno fatto
+εἰς = per
+ἀνάστασιν = una risurrezione
+  ? Come stanno insieme la vita eterna già presente e la risurrezione futura?
+  - Sono due lati della stessa fede: chi ascolta il Figlio vive già ora, e questa vita si compirà nel corpo l’ultimo giorno.
+  - Vengono da mani diverse: un redattore avrebbe aggiunto i versetti 28-29 per riequilibrare un Vangelo tutto rivolto al presente. È l’ipotesi di Rudolf Bultmann.
+  ~ Il testo che abbiamo tiene insieme le due cose, qui e in {Gv 6,40|ἀνίστημι}.
+  > Traduce il testo così com’è: la questione riguarda la sua storia, non il significato delle parole.
+ζωῆς = di vita
+οἱ = quelli che
+δὲ = ma
+τὰ = il
+φαῦλα = male
+πράξαντες = hanno praticato
+εἰς = per
+ἀνάστασιν = una risurrezione
+κρίσεως = di giudizio, di condanna
+
+## 30
+Οὐ = non
+δύναμαι = posso
+ἐγὼ = io
+ποιεῖν = fare
+ἀπ’ = da
+ἐμαυτοῦ = me stesso
+οὐδέν = nulla
+καθὼς = come
+ἀκούω = ascolto
+κρίνω = giudico
+καὶ = e
+ἡ = il
+κρίσις = giudizio
+ἡ = -
+ἐμὴ = mio
+δικαία = giusto
+ἐστίν = è
+ὅτι = perché
+οὐ = non
+ζητῶ = cerco
+τὸ = la
+θέλημα = volontà
+τὸ = -
+ἐμὸν = mia
+ἀλλὰ = ma
+τὸ = la
+θέλημα = volontà
+τοῦ = di colui che
+πέμψαντός = ha mandato
+με = me
+
+## 31
+Ἐὰν = se
+ἐγὼ = io
+μαρτυρῶ = testimonio
+περὶ = riguardo a
+ἐμαυτοῦ = me stesso
+ἡ = la
+μαρτυρία = testimonianza
+μου = mia
+οὐκ = non
+ἔστιν = è
+ἀληθής = vera, valida
+  + «Valida in tribunale»: la Legge chiede almeno due testimoni ({Dt 19,15|μάρτυς}). Gesù ne chiama quattro: il Battista, le opere, il Padre, le Scritture. In {Gv 8,14|ἀληθής} dirà che la sua parola vale anche da sola.
+
+## 32
+ἄλλος = un altro
+  + Non il Battista, come si potrebbe pensare, ma il Padre: vedi il versetto 37.
+ἐστὶν = è
+ὁ = colui che
+μαρτυρῶν = testimonia
+περὶ = riguardo a
+ἐμοῦ = me
+καὶ = e
+οἶδα = so
+ὅτι = che
+ἀληθής = vera
+ἐστιν = è
+ἡ = la
+μαρτυρία = testimonianza
+ἣν = che
+μαρτυρεῖ = testimonia
+περὶ = riguardo a
+ἐμοῦ = me
+
+## 33
+ὑμεῖς = voi
+ἀπεστάλκατε = avete mandato
+πρὸς = da
+Ἰωάννην = Giovanni
+καὶ = e
+μεμαρτύρηκε = ha reso testimonianza
+τῇ = alla
+ἀληθείᾳ = verità
+
+## 34
+ἐγὼ = io
+δὲ = ma
+οὐ = non
+παρὰ = da
+ἀνθρώπου = un uomo
+τὴν = la
+μαρτυρίαν = testimonianza
+λαμβάνω = ricevo
+ἀλλὰ = ma
+ταῦτα = queste cose
+λέγω = dico
+ἵνα = affinché
+ὑμεῖς = voi
+σωθῆτε = siate salvati
+
+## 35
+ἐκεῖνος = quello
+ἦν = era
+ὁ = la
+λύχνος = lampada
+  + Non la luce ({Gv 1,8|φῶς}), ma una lampada: qualcuno l’ha accesa. Di Elia si dice in {Sir 48,1|λαμπάς} che la sua parola «bruciava come fiaccola».
+ὁ = che
+καιόμενος = arde
+καὶ = e
+φαίνων = risplende
+ὑμεῖς = voi
+δὲ = ma
+ἠθελήσατε = voleste
+ἀγαλλιαθῆναι = rallegrarvi
+πρὸς = per
+ὥραν = un’ora
+ἐν = alla
+τῷ = -
+φωτὶ = luce
+αὐτοῦ = di lui
+
+## 36
+ἐγὼ = io
+δὲ = ma
+ἔχω = ho
+τὴν = la
+μαρτυρίαν = testimonianza
+μείζω = più grande
+τοῦ = di
+Ἰωάννου = Giovanni
+τὰ = le
+γὰρ = infatti
+ἔργα = opere
+ἃ = che
+δέδωκέν = ha dato
+μοι = a me
+ὁ = il
+πατὴρ = Padre
+ἵνα = affinché
+τελειώσω = porti a compimento
+αὐτά = esse
+αὐτὰ = stesse
+τὰ = le
+ἔργα = opere
+ἃ = che
+ποιῶ = faccio
+μαρτυρεῖ = testimoniano
+περὶ = riguardo a
+ἐμοῦ = me
+ὅτι = che
+ὁ = il
+πατήρ = Padre
+με = me
+ἀπέσταλκεν = ha mandato
+
+## 37
+καὶ = e
+ὁ = colui che
+πέμψας = ha mandato
+με = me
+πατὴρ = il Padre
+ἐκεῖνος = egli
+μεμαρτύρηκεν = ha reso testimonianza
+περὶ = riguardo a
+ἐμοῦ = me
+οὔτε = né
+φωνὴν = voce
+αὐτοῦ = di lui
+πώποτε = mai
+ἀκηκόατε = avete udito
+οὔτε = né
+εἶδος = figura
+  + Al Sinai Israele udì la voce e non vide figura: {Dt 4,12|φωνή}.
+αὐτοῦ = di lui
+ἑωράκατε = avete visto
+
+## 38
+καὶ = e
+τὸν = la
+λόγον = parola
+αὐτοῦ = di lui
+οὐκ = non
+ἔχετε = avete
+ἐν = in
+ὑμῖν = voi
+μένοντα = che rimane
+ὅτι = perché
+ὃν = colui che
+ἀπέστειλεν = mandò
+ἐκεῖνος = quello
+τούτῳ = a lui
+ὑμεῖς = voi
+οὐ = non
+πιστεύετε = credete
+
+## 39
+Ἐραυνᾶτε = scrutate
+  ? «Voi scrutate» o «scrutate!»?
+  - Indicativo: è una constatazione. Studiate le Scritture, eppure non venite da me.
+  - Imperativo: è un invito a studiarle meglio. Così lo intese la Vulgata, e molta predicazione antica.
+  ~ In greco le due forme sono identiche. L’indicativo si lega meglio alla frase che segue.
+  > Segue la prima.
+τὰς = le
+γραφάς = Scritture
+ὅτι = perché
+ὑμεῖς = voi
+δοκεῖτε = pensate
+  + Un detto dei maestri: chi acquista le parole della Legge acquista la vita del mondo che viene (*Avot* 2, 7).
+ἐν = in
+αὐταῖς = esse
+ζωὴν = vita
+αἰώνιον = eterna
+ἔχειν = di avere
+καὶ = e
+ἐκεῖναί = quelle
+εἰσιν = sono
+αἱ = che
+μαρτυροῦσαι = testimoniano
+περὶ = riguardo a
+ἐμοῦ = me
+
+## 40
+καὶ = e
+οὐ = non
+θέλετε = volete
+ἐλθεῖν = venire
+πρός = da
+με = me
+ἵνα = affinché
+ζωὴν = vita
+ἔχητε = abbiate
+
+## 41
+δόξαν = gloria
+  + Qui «gloria» è la stima degli altri. Al versetto 44 sarà messa a confronto con quella che viene da Dio.
+παρὰ = da
+ἀνθρώπων = uomini
+οὐ = non
+λαμβάνω = ricevo
+
+## 42
+ἀλλὰ = ma
+ἔγνωκα = conosco
+ὑμᾶς = voi
+ὅτι = che
+τὴν = l’
+ἀγάπην = amore
+  + L’amore per Dio, oppure l’amore che viene da Dio: il greco tiene aperti i due sensi.
+τοῦ = di
+θεοῦ = Dio
+οὐκ = non
+ἔχετε = avete
+ἐν = in
+ἑαυτοῖς = voi stessi
+
+## 43
+ἐγὼ = io
+ἐλήλυθα = sono venuto
+ἐν = nel
+τῷ = -
+ὀνόματι = nome
+τοῦ = del
+πατρός = Padre
+μου = mio
+καὶ = e
+οὐ = non
+λαμβάνετέ = accogliete
+με = me
+ἐὰν = se
+ἄλλος = un altro
+  + Nel secolo che seguì ci furono diversi pretendenti: il più celebre, Bar Kochba, guidò la rivolta del 132-135.
+ἔλθῃ = viene
+ἐν = nel
+τῷ = -
+ὀνόματι = nome
+τῷ = -
+ἰδίῳ = proprio
+ἐκεῖνον = quello
+λήμψεσθε = accoglierete
+
+## 44
+πῶς = come
+δύνασθε = potete
+ὑμεῖς = voi
+πιστεῦσαι = credere
+δόξαν = gloria
+παρ’ = gli uni
+ἀλλήλων = dagli altri
+λαμβάνοντες = ricevendo
+καὶ = e
+τὴν = la
+δόξαν = gloria
+τὴν = quella
+παρὰ = dall’
+τοῦ = -
+μόνου = unico
+  + «Unico Dio»: è la fede dello *Shemà* ({Dt 6,4|κύριος}), recitato due volte al giorno.
+θεοῦ = Dio
+οὐ = non
+ζητεῖτε = cercate
+
+## 45
+μὴ = non
+δοκεῖτε = pensate
+ὅτι = che
+ἐγὼ = io
+κατηγορήσω = accuserò
+ὑμῶν = voi
+πρὸς = davanti al
+τὸν = -
+πατέρα = Padre
+ἔστιν = c’è
+ὁ = chi
+κατηγορῶν = accusa
+  + Colpo di scena nel processo: l’avvocato di Israele diventa il testimone d’accusa. Vedi {Dt 31,26|μαρτύριον}.
+ὑμῶν = voi
+Μωϋσῆς = Mosè
+εἰς = in
+ὃν = cui
+ὑμεῖς = voi
+ἠλπίκατε = avete sperato
+
+## 46
+εἰ = se
+γὰρ = infatti
+ἐπιστεύετε = credeste
+Μωϋσεῖ = a Mosè
+ἐπιστεύετε = credereste
+ἂν = -
+ἐμοί = a me
+περὶ = riguardo a
+γὰρ = infatti
+ἐμοῦ = me
+ἐκεῖνος = quello
+ἔγραψεν = scrisse
+
+## 47
+εἰ = se
+δὲ = ma
+τοῖς = agli
+ἐκείνου = di quello
+γράμμασιν = scritti
+οὐ = non
+πιστεύετε = credete
+πῶς = come
+τοῖς = alle
+ἐμοῖς = mie
+ῥήμασιν = parole
+πιστεύσετε = crederete

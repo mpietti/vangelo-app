@@ -1,0 +1,28 @@
+// Episodi del capitolo 5
+
+## 1-18 Vuoi guarire?
+breve: Alla piscina di Betzatà c’è un uomo malato da trentotto anni, che non ha nessuno che lo aiuti. Gesù lo guarisce con una frase. Ma è sabato, e il lettuccio portato sulle spalle diventa un caso. Alla fine non si discute più del sabato: Gesù ha chiamato Dio «mio Padre», e per questo vogliono ucciderlo.
+storia: Gli scavi accanto alla chiesa di Sant’Anna, a Gerusalemme, hanno riportato alla luce due grandi vasche con i resti di portici. In epoca romana lì vicino sorse un piccolo luogo di cura dedicato a Serapide: la fama dell’acqua continuò a lungo.
+ebraico: Il sabato ricorda il riposo di Dio ({Gen 2,2-3}; {Es 20,8-11|σάββατον}). Geremia aveva vietato di portare pesi in quel giorno ({Ger 17,21-22|σάββατον}). Sul fatto che Dio di sabato continui a operare i maestri erano d’accordo: la novità è che Gesù si metta al suo fianco.
+aperte: Il versetto 4, con l’angelo che agita l’acqua, manca nei manoscritti più antichi: vedi la scheda di ἄγγελος. Incerto è anche il nome della piscina, e non sappiamo di quale festa si trattasse.
+cattolica: I Padri hanno visto nella piscina una figura del battesimo; per Crisostomo Dio preparava così gli uomini, a poco a poco, a un’acqua capace di guarire ben altro (*Omelie su Giovanni* 36). Il Catechismo ricorda che Gesù, prendendosi il diritto di interpretare il sabato, fu accusato di farsi uguale a Dio (CCC 594).
+paralleli: {Mc 2,1-12|κράβαττος}; {Mc 3,1-6|σάββατον}; {Lc 13,10-17|σάββατον}.
+at: {Ger 17,21-22}; {Gen 2,2-3}; {Dt 2,14}.
+
+## 19-30 Come il Padre, così il Figlio
+breve: Gesù risponde all’accusa. Non è un rivale di Dio: è un figlio che fa soltanto ciò che vede fare al Padre. E il Padre gli ha affidato le due cose che appartengono a Dio solo, dare la vita e giudicare. Chi lo ascolta è già passato dalla morte alla vita.
+storia: Il giudaismo del tempo era diviso sulla risurrezione: i farisei la aspettavano, i sadducei la negavano ({At 23,8|ἀνάστασις}). Gesù sta con i primi, ma la lega a se stesso.
+ebraico: Dare la vita ai morti e giudicare il mondo sono opere di Dio: {Dt 32,39|ζάω}; {1Sam 2,6|ζῳογονέω}. Il «figlio d’uomo» che riceve il potere viene da {Dn 7,13-14|υἱός}, la risurrezione per la vita o per la condanna da {Dn 12,2}.
+aperte: Sul rapporto fra la vita eterna già presente e la risurrezione dell’ultimo giorno vedi la scheda di ἀνάστασιν.
+cattolica: Il Catechismo cita queste righe a proposito del giudizio finale (CCC 1038) e della risurrezione dei corpi (CCC 998). Riprende anche «il Figlio da sé non può fare nulla» per spiegare la missione degli apostoli: come lui riceve tutto dal Padre, così loro ricevono tutto da lui (CCC 859).
+paralleli: {Mt 11,27|υἱός}; {Mt 25,31-46}; {Gv 11,25-26}.
+at: {Dn 7,13-14}; {Dn 12,2}; {Ez 37,12-13}.
+
+## 31-47 Quattro testimoni
+breve: Il dialogo prende la forma di un processo. Gesù sa che nessuno può testimoniare da solo per se stesso, e chiama altri a parlare: Giovanni il Battista, le opere che compie, il Padre, le Scritture. Poi le parti si invertono, e l’accusatore dei suoi avversari sarà proprio Mosè.
+storia: Nel processo ebraico non c’era un pubblico ministero: accusavano i testimoni. Chiamare Mosè come accusatore era un rovesciamento durissimo, perché Mosè era considerato il difensore d’Israele.
+ebraico: Servono almeno due testimoni: {Dt 19,15|μάρτυς}. Che Mosè abbia scritto del Messia si ricavava soprattutto da {Dt 18,15|προφήτης}. Mosè intercede per il popolo in {Es 32,11-14}.
+aperte: «Scrutate» può essere una constatazione o un invito: vedi la scheda di ἐραυνᾶτε. Il tono duro verso «i Giudei» risente probabilmente anche delle discussioni fra la comunità cristiana e la sinagoga alla fine del secolo. Non può essere usato contro un popolo.
+cattolica: La Chiesa legge l’Antico Testamento alla luce di Cristo senza togliergli il suo valore proprio (CCC 129). Sulla responsabilità della morte di Gesù il Catechismo esclude ogni accusa al popolo ebraico nel suo insieme (CCC 597).
+paralleli: {Gv 8,13-18|μαρτυρία}; {Gv 10,25}; {1Gv 5,9|μαρτυρία}; {Lc 24,27|Μωϋσῆς}.
+at: {Dt 19,15}; {Dt 18,15}; {Dt 31,26|μαρτύριον}; {Sir 48,1}.

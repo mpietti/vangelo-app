@@ -1,0 +1,23 @@
+// Episodi del capitolo 21
+
+## 1-14 La colazione sulla riva
+breve: Pietro torna a pescare, e per tutta la notte non prende niente. All’alba uno sconosciuto sulla riva dice di gettare la rete dall’altra parte. La rete si riempie. Il discepolo amato lo riconosce, Pietro si butta in acqua; e a riva il fuoco è già acceso, con pane e pesce.
+storia: Sul lago si pescava di notte, quando i pesci non vedono le reti. Dalla riva, più in alto, un banco di pesci a volte si vede meglio che dalla barca.
+ebraico: Ezechiele vede l’acqua che esce dal tempio scendere fino al mare e riempirsi di pesci, con pescatori lungo le rive ({Ez 47,9-10|ἰχθύς}). Geremia parla di pescatori mandati a raccogliere il popolo ({Ger 16,16|ἁλιεύς}).
+aperte: Il capitolo sembra un’aggiunta: il precedente finiva con una conclusione. Però nessun manoscritto noto ne è privo, quindi fu unito molto presto, forse prima che il Vangelo circolasse.
+Il racconto somiglia a {Lc 5,1-11}: due episodi, o uno ricordato in momenti diversi? Sul numero dei pesci vedi la scheda di πεντήκοντα.
+cattolica: Per il Catechismo Gesù risorto si fa riconoscere anche condividendo il pasto (CCC 645), e la parola «Signore» sulla bocca del discepolo è insieme fede e affetto (CCC 448).
+Agostino distingue le due pesche: la prima figura la Chiesa di adesso, con buoni e cattivi e le reti che si rompono; questa la Chiesa della fine, in cui non si perde nessuno (*Commento a Giovanni* 122).
+paralleli: {Lc 5,1-11}; {Lc 24,30-43|ἰχθύς}; {Mt 13,47-48|σαγήνη}.
+at: {Ez 47,9-10}; {Ger 16,16}.
+
+## 15-25 Mi ami?
+breve: Tre volte Pietro aveva negato, e tre volte Gesù gli chiede se lo ama. Non gli fa un rimprovero, gli affida un incarico: pascere le sue pecore. Gli annuncia anche come morirà. Pietro guarda l’altro discepolo e domanda che ne sarà di lui, ma la risposta è soltanto: tu seguimi.
+storia: Pietro morì a Roma sotto Nerone. Del discepolo amato si diceva che non sarebbe morto; la sua morte, o la sua vecchiaia, aveva creato turbamento, e il versetto 23 chiarisce l’equivoco. Gli ultimi versetti sono firmati da un gruppo, forse i suoi discepoli.
+ebraico: Il re Davide era stato scelto come pastore del popolo ({2Sam 5,2|ποιμαίνω}; {Sal 78,70-72|ποιμαίνω}); Dio aveva promesso pastori «secondo il mio cuore» ({Ger 3,15|ποιμήν}).
+aperte: Sui due verbi per «amare» vedi la scheda di ἀγαπᾷς; su chi abbia scritto il Vangelo quella di γράψας.
+Le Chiese leggono in modo diverso l’incarico a Pietro: per i cattolici riguarda anche i suoi successori, per altri è personale, o riguarda ogni pastore.
+cattolica: Il Catechismo cita «pasci le mie pecore» come conferma dell’autorità data a Pietro per governare la Chiesa (CCC 553), costituito pastore di tutto il gregge (CCC 881). La triplice confessione d’amore ripara il triplice rinnegamento (CCC 1429).
+Agostino commenta: se mi ami, non pensare a pascere te stesso, ma le mie pecore, come mie e non come tue (*Commento a Giovanni* 123).
+paralleli: {Mt 16,17-19}; {Lc 22,31-32}; {1Pt 5,1-4|ποιμαίνω}; {2Pt 1,14}.
+at: {2Sam 5,2}; {Ez 34,23}; {Ger 3,15}.

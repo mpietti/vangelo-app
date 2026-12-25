@@ -1,0 +1,28 @@
+// Episodi del capitolo 9
+
+## 1-12 Fango sugli occhi
+breve: Davanti a un cieco i discepoli si chiedono di chi sia la colpa; Gesù vede un uomo. Gli spalma del fango sugli occhi e lo manda a lavarsi a Siloe. L’uomo obbedisce senza aver visto chi gli parlava, e torna vedendo. I vicini non lo riconoscono più.
+storia: La piscina di Siloe riceveva l’acqua della sorgente di Ghicon attraverso il tunnel di Ezechia. Nel 2004, durante dei lavori alle fognature, sono riapparsi i gradini della grande vasca del I secolo, dove i pellegrini si purificavano prima di salire al tempio.
+ebraico: Il legame fra colpa e malattia era discusso già nella Bibbia: {Es 20,5|ἁμαρτία} parla di castighi sui figli, {Ez 18,20|ἁμαρτάνω} lo nega. Ridare la vista ai ciechi è un’opera attesa per i tempi del Messia: {Is 35,5|τυφλός}; {Is 42,7|τυφλός}.
+aperte: Sul senso di «affinché» al versetto 3 vedi la scheda di ἵνα.
+cattolica: Per Ireneo il fango ripete il gesto con cui Dio plasmò Adamo: il Verbo completa negli occhi di quest’uomo la sua creazione (*Contro le eresie* V, 15). Agostino vede nel cieco tutto il genere umano, e in Siloe il battesimo: lavarsi in colui che è «inviato» è essere battezzati in Cristo (*Commento a Giovanni* 44).
+Il Catechismo ricorda che Gesù si serve di segni materiali, come il fango, e che i sacramenti continuano questo modo di toccarci (CCC 1504).
+paralleli: {Mc 8,22-26|τυφλός}; {Mc 10,46-52|τυφλός}; {Mt 9,27-31|τυφλός}.
+at: {Gen 2,7}; {2Re 5,10-14}; {Is 8,6}; {Is 35,5}.
+
+## 13-34 So una cosa sola
+breve: Comincia un’inchiesta. L’uomo viene interrogato due volte, i genitori hanno paura e si tirano indietro. Lui invece a ogni domanda vede più chiaro, e risponde con un’ironia sempre più libera. Alla fine lo cacciano fuori.
+storia: Il capitolo è costruito come una commedia in sette scene, con due personaggi alla volta. L’espulsione dalla sinagoga significava perdere la famiglia, gli amici, il lavoro: per i primi lettori di Giovanni era probabilmente un’esperienza vicina.
+ebraico: Impastare rientrava fra i lavori proibiti di sabato (Mishnà, *Shabbat* 7, 2), e curare era permesso solo se c’era pericolo di vita. «Da’ gloria a Dio» è una formula per chi deve confessare: {Gs 7,19|δόξα}.
+aperte: L’esclusione dalla sinagoga al versetto 22 è molto discussa: vedi la scheda di ἀποσυνάγωγος.
+cattolica: Il Catechismo ricorda che le autorità di Gerusalemme non furono unanimi verso Gesù, e che alcuni farisei minacciarono di scomunica chi lo seguiva (CCC 596). Crisostomo ammira il coraggio di questo mendicante, che parla davanti ai potenti senza paura (*Omelie su Giovanni* 58).
+paralleli: {Gv 5,9-16|σάββατον}; {Gv 12,42|ἀποσυνάγωγος}; {Lc 6,22}.
+at: {Gs 7,19}; {Sal 66,18}; {Is 42,7}.
+
+## 35-41 Chi è cieco?
+breve: Gesù viene a sapere che l’hanno cacciato e va a cercarlo. Solo adesso il cieco vede in faccia chi lo ha guarito, e crede. Intanto quelli che ci vedevano benissimo restano al buio, perché sono sicuri di vedere.
+ebraico: La cecità del cuore è un tema dei profeti: {Is 6,9-10|ὀφθαλμός}; {Is 42,18-20|τυφλός}; {Ger 5,21|ὀφθαλμός}.
+aperte: I versetti 38 e 39a mancano in alcuni testimoni antichi: vedi la scheda di προσεκύνησεν. Se fossero un’aggiunta, sarebbero la traccia dell’uso di questa pagina nella preparazione al battesimo.
+cattolica: Nella Chiesa antica i catecumeni ascoltavano questo Vangelo in Quaresima, e il battesimo era chiamato «illuminazione» (CCC 1216). Crisostomo: lo cacciarono dal tempio, e il Signore del tempio lo trovò (*Omelie su Giovanni* 59).
+paralleli: {Gv 3,17-21|κρίσις}; {Gv 12,46-48|φῶς}; {Mc 8,18|ὀφθαλμός}.
+at: {Is 6,9-10}; {Is 29,18|τυφλός}.

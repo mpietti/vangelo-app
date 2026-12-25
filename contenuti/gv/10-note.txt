@@ -1,0 +1,22 @@
+// Episodi del capitolo 10
+
+## 1-21 Il pastore buono
+breve: Gesù risponde ai capi che hanno cacciato il cieco, e lo fa con un’immagine di tutti i giorni. C’è chi entra nell’ovile per rubare e chi conosce le pecore per nome. Lui è la porta, ed è il pastore. La differenza con gli altri si vede quando arriva il lupo: il mercenario scappa, il pastore ci lascia la vita.
+storia: In inverno e di notte i greggi di più famiglie stavano in un unico recinto, con un guardiano. Al mattino ogni pastore chiamava le sue pecore, che riconoscevano la voce e si separavano dalle altre. Il pastore era una figura quotidiana, non sempre ben vista.
+ebraico: Dio pastore d’Israele è un’immagine antica ({Sal 23,1}; {Sal 80,2}; {Is 40,11|ποιμαίνω}). Il testo decisivo è {Ez 34}: contro i pastori che pascono se stessi, Dio promette di cercare lui le pecore, e di dare un solo pastore, un nuovo Davide ({Ez 34,23|ποιμήν}).
+aperte: La successione delle immagini, porta e pastore, non è lineare: alcuni pensano che siano state unite due parabole. È discusso anche chi siano i «ladri e briganti» venuti prima: vedi la scheda di πάντες.
+Le «altre pecore» sono quasi per tutti i pagani; qualcuno ha pensato ad altre comunità cristiane.
+cattolica: Il Catechismo chiama la Chiesa l’ovile di cui Cristo è la porta e il gregge di cui è il pastore (CCC 754), e presenta il pastore buono come modello dei vescovi (CCC 896). «Nessuno me la toglie» mostra la libertà con cui Gesù va incontro alla morte (CCC 609).
+Agostino nota che non avrebbe detto «buono» se non ci fossero anche pastori cattivi (*Commento a Giovanni* 46).
+paralleli: {Lc 15,3-7|πρόβατον}; {Mt 9,36|ποιμήν}; {1Pt 2,25|ποιμήν}; {Eb 13,20|ποιμήν}.
+at: {Ez 34,1-31}; {Sal 23}; {Ger 23,1-4|ποιμήν}; {Nm 27,16-17|ποιμήν}.
+
+## 22-42 Io e il Padre
+breve: Due mesi dopo, d’inverno, lo circondano sotto un portico: sei il Cristo, sì o no? Gesù risponde che le sue opere parlano già. Poi dice che lui e il Padre sono una cosa sola, e raccolgono di nuovo le pietre. Se ne va oltre il Giordano, dove tutto era iniziato.
+storia: La festa della Dedicazione, *Hanukkà*, ricordava la purificazione del tempio dopo le profanazioni di Antioco IV, che si faceva chiamare *Epifane*, «dio che si manifesta». Proprio in quei giorni Gesù viene accusato di farsi Dio.
+ebraico: L’argomento su {Sal 82,6|θεός} è tipico dei maestri: se la Scrittura chiama «dèi» coloro a cui Dio ha parlato, non è bestemmia che si dica Figlio di Dio colui che Dio ha mandato. La pena per la bestemmia era la lapidazione ({Lv 24,16}).
+aperte: È discusso il testo del versetto 29: vedi la scheda di μεῖζων. Su «una cosa sola» si è combattuto nel IV secolo: gli ariani vi leggevano un’unità di volontà, i loro avversari un’unità di essere.
+cattolica: Per il Catechismo solo l’identità divina di Gesù può giustificare parole come queste (CCC 590).
+Agostino: «siamo» ti libera da chi confonde il Padre e il Figlio, «una cosa sola» da chi li separa (*Commento a Giovanni* 36).
+paralleli: {Mc 14,61-64|βλασφημία}; {Lc 22,67-71}; {Gv 5,17-18}; {Gv 17,11.22}.
+at: {Sal 82,6}; {Lv 24,16}; {1Mac 4,52-59}.

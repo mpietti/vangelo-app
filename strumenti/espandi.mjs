@@ -21,6 +21,8 @@ for (const p of [...await nuovoTestamento()].map(p => p.lemma).concat(cap.verset
 const accenta = s => s.replace(/\{([^}|]+)\|([^}]+)\}/g, (tutto, rif, l) => {
   const trovati = lemmi.get(senzaSegni(l));
   if (trovati?.has(l)) return tutto;
+  const minuscoli = [...trovati ?? []].filter(x => x === x.toLowerCase()); // διάβολος prima di Διάβολος
+  if (minuscoli.length === 1) return `{${rif}|${minuscoli[0]}}`;
   if (trovati?.size !== 1) { errori.push(`lemma ${trovati ? 'ambiguo' : 'sconosciuto'}: ${tutto}${trovati ? ' ' + [...trovati].join(' ') : ''}`); return tutto; }
   return `{${rif}|${[...trovati][0]}}`;
 });

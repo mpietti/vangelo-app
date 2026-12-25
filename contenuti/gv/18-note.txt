@@ -1,0 +1,29 @@
+// Episodi del capitolo 18
+
+## 1-11 Chi cercate?
+breve: In un giardino oltre il Cedron arrivano Giuda, le guardie e dei soldati. Gesù non aspetta di essere preso: va loro incontro e chiede chi cercano. Quando risponde «sono io», cadono a terra. Pietro usa la spada, e Gesù gli dice di rimetterla a posto.
+storia: Il giardino era probabilmente un oliveto ai piedi del monte degli Ulivi, dove i pellegrini passavano la notte durante le feste. La presenza di soldati romani già all’arresto è riferita solo da Giovanni; se è esatta, Pilato era informato.
+ebraico: Davide aveva attraversato lo stesso torrente, tradito e in fuga ({2Sam 15,23.30}). Cadere davanti alla presenza di Dio è un motivo dei profeti ({Ez 1,28|πίπτω}; {Dn 10,9|πίπτω}).
+aperte: Mancano l’agonia e il bacio di Giuda. Giovanni non li smentisce: racconta la Passione dal lato della libertà di Gesù. Alcuni elementi del Getsemani si trovano in {Gv 12,27|ταράσσω} e qui, nel calice.
+cattolica: Il Catechismo cita «mi ha dato il Padre» per dire che Gesù accetta liberamente la Passione per amore del Padre e degli uomini (CCC 609). Agostino si chiede: se ha fatto cadere i soldati quando stava per essere giudicato, che cosa farà quando sarà lui a giudicare? (*Commento a Giovanni* 112).
+paralleli: {Mt 26,36-56}; {Mc 14,32-52}; {Lc 22,39-53}.
+at: {2Sam 15,23}; {Sal 27,2|πίπτω}; {Sal 56,10}.
+
+## 12-27 Non sono
+breve: Gesù è portato da Anna, il vecchio capo della famiglia dei sommi sacerdoti, che lo interroga. Lui risponde a testa alta e riceve uno schiaffo. Intanto, nel cortile, Pietro si scalda accanto a un fuoco e per tre volte dice di non conoscerlo. Il gallo canta.
+storia: Anna fu sommo sacerdote dal 6 al 15 d.C., e dopo di lui lo furono cinque figli e il genero Caifa: era ancora lui a comandare. Fu un interrogatorio privato, non un processo.
+ebraico: La legge voleva che si ascoltassero prima i testimoni ({Dt 19,15-18|μάρτυς}): è quello che Gesù chiede. Lo schiaffo ricorda il servo di {Is 50,6|ῥάπισμα}.
+aperte: Gli altri Vangeli parlano di una seduta davanti a Caifa e al sinedrio, Giovanni di un incontro con Anna. Come si combinino è discusso; il versetto 24 ha fatto pensare a uno spostamento nel testo.
+Chi sia «l’altro discepolo» non è detto: vedi la scheda di ἄλλος.
+cattolica: Il Catechismo ricorda che Pietro si convertì dopo il triplice rinnegamento, per lo sguardo di misericordia di Gesù (CCC 1429). Agostino osserva che Gesù non porse l’altra guancia, ma rispose con mitezza, pronto a offrire tutto il corpo (*Commento a Giovanni* 113).
+paralleli: {Mt 26,57-75}; {Mc 14,53-72}; {Lc 22,54-71}.
+at: {Is 50,6}; {Is 45,19}; {Dt 19,15-18}.
+
+## 28-40 Che cos’è la verità?
+breve: Gli accusatori non entrano nel pretorio, per non contaminarsi, e Pilato fa avanti e indietro. Dentro, da solo con lui, parla con un prigioniero che dice di essere re, ma di un regno senza soldati. Gesù gli parla della verità. Pilato chiede che cosa sia, ed esce.
+storia: Pilato governò la Giudea dal 26 al 36; gli autori ebraici lo descrivono duro e sprezzante. Veniva a Gerusalemme per le feste, quando il rischio di disordini era più alto. Un’accusa religiosa non lo avrebbe interessato: per questo gli si parla di un re.
+ebraico: La casa di un pagano era considerata impura ({At 10,28|ἀλλόφυλος}), e l’impurità impediva di mangiare la Pasqua ({Nm 9,6-11|πάσχα}). Dio pastore e re d’Israele è lo sfondo di tutta la scena ({Ez 34,11-15}).
+aperte: Se il sinedrio potesse o no eseguire condanne a morte è molto discusso: vedi la scheda di ἔξεστιν. Dell’usanza di liberare un prigioniero non ci sono tracce fuori dai Vangeli.
+cattolica: Gesù è venuto per rendere testimonianza alla verità, e chi crede è chiamato a fare lo stesso (CCC 2471). Il Catechismo ricorda che la responsabilità della sua morte non può essere attribuita all’insieme degli Ebrei di allora, né tanto meno a quelli di oggi (CCC 597).
+paralleli: {Mt 27,1-26}; {Mc 15,1-15}; {Lc 23,1-25}; {1Tm 6,13}.
+at: {Es 12,3-6}; {Dn 7,14|βασιλεία}.

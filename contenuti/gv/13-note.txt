@@ -1,0 +1,30 @@
+// Episodi del capitolo 13
+
+## 1-20 L’asciugamano
+breve: Durante l’ultima cena Gesù si alza, si toglie la veste, si lega un asciugamano e lava i piedi ai discepoli, compreso Giuda. Pietro non vuole: non è cosa da maestro. Gesù insiste, poi spiega: quello che ho fatto io fatelo anche voi. Chi vuole sapere che cosa sia l’eucaristia, in Giovanni, trova questa scena.
+storia: Per strade di polvere e con i sandali, lavarsi i piedi prima di mangiare era necessario. Lo faceva l’ospite stesso o uno schiavo. Un commento rabbinico all’Esodo stabilisce che non lo si può chiedere a uno schiavo ebreo.
+ebraico: Abramo offre acqua per i piedi ai suoi ospiti ({Gen 18,4|νίπτω}); Abigail si dice pronta a lavare quelli dei servi ({1Sam 25,41|νίπτω}). I sacerdoti dovevano lavarsi mani e piedi prima di entrare nella tenda ({Es 30,19-21|νίπτω}).
+aperte: Il gesto ha due spiegazioni nello stesso racconto: un dono da ricevere (versetti 6-11) e un esempio da seguire (12-17). Su «se non i piedi» vedi la scheda di πόδας.
+In Giovanni la cena non è quella pasquale: vedi la scheda di ἑορτῆς. Le proposte per accordare le date sono molte, nessuna sicura.
+cattolica: Il Catechismo unisce la lavanda dei piedi all’istituzione dell’eucaristia e al comandamento dell’amore: tre gesti della stessa sera (CCC 1337). La liturgia la ripete il Giovedì santo.
+Agostino: nel battesimo siamo lavati per intero, ma camminando sulla terra i piedi si sporcano ancora, e ogni giorno Cristo ce li lava (*Commento a Giovanni* 56).
+paralleli: {Lc 22,24-27|διακονέω}; {Mc 10,42-45|διακονέω}; {Fil 2,5-8|δοῦλος}.
+at: {Sal 41,10}; {Gen 18,4}; {1Sam 25,41}.
+
+## 21-30 Era notte
+breve: Gesù è sconvolto e dice che uno di loro lo tradirà. Nessuno sospetta di Giuda. Gesù gli porge un boccone, un gesto di amicizia, e lui lo prende ed esce. Era notte.
+storia: Sdraiati intorno a un tavolo basso, i commensali più vicini potevano parlarsi senza farsi sentire dagli altri. Forse Giuda stava dall’altro lato di Gesù, in un posto d’onore: così si spiegherebbe il boccone passato di mano.
+ebraico: Mangiare insieme creava un legame sacro. Il tradimento del commensale è il dolore di {Sal 41,10|ἄρτος} e di {Sal 55,13-15}.
+aperte: Chi sia il discepolo amato è una delle grandi domande su questo Vangelo: vedi la scheda di ἠγάπα. Perché Giuda abbia tradito, nessun Vangelo lo spiega fino in fondo: si parla di denaro, di Satana, forse di delusione.
+cattolica: Il Catechismo ricorda che il peccato personale dei protagonisti lo conosce solo Dio (CCC 597). Crisostomo insiste sulla pazienza di Gesù, che lava i piedi al traditore e lo ammette alla stessa tavola (*Omelie su Giovanni* 70).
+paralleli: {Mt 26,20-25}; {Mc 14,17-21}; {Lc 22,21-23}.
+at: {Sal 41,10}.
+
+## 31-38 Come io ho amato voi
+breve: Uscito Giuda, Gesù parla liberamente. Se ne va, e lascia una sola consegna: amatevi come io vi ho amato. Da questo si riconosceranno i suoi. Pietro promette di dare la vita, e Gesù gli annuncia che prima dell’alba dirà di non conoscerlo.
+storia: Le ultime parole di un maestro o di un patriarca erano un genere letterario noto: raccomandazioni, annunci, benedizioni. I capitoli 13-17 ne seguono in parte lo schema.
+ebraico: Giacobbe ({Gen 49,1}), Mosè ({Dt 33,1}) e Giosuè ({Gs 23,1-2}) si congedano così. Il comandamento dell’amore è in {Lv 19,18|ἀγαπάω}; il «come io» è di Gesù.
+aperte: Qualcuno trova il comandamento di Giovanni più stretto di quello degli altri Vangeli: «gli uni gli altri», non «i nemici». Ma chi lo dà ha appena lavato i piedi a chi lo tradisce.
+cattolica: Il Catechismo fa del comandamento nuovo il riassunto della carità cristiana (CCC 1823) e di tutta la legge del Vangelo (CCC 1970). Il «come» indica che non si tratta di imitare da fuori, ma di partecipare al suo amore (CCC 2842).
+paralleli: {Mc 14,26-31}; {Lc 22,31-34}; {1Gv 2,7-10|ἐντολή}; {1Gv 3,16|τίθημι}.
+at: {Lv 19,18}; {Dt 33,1}.

@@ -1,0 +1,21 @@
+// Episodi del capitolo 11
+
+## 1-44 Lazzaro, vieni fuori
+breve: Un amico di Gesù si ammala, e lui aspetta due giorni prima di muoversi. Quando arriva, Lazzaro è nella tomba da quattro. A Marta dice che la risurrezione non è solo un giorno lontano: è lui. Poi piange, fa togliere la pietra e chiama il morto per nome.
+storia: Le tombe delle famiglie benestanti erano grotte scavate nella roccia, chiuse da una pietra. Il corpo veniva avvolto e deposto il giorno stesso della morte; dopo circa un anno si raccoglievano le ossa. Betania è a meno di tre chilometri da Gerusalemme.
+ebraico: Elia ed Eliseo avevano ridato la vita a due bambini appena morti ({1Re 17,17-24|παιδάριον}; {2Re 4,32-37|παιδάριον}). La fede nella risurrezione finale è in {Dn 12,2} e in {2Mac 7,9}; i farisei la condividevano, i sadducei no.
+aperte: Gli altri Vangeli non parlano di Lazzaro, ed è strano per un fatto così clamoroso. C’è chi pensa a uno sviluppo della parabola di {Lc 16,19-31|Λάζαρος}, chi a una tradizione propria di Giovanni; la figlia di Giairo e il figlio della vedova di Nain mostrano che racconti simili esistevano anche altrove.
+Sul turbamento di Gesù vedi la scheda di ἐνεβριμήσατο.
+cattolica: Il Catechismo distingue: Lazzaro torna alla vita di prima e dovrà morire ancora, Gesù risorto no (CCC 646). Il miracolo è un segno e una caparra (CCC 994), e la preghiera davanti alla tomba insegna a ringraziare prima di ricevere (CCC 2604).
+Agostino legge nei tre morti risuscitati da Gesù tre gradi del peccato: chi lo pensa, chi lo compie, chi vi è sepolto per abitudine. Nemmeno di quest’ultimo si deve disperare (*Commento a Giovanni* 49).
+paralleli: {Mc 5,35-43}; {Lc 7,11-17|νεανίσκος}; {Lc 10,38-42}; {Gv 5,25-29}.
+at: {1Re 17,17-24}; {2Re 4,32-37}; {Ez 37,12-14|μνῆμα}; {Dn 12,2}.
+
+## 45-57 Uno solo per il popolo
+breve: Aver ridato la vita a un uomo costa a Gesù la condanna a morte. Il sinedrio teme che i Romani intervengano, e Caifa trova la soluzione: meglio che muoia uno solo. Dice più di quello che sa. Gesù si ritira vicino al deserto, mentre Gerusalemme si riempie per la Pasqua.
+storia: Caifa rimase in carica circa diciotto anni, un tempo insolitamente lungo: sapeva trattare con i Romani. Il timore era reale: trentacinque anni dopo, una rivolta portò alla distruzione della città e del tempio.
+ebraico: Al sommo sacerdote si riconosceva una parola ispirata, legata un tempo agli *urim* e ai *tummim* ({Es 28,30}; {Nm 27,21}). Il raduno dei dispersi è una delle grandi promesse dei profeti ({Is 11,12|συνάγω}; {Ez 37,21-22|συνάγω}).
+aperte: Se questa riunione corrisponda al processo raccontato dagli altri Vangeli è incerto. In Giovanni la decisione è presa prima dell’arresto, senza ascoltare l’accusato, contro la regola ricordata da Nicodemo ({Gv 7,51|νόμος}).
+cattolica: Il Catechismo riporta l’argomento politico di Caifa e ricorda che il sinedrio consegnò Gesù ai Romani come ribelle (CCC 596). La frase sul raccogliere i figli dispersi è citata per l’unità della Chiesa, a cui è chiamato tutto il genere umano (CCC 60; 706).
+paralleli: {Mc 14,1-2}; {Mt 26,3-5|Καϊάφας}; {Gv 18,14|Καϊάφας}.
+at: {Es 28,30}; {Is 11,12}; {Ez 34,12-13}.

@@ -1,0 +1,31 @@
+// Episodi del capitolo 19
+
+## 1-16 Ecco l’uomo
+breve: Pilato lo fa flagellare, i soldati lo vestono da re per ridere. Tre volte il governatore dice di non trovare colpa in lui, e tre volte non ha il coraggio di trarne le conseguenze. Quando gli ricordano Cesare, cede. È mezzogiorno, la vigilia della Pasqua.
+storia: La flagellazione romana poteva uccidere. «Amico di Cesare» era un titolo ambito, e l’imperatore Tiberio era noto per la sua diffidenza: la minaccia di una denuncia pesava. Filone racconta che gli abitanti di Gerusalemme avevano già protestato presso di lui contro Pilato.
+ebraico: Per la Bibbia il re d’Israele è Dio ({1Sam 8,7|βασιλεύω}; {Is 26,13}). «Non abbiamo altro re che Cesare» è, sulla bocca dei sacerdoti, la frase più triste del racconto.
+aperte: L’ora non coincide con quella di Marco: vedi la scheda di ἕκτη. Si discute anche chi sieda sul seggio al versetto 13: vedi la scheda di ἐκάθισεν.
+cattolica: Il Catechismo parla della vigliaccheria di Pilato (CCC 1851), ma insegna che ogni peccatore ha parte nelle sofferenze di Cristo, e che la colpa più grave è dei cristiani che ricadono nel peccato (CCC 598). «Dall’alto»: ogni autorità viene da Dio (CCC 1899).
+paralleli: {Mt 27,27-31}; {Mc 15,16-20}; {Lc 23,13-25}.
+at: {Is 50,6}; {Is 53,3-7}; {Zc 6,12}.
+
+## 17-30 È compiuto
+breve: Gesù porta la croce da solo. Sopra la testa ha un cartello in tre lingue che lo dice re. Affida l’uno all’altra sua madre e il discepolo amato; poi dice di avere sete, dice che tutto è compiuto, china il capo e consegna lo spirito. Anche morire, qui, è qualcosa che fa lui.
+storia: Il condannato portava di solito il palo trasversale; il cartello con il motivo della condanna era un’usanza romana, e le vesti spettavano ai soldati. Il Golgota era fuori dalle mura, accanto a una strada, in una vecchia cava.
+ebraico: Tre citazioni guidano il racconto: le vesti spartite ({Sal 22,19|διαμερίζω}), la sete ({Sal 69,22}), l’issopo della notte di Pasqua ({Es 12,22|ὕσσωπος}).
+aperte: Gli altri Vangeli parlano di donne che guardavano da lontano ({Mc 15,40|μακρόθεν}), e non nominano la madre di Gesù. Quante fossero sotto la croce e chi fosse Maria di Clopa non è chiaro.
+Sul senso delle parole alla madre vedi la scheda di υἱός.
+cattolica: La Chiesa vede nelle parole «ecco tua madre» l’affidamento di Maria a tutti i discepoli (CCC 964; 2618). Il Catechismo raccoglie le ultime parole di Gesù come una sola preghiera (CCC 2605).
+Per Agostino la croce fu anche una cattedra, da cui il maestro continuò a insegnare (*Commento a Giovanni* 119).
+paralleli: {Mt 27,32-56}; {Mc 15,21-41}; {Lc 23,26-49}.
+at: {Sal 22,19}; {Sal 69,22}; {Es 12,22}; {Gen 22,6}.
+
+## 31-42 Sangue e acqua
+breve: Ai due crocifissi con lui spezzano le gambe, a Gesù no: è già morto. Una lancia gli apre il fianco, e ne escono sangue e acqua. Chi racconta giura di averlo visto. Poi due uomini importanti, che fino ad allora si erano nascosti, vengono a seppellirlo come un re.
+storia: Di norma i corpi dei crocifissi restavano senza sepoltura; in Giudea, per rispetto della Legge, si faceva eccezione. Lo conferma il ritrovamento di un crocifisso in un ossario, a Gerusalemme, nel 1968.
+ebraico: Come all’agnello pasquale, non gli viene spezzato nessun osso ({Es 12,46|ὀστέον}; {Nm 9,12|ὀστέον}). «Guarderanno a colui che hanno trafitto» viene da {Zc 12,10}, e poco dopo il profeta parla di una sorgente zampillante ({Zc 13,1}).
+aperte: Del sangue e dell’acqua si sono date molte spiegazioni mediche, nessuna decisiva. Chi sia il testimone del versetto 35 non è detto: quasi tutti pensano al discepolo amato.
+cattolica: Il Catechismo vede nel sangue e nell’acqua i segni del battesimo e dell’eucaristia (CCC 1225) e l’inizio della Chiesa (CCC 766). Dal costato trafitto nasce anche la devozione al cuore di Gesù (CCC 478).
+Agostino nota che l’evangelista non dice «ferì» il fianco, ma, nel suo testo latino, «aprì»: come una porta (*Commento a Giovanni* 120).
+paralleli: {Mt 27,57-61}; {Mc 15,42-47}; {Lc 23,50-56}; {1Gv 5,6-8}.
+at: {Es 12,46}; {Sal 34,21}; {Zc 12,10}; {Dt 21,22-23}; {Gen 2,21-22}.
