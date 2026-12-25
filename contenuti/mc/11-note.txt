@@ -11,7 +11,7 @@ paralleli: {Mt 21,1-11}; {Lc 19,28-40}; {Gv 12,12-19}.
 at: {Zc 9,9}; {Sal 118,25-26}; {Gen 49,11|πῶλος}; {2Re 9,13}.
 
 ## 12-14 Il fico senza frutti
-breve: Gesù ha fame, vede un fico pieno di foglie e non vi trova niente. Lo maledice, anche se, dice Marco, non era la stagione. È l’unico gesto di Gesù che distrugge qualcosa. Per capirlo bisogna leggere ciò che segue: il tempio è come quell’albero, tutto foglie.
+breve: Gesù ha fame, vede un fico pieno di foglie e non vi trova niente. Lo maledice, anche se, dice Marco, non era la stagione. È l’unico miracolo di Gesù che colpisce invece di guarire. Per capirlo bisogna leggere ciò che segue: il tempio è come quell’albero, tutto foglie.
 storia: In Palestina il fico mette le foglie in primavera, intorno a Pasqua, e i frutti maturano da giugno in poi. Insieme alle foglie possono spuntare dei fichi piccoli e immaturi, commestibili: su quello non c’erano nemmeno quelli.
 ebraico: Nei profeti Israele è una vigna o un fico, e Dio viene a cercarvi i frutti: {Os 9,10|συκῆ}; {Mi 7,1}; {Ger 8,13|συκῆ}. I gesti simbolici, anche sconcertanti, erano un modo di parlare dei profeti: Geremia spezza una brocca ({Ger 19,10-11}).
 aperte: «Non era il tempo dei fichi» ha sempre imbarazzato i commentatori. Se lo si prende come una scena reale, Gesù sembra irragionevole; se lo si legge come un’azione profetica, la frase avverte proprio che non si tratta di fichi.

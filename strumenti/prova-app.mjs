@@ -1,6 +1,6 @@
 // Prova l'app in un vero browser (Edge o Chrome già installato), a misura di iPhone, senza pacchetti da installare.
-//   node strumenti/prova-app.mjs [lettura|aspetto|dati] [--foto cartella]
-// Senza gruppo li esegue tutti e tre insieme. Usa solo versetti inventati (.prova/). «dati» prova importazione, segni, uso offline e aggiornamento.
+//   node strumenti/prova-app.mjs [lettura|aspetto|dati|capitoli] [--foto cartella]
+// Senza gruppo li esegue tutti insieme. Usa solo versetti inventati (.prova/). «dati» prova importazione, segni, uso offline e aggiornamento.
 import { spawn } from 'node:child_process';
 import { cp, mkdtemp, readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -9,7 +9,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const RADICE = join(dirname(fileURLToPath(import.meta.url)), '..');
-const GRUPPI = ['lettura', 'aspetto', 'dati'];
+const GRUPPI = ['lettura', 'aspetto', 'dati', 'capitoli'];
 const gruppo = GRUPPI.find(g => process.argv.includes(g));
 if (!gruppo) { // i gruppi sono indipendenti: girano insieme
   const esiti = await Promise.all(GRUPPI.map(g => new Promise(ok =>
@@ -198,6 +198,20 @@ try {
       const r = await js(`return [scrollY,document.querySelector('h1').innerText,!!document.querySelector('[data-v="9"] .sotto')].join()`);
       return Math.abs(Number(r.split(',')[0]) - y) <= 1 && r.endsWith('2,true') && `differenza ${Math.abs(Number(r.split(',')[0]) - y)} px`;
     });
+  } else if (gruppo === 'capitoli') { // tutto il Vangelo nell'app vera: ogni parola e ogni episodio
+    let parole = 0, episodi = 0;
+    for (let c = 1; c <= 16; c++) await prova(`capitolo ${c}: ogni parola ha la sua scheda, ogni episodio la sua nota`, async () => {
+      const r = await js(`const l=await import('./js/lettura.js'), {chiudiFoglio}=await import('./js/foglio.js'); await l.mostra(l.stato.libro, ${c}); const k=document.querySelector('#contenuto'), male=[];
+        document.querySelectorAll('[data-numero]').forEach(e=>e.click()); await new Promise(k=>setTimeout(k,150));
+        const aspetta=async f=>{ for(let i=0;i<300&&!f();i++) await new Promise(k=>i<5?queueMicrotask(k):setTimeout(k,5)); return f(); };
+        const tutte=[...document.querySelectorAll('.parola')], note=[...document.querySelectorAll('[data-episodio]')];
+        for(const p of tutte){ k.textContent=''; p.click(); await aspetta(()=>k.querySelector('.forma')); if(k.querySelector('.forma')?.textContent!==p.textContent||!k.innerText.includes('In questo versetto')||/[{}]|undefined|NaN/.test(k.textContent)) male.push(p.textContent); }
+        for(const e of note){ k.textContent=''; e.click(); await aspetta(()=>k.innerText.includes('Approfondisci')); if(!k.innerText.includes('Approfondisci')||/[{}]|undefined/.test(k.textContent)) male.push('episodio '+e.dataset.episodio); }
+        chiudiFoglio(); return {p:tutte.length,n:note.length,male:male.slice(0,6),larghi:document.documentElement.scrollWidth}`);
+      if (r.male.length || r.larghi > 390 || !r.p || !r.n) throw new Error(JSON.stringify(r));
+      parole += r.p; episodi += r.n; await attendi(400); return `${r.p} parole, ${r.n} episodi`;
+    });
+    console.log(`  in tutto ${parole} parole e ${episodi} episodi`);
   } else {
     await importa(TESTO, '[data-importa-testo]');
     await js(`scrollTo(0,900)`); await attendi(300);

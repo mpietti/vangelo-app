@@ -255,7 +255,7 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 - Letture della CEI 2008: controllate sul testo importato in locale.
 
 **Magistero**
-- *Catechismo*: 443, 596, 597, 599, 609, 610, 611, 612, 1339, 1340, 1365, 1429, 2849.
+- *Catechismo*: 443, 475, 596, 597, 599, 609, 610, 611, 612, 1339, 1340, 1365, 1429, 2849.
 - Concilio Vaticano II, [*Nostra aetate* 4](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_it.html).
 
 **Storia e studi**
