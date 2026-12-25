@@ -27,7 +27,7 @@ for (const id of lxx.versetti.keys()) {
 }
 
 // I rimandi usano la numerazione ebraica, che è quella della CEI. Nella LXX i Salmi e alcuni passi sono spostati.
-const SPOSTATI = { 'Ml 3,22': ['3,24'], 'Ml 3,23': ['3,22'], 'Ml 3,24': ['3,23'], 'Is 63,19': ['63,19', '64,1'] };
+const SPOSTATI = { 'Es 21,16': ['21,17'], 'Es 21,17': ['21,16'], 'Ml 3,22': ['3,24'], 'Ml 3,23': ['3,22'], 'Ml 3,24': ['3,23'], 'Is 63,19': ['63,19', '64,1'] };
 function salmo(c) {
   if (c <= 8) return [c];
   if (c <= 10) return [9];

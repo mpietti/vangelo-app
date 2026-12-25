@@ -128,3 +128,17 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 
 **Magistero**
 - *Catechismo*: 523, 531, 1335, 1511.
+
+## Marco 7
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 7,4; 7,9; 7,16; 7,24. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/7): testimoni di 7,4, 7,9, 7,16, 7,24; senso di *korbàn*; «cagnolini».
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Mishnà: [*Yadayim* 2, 3](https://www.sefaria.org/Mishnah_Yadayim.2.3), [*Eduyot* 5, 6](https://www.sefaria.org/Mishnah_Eduyot.5.6), [*Nedarim* 9, 1](https://www.sefaria.org/Mishnah_Nedarim.9.1).
+- Giovanni Crisostomo, [*Omelie su Matteo* 52](https://www.newadvent.org/fathers/200152.htm).
+- Svetonio, [*Vespasiano* 7](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Vespasian*.html): il cieco guarito con la saliva.
+
+**Magistero**
+- *Catechismo*: 582, 1504, 2218, 2517, 2616.

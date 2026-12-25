@@ -1,0 +1,36 @@
+// Episodi del capitolo 7
+
+## 1-13 Mani non lavate
+breve: Farisei e scribi venuti da Gerusalemme notano che i discepoli mangiano senza essersi lavati le mani secondo il rito. Non è questione di igiene, ma di purità davanti a Dio. Gesù risponde spostando il problema: si può usare una regola religiosa per sfuggire a un dovere vero, come aiutare i propri genitori.
+storia: La Legge prescriveva abluzioni ai sacerdoti; estenderle a tutti, a ogni pasto, era una pratica dei farisei e di chi li seguiva. Marco dice «tutti i Giudei», ma generalizza per lettori non ebrei. La Mishnà discute quanta acqua versare e fin dove (*Yadayim* 2, 3), e ricorda un maestro scomunicato per aver messo in dubbio il lavaggio delle mani (*Eduyot* 5, 6): segno che la regola era discussa anche all’interno.
+ebraico: La «tradizione degli antichi» era l’insieme di spiegazioni orali che accompagnavano la Legge scritta. Per i farisei serviva a proteggerla, come una siepe. Gesù cita {Is 29,13|χεῖλος} nella versione greca, e due testi su padre e madre: {Es 20,12|τιμάω} ed {Es 21,17|κακολογέω}.
+aperte: Il voto di *korbàn* permetteva davvero di negare un aiuto ai genitori? La Mishnà mostra maestri che discutono come sciogliere voti di questo genere proprio per rispetto di padre e madre (*Nedarim* 9, 1). Gesù critica quindi un abuso, sul quale non pochi farisei gli avrebbero dato ragione.
+cattolica: Il Catechismo richiama questo passo per il quarto comandamento: i figli adulti devono ai genitori anziani un aiuto materiale e morale (CCC 2218). La critica riguarda le tradizioni umane messe al posto della parola di Dio, non ogni tradizione: lo stesso termine, *parádosis*, indica in Paolo ciò che gli apostoli hanno trasmesso ({1Cor 11,2|παράδοσις}).
+paralleli: {Mt 15,1-9}; {Lc 11,37-41}.
+at: {Is 29,13}; {Es 20,12}; {Es 21,17}, citati.
+
+## 14-23 Che cosa rende impuri
+breve: Gesù richiama la folla e dice una frase che vale per ogni epoca: niente di ciò che entra nell’uomo può renderlo impuro, ma ciò che ne esce. In casa la spiega ai discepoli. Il cibo passa dal ventre; il male nasce dal cuore.
+ebraico: Le regole su cibi puri e impuri ({Lv 11}) erano, con il sabato e la circoncisione, il segno che distingueva Israele dai popoli. Per difenderle c’era chi aveva dato la vita, al tempo dei Maccabei ({1Mac 1,62-63}). I profeti avevano già detto che senza il cuore i riti sono vuoti.
+aperte: Gesù abolì le leggi alimentari? La frase «rendeva puri tutti i cibi» è un commento di Marco: vedi la scheda di καθαρίζων. Se la cosa fosse stata chiara fin dall’inizio, non si spiegherebbe perché i primi cristiani ne abbiano discusso così a lungo ({At 10,14}; {Gal 2,11-14}). Probabilmente il detto ha mostrato tutte le sue conseguenze solo più tardi.
+Il versetto 16 manca nei manoscritti più antichi e nella CEI 2008: è un’aggiunta che riprende {Mc 4,23}.
+cattolica: Per il Catechismo Gesù porta a compimento la Legge sulla purità dei cibi, svelandone il senso «pedagogico»: educava a cercare la purezza del cuore (CCC 582). Il cuore è la sede della personalità morale, e la lotta contro il male passa dalla sua purificazione (CCC 2517).
+paralleli: {Mt 15,10-20}.
+at: {Lv 11}; {Ger 17,9-10|καρδία}.
+
+## 24-30 Le briciole
+breve: In territorio pagano una donna chiede la guarigione della figlia, e Gesù le risponde con una frase che oggi ferisce: il pane dei figli non si dà ai cagnolini. Lei non si offende e non si arrende. Entra nell’immagine e la rovescia: le briciole toccano anche a loro. È l’unica persona, in tutto il Vangelo, che vince una discussione con Gesù.
+storia: Tiro era una ricca città di mare, e la campagna della Galilea la riforniva di cibo. Fra le due popolazioni c’era una vecchia diffidenza: «il pane dei figli» che finisce ad altri poteva evocare anche questo. La donna è detta «greca» per lingua e cultura, sirofenicia per origine.
+ebraico: Elia era stato mandato proprio da quelle parti, da una vedova di Sarepta di Sidone, e anche là si parla di pane e di un figlio salvato ({1Re 17,8-24|ἄρτος}).
+aperte: Come intendere la durezza di Gesù? Per alcuni mette alla prova la fede della donna. Per altri parla con ironia, o ripete un modo di dire corrente. Altri ancora prendono sul serio ciò che il testo racconta: Gesù sa di essere mandato prima a Israele, e la parola di lei gli fa allargare il gesto. «Prima», del resto, significa che ci sarà un dopo.
+cattolica: Crisostomo pensa che Gesù abbia resistito per far vedere a tutti la grandezza di lei, sapendo già che cosa avrebbe risposto: la sua umiltà non si lascia abbattere (*Omelie su Matteo* 52). Il Catechismo la cita fra le preghiere esaudite (CCC 2616).
+paralleli: {Mt 15,21-28}.
+at: {1Re 17,8-24}.
+
+## 31-37 Effatà
+breve: Gli portano un uomo che non sente e parla a fatica. Gesù lo prende in disparte e, poiché non può sentirlo, gli parla con i gesti: le dita negli orecchi, la saliva sulla lingua, gli occhi al cielo. Poi una parola sola in aramaico. La gente ripete con stupore quasi le parole della creazione.
+storia: La saliva era considerata curativa nel mondo antico. Il percorso indicato da Marco è un giro molto largo, da Tiro a nord fino a Sidone e poi verso la Decapoli: forse vuole mostrare Gesù che attraversa a lungo le terre dei pagani.
+ebraico: La parola rara per «balbuziente», μογιλάλος, si trova una volta sola nella Bibbia greca, in {Is 35,6|μογιλάλος}: quando Dio verrà a salvare, gli orecchi dei sordi si apriranno e la lingua del muto griderà di gioia. Per Marco quel giorno è arrivato, e comincia fra i pagani.
+aperte: Matteo e Luca non riportano questo racconto, né quello simile del cieco in {Mc 8,22-26}. Forse la saliva e i gesti facevano pensare ai guaritori del tempo.
+cattolica: Il Catechismo cita questi gesti per spiegare i sacramenti: Cristo si serve di segni, la saliva, il fango, le mani, e continua così a toccarci per guarirci (CCC 1504).
+at: {Is 35,5-6}; {Gen 1,31|καλός}.

@@ -1,0 +1,765 @@
+// Schede delle parole, capitolo 7
+
+## 1
+Καὶ = e
+συνάγονται = si radunano
+πρὸς = presso
+αὐτὸν = lui
+οἱ = i
+Φαρισαῖοι = farisei
+καί = e
+τινες = alcuni
+τῶν = degli
+γραμματέων = scribi
+ἐλθόντες = venuti
+ἀπὸ = da
+Ἱεροσολύμων = Gerusalemme
+  + Come in {Mc 3,22|Ἱεροσόλυμα}: l’opposizione arriva dalla capitale, dove il racconto finirà.
+
+## 2
+καὶ = e
+ἰδόντες = avendo visto
+τινὰς = alcuni
+τῶν = dei
+μαθητῶν = discepoli
+αὐτοῦ = suoi
+ὅτι = che
+κοιναῖς = impure; alla lettera «comuni», non messe da parte per Dio
+  + Lo stesso aggettivo descrive in {At 2,44|κοινός} i beni che i primi cristiani hanno «in comune», e in {At 10,14|κοινός} i cibi che Pietro non ha mai toccato.
+χερσίν = con mani
+τοῦτ’ = questo
+ἔστιν = è, cioè
+ἀνίπτοις = non lavate
+ἐσθίουσιν = mangiano
+τοὺς = i
+ἄρτους = pani
+  + Il pane lega tutta questa parte: i cinquemila sfamati, le mani per mangiare, le briciole della donna ({Mc 7,28}), i quattromila ({Mc 8,6|ἄρτος}).
+
+## 3
+οἱ = i
+γὰρ = infatti
+Φαρισαῖοι = farisei
+καὶ = e
+πάντες = tutti
+οἱ = i
+Ἰουδαῖοι = Giudei
+  + Marco lo spiega a lettori che non sono ebrei. È l’unica volta che usa «Giudei» fuori dal racconto della Passione ({Mc 15,2|Ἰουδαῖος}).
+ἐὰν = se
+μὴ = non
+πυγμῇ = con il pugno
+  ? Lavarsi «con il pugno»: che cosa vuol dire?
+  - Con una manciata d’acqua, o con la mano chiusa a coppa.
+  - Fino al polso o al gomito: la Mishnà indica proprio un punto fino a cui bagnare la mano (*Yadayim* 2, 3).
+  - Con cura, strofinando. Il Sinaitico ha un’altra parola, πυκνά, «spesso»: segno che già gli antichi non capivano.
+  ~ Cambia il modo del gesto, non il suo significato.
+  > Traduce «accuratamente».
+νίψωνται = si lavano
+τὰς = le
+χεῖρας = mani
+οὐκ = non
+ἐσθίουσιν = mangiano
+κρατοῦντες = tenendo fermamente
+  + È il verbo di chi afferra: una volta per la mano della bambina ({Mc 5,41|κρατέω}), qui per una tradizione.
+τὴν = la
+παράδοσιν = tradizione
+τῶν = degli
+πρεσβυτέρων = antichi, anziani
+
+## 4
+καὶ = e
+ἀπ’ = da
+ἀγορᾶς = il mercato: tornando dal mercato
+ἐὰν = se
+μὴ = non
+βαπτίσωνται = si immergono, fanno le abluzioni
+  + È il verbo del battesimo ({Mc 1,5|βαπτίζω}) nel suo senso di partenza: immergere per purificare.
+οὐκ = non
+ἐσθίουσιν = mangiano
+καὶ = e
+ἄλλα = altre cose
+πολλά = molte
+ἐστιν = ci sono
+ἃ = che
+παρέλαβον = hanno ricevuto
+  + Ricevere e trasmettere: è la coppia di verbi della tradizione, che Paolo usa per il Vangelo ({1Cor 15,3|παραλαμβάνω}).
+κρατεῖν = da osservare
+βαπτισμοὺς = abluzioni, lavaggi
+ποτηρίων = di bicchieri
+καὶ = e
+ξεστῶν = di brocche
+  + Parola latina, *sextarius*: ancora un indizio dell’ambiente in cui Marco scrive.
+καὶ = e
+χαλκίων = di recipienti di rame
+καὶ = e
+κλινῶν = di letti, divani per mangiare
+  + Alcuni manoscritti importanti non hanno queste due parole. Il lavaggio di un letto è però previsto in {Lv 15,20-22|κοίτη}.
+
+## 5
+καὶ = e
+ἐπερωτῶσιν = domandano
+αὐτὸν = a lui
+οἱ = i
+Φαρισαῖοι = farisei
+καὶ = e
+οἱ = gli
+γραμματεῖς = scribi
+Διὰ = per
+τί = che cosa: «perché»
+οὐ = non
+περιπατοῦσιν = camminano, si comportano
+  + «Camminare» per «comportarsi» è un ebraismo. Da *hālak*, «camminare», viene *halakhà*, il nome delle norme di vita nel giudaismo.
+οἱ = i
+μαθηταί = discepoli
+σου = tuoi
+κατὰ = secondo
+τὴν = la
+παράδοσιν = tradizione
+τῶν = degli
+πρεσβυτέρων = antichi
+ἀλλὰ = ma
+κοιναῖς = impure
+χερσὶν = con mani
+ἐσθίουσιν = mangiano
+τὸν = il
+ἄρτον = pane
+
+## 6
+ὁ = egli
+δὲ = ma
+εἶπεν = disse
+αὐτοῖς = a loro
+Καλῶς = bene
+ἐπροφήτευσεν = profetizzò
+Ἠσαΐας = Isaia
+  + La seconda e ultima volta che Marco lo nomina, dopo {Mc 1,2|Ἠσαΐας}.
+περὶ = riguardo a
+ὑμῶν = voi
+τῶν = -
+ὑποκριτῶν = ipocriti
+  + In greco è l’attore, chi parla dietro una maschera. Marco usa la parola solo qui; Matteo ne fa un ritornello ({Mt 23,13|ὑποκριτής}).
+ὡς = come
+γέγραπται = sta scritto
+ὅτι = che; introduce la citazione
+Οὗτος = questo
+ὁ = -
+λαὸς = popolo
+τοῖς = con le
+χείλεσίν = labbra
+  + La citazione è da {Is 29,13|χεῖλος}, secondo la versione greca.
+με = me
+τιμᾷ = onora
+ἡ = il
+δὲ = ma
+καρδία = cuore
+αὐτῶν = loro
+πόρρω = lontano
+ἀπέχει = è distante
+ἀπ’ = da
+ἐμοῦ = me
+
+## 7
+μάτην = invano
+  + «Invano» è nella LXX di Isaia, ma non nel testo ebraico, che dice: «la loro venerazione è un precetto imparato dagli uomini».
+δὲ = ma
+σέβονταί = venerano
+με = me
+διδάσκοντες = insegnando
+διδασκαλίας = come dottrine
+ἐντάλματα = precetti
+ἀνθρώπων = di uomini
+
+## 8
+ἀφέντες = lasciato, avendo abbandonato
+  + Lo stesso verbo che per i discepoli è lasciare le reti ({Mc 1,18|ἀφίημι}), qui è abbandonare il comandamento.
+τὴν = il
+ἐντολὴν = comandamento
+  + Al singolare: in {Mc 12,28-31|ἐντολή} si vedrà quale lo riassume tutto.
+τοῦ = di
+θεοῦ = Dio
+κρατεῖτε = tenete stretta
+τὴν = la
+παράδοσιν = tradizione
+τῶν = degli
+ἀνθρώπων = uomini: non più «degli antichi»
+
+## 9
+Καὶ = e
+ἔλεγεν = diceva
+αὐτοῖς = a loro
+Καλῶς = bene; qui con ironia: «siete proprio bravi»
+ἀθετεῖτε = respingete, mettete da parte
+τὴν = il
+ἐντολὴν = comandamento
+τοῦ = di
+θεοῦ = Dio
+ἵνα = per
+τὴν = la
+παράδοσιν = tradizione
+ὑμῶν = vostra
+τηρήσητε = osservare
+  + Altri manoscritti, seguiti da Nestle-Aland, hanno στήσητε, «stabilire». La differenza è piccola; la CEI 2008 traduce «osservare».
+
+## 10
+Μωϋσῆς = Mosè
+γὰρ = infatti
+εἶπεν = disse
+Τίμα = onora
+  + In ebraico «onorare» è «dare peso»: comprendeva il mantenimento dei genitori anziani. Vedi {Es 20,12|τιμάω} e {Sir 3,12}.
+τὸν = il
+πατέρα = padre
+σου = tuo
+καὶ = e
+τὴν = la
+μητέρα = madre
+σου = tua
+καί = e
+Ὁ = chi
+κακολογῶν = parla male di, maledice
+  + Da {Es 21,17|κακολογέω}. Nell’ebraico il verbo significa anche «trattare con leggerezza», il contrario di «dare peso».
+πατέρα = il padre
+ἢ = o
+μητέρα = la madre
+θανάτῳ = di morte
+τελευτάτω = muoia; la ripetizione ricalca una formula ebraica: «sia messo a morte»
+
+## 11
+ὑμεῖς = voi
+δὲ = invece
+λέγετε = dite
+Ἐὰν = se
+εἴπῃ = dice
+ἄνθρωπος = un uomo
+τῷ = al
+πατρὶ = padre
+ἢ = o
+τῇ = alla
+μητρί = madre
+Κορβᾶν = korbàn, offerta sacra
+  + È la parola del Levitico per le offerte portate all’altare ({Lv 1,2|δῶρον}). Dichiarare «korbàn» un bene lo toglieva all’uso di una certa persona, anche se il proprietario continuava a tenerlo.
+ὅ = che
+ἐστιν = è, cioè
+Δῶρον = dono, offerta
+ὃ = ciò che
+ἐὰν = -
+ἐξ = da
+ἐμοῦ = me
+ὠφεληθῇς = avresti ricevuto come aiuto
+
+## 12
+οὐκέτι = non più
+ἀφίετε = permettete
+αὐτὸν = a lui
+οὐδὲν = nulla
+ποιῆσαι = di fare
+τῷ = per il
+πατρὶ = padre
+ἢ = o
+τῇ = per la
+μητρί = madre
+
+## 13
+ἀκυροῦντες = annullando
+  + Termine giuridico: rendere nullo un testamento o una legge. Paolo lo usa per l’alleanza con Abramo ({Gal 3,17|ἀκυρόω}).
+τὸν = la
+λόγον = parola
+τοῦ = di
+θεοῦ = Dio
+τῇ = con la
+παραδόσει = tradizione
+ὑμῶν = vostra
+ᾗ = che
+παρεδώκατε = avete trasmesso
+καὶ = e
+παρόμοια = simili
+τοιαῦτα = di questo genere
+πολλὰ = molte cose
+ποιεῖτε = fate
+
+## 14
+Καὶ = e
+προσκαλεσάμενος = chiamata a sé
+πάλιν = di nuovo
+τὸν = la
+ὄχλον = folla
+ἔλεγεν = diceva
+αὐτοῖς = a loro
+Ἀκούσατέ = ascoltate
+  + La stessa apertura solenne della parabola del seminatore: {Mc 4,3|ἀκούω}.
+μου = me
+πάντες = tutti
+καὶ = e
+σύνετε = comprendete
+
+## 15
+οὐδέν = nulla
+ἐστιν = c’è
+ἔξωθεν = da fuori
+τοῦ = dell’
+ἀνθρώπου = uomo
+εἰσπορευόμενον = che entra
+εἰς = in
+αὐτὸν = lui
+ὃ = che
+δύναται = possa
+κοινῶσαι = rendere impuro
+  + Alla lettera «rendere comune». La stessa coppia di parole torna nella visione di Pietro: «ciò che Dio ha purificato, tu non chiamarlo impuro» ({At 10,15|κοινόω}).
+αὐτόν = lui
+ἀλλὰ = ma
+  ? Contrasto assoluto o relativo?
+  - Assoluto: nessun cibo rende impuri, e quindi le leggi alimentari non valgono più.
+  - Relativo: secondo un modo ebraico di parlare, «non A ma B» può voler dire «più B che A». Così in {Os 6,6}: «misericordia, non sacrificio». La purità del cuore conterebbe più di quella dei cibi.
+  ~ Il commento al versetto 19 mostra che Marco intende il primo senso. Il secondo aiuta a capire perché la Chiesa delle origini abbia impiegato anni a trarne le conseguenze.
+  > Traduce alla lettera.
+τὰ = le cose
+ἐκ = da
+τοῦ = l’
+ἀνθρώπου = uomo
+ἐκπορευόμενά = che escono
+ἐστιν = sono
+τὰ = quelle
+κοινοῦντα = che rendono impuro
+τὸν = l’
+ἄνθρωπον = uomo
+
+## 16
+Εἴ = se
+  + Il versetto manca in Sinaitico e Vaticano. Un copista lo ha probabilmente aggiunto qui dopo «ascoltate» del versetto 14, sul modello di {Mc 4,23|εἰ}.
+τις = qualcuno
+ἔχει = ha
+ὦτα = orecchi
+ἀκούειν = per ascoltare
+ἀκουέτω = ascolti
+
+## 17
+Καὶ = e
+ὅτε = quando
+εἰσῆλθεν = entrò
+εἰς = in
+οἶκον = una casa
+  + In Marco la casa è il luogo delle spiegazioni: {Mc 9,28|οἶκος}; {Mc 10,10|οἰκία}.
+ἀπὸ = lontano da
+τοῦ = la
+ὄχλου = folla
+ἐπηρώτων = interrogavano
+αὐτὸν = lui
+οἱ = i
+μαθηταὶ = discepoli
+αὐτοῦ = suoi
+τὴν = la
+παραβολήν = parabola; qui un detto da decifrare
+  + Vedi {Mc 3,23|παραβολή}.
+
+## 18
+καὶ = e
+λέγει = dice
+αὐτοῖς = a loro
+Οὕτως = così
+καὶ = anche
+ὑμεῖς = voi
+ἀσύνετοί = senza intelligenza
+  + Il contrario di σύνετε, «comprendete», del versetto 14. Vedi {Mc 6,52|συνίημι}.
+ἐστε = siete
+οὐ = non
+νοεῖτε = capite
+ὅτι = che
+πᾶν = tutto
+τὸ = ciò
+ἔξωθεν = da fuori
+εἰσπορευόμενον = che entra
+εἰς = in
+τὸν = l’
+ἄνθρωπον = uomo
+οὐ = non
+δύναται = può
+αὐτὸν = lui
+κοινῶσαι = rendere impuro
+
+## 19
+ὅτι = perché
+οὐκ = non
+εἰσπορεύεται = entra
+αὐτοῦ = suo
+εἰς = in
+τὴν = il
+καρδίαν = cuore
+ἀλλ’ = ma
+εἰς = in
+τὴν = il
+κοιλίαν = ventre
+καὶ = e
+εἰς = in
+τὸν = la
+ἀφεδρῶνα = latrina
+ἐκπορεύεται = finisce, esce
+καθαρίζων = purificando, rendendo puri
+  ? Chi «rende puri» i cibi?
+  - Gesù: è un commento dell’evangelista. Il participio concorda con il soggetto di «dice», al versetto 18: «così dichiarava puri tutti i cibi».
+  - Il processo naturale: il cibo passa nella latrina, che «purifica» tutto eliminandolo. Così lo intendono i manoscritti più tardi, che hanno una forma diversa.
+  ~ Nel primo caso Marco trae una conseguenza enorme per i cristiani venuti dal paganesimo: possono sedere alla stessa tavola. È la lettura quasi generale oggi.
+  > Segue la prima.
+πάντα = tutti
+τὰ = i
+βρώματα = cibi
+
+## 20
+ἔλεγεν = diceva
+δὲ = poi
+ὅτι = che; introduce il discorso diretto
+Τὸ = ciò
+ἐκ = da
+τοῦ = l’
+ἀνθρώπου = uomo
+ἐκπορευόμενον = che esce
+ἐκεῖνο = quello
+κοινοῖ = rende impuro
+τὸν = l’
+ἄνθρωπον = uomo
+
+## 21
+ἔσωθεν = da dentro
+γὰρ = infatti
+ἐκ = da
+τῆς = il
+καρδίας = cuore
+  + In {Ger 17,9|καρδία} il cuore è «più ingannevole di ogni cosa». La promessa di un cuore nuovo è in {Ez 36,26|καρδία}.
+τῶν = degli
+ἀνθρώπων = uomini
+οἱ = i
+διαλογισμοὶ = propositi, pensieri
+οἱ = quelli
+κακοὶ = cattivi
+  + È la sorgente di tutto l’elenco: dodici parole, le prime sei al plurale (gli atti), le altre sei al singolare (gli atteggiamenti).
+ἐκπορεύονται = escono
+πορνεῖαι = impurità sessuali
+κλοπαί = furti
+φόνοι = omicidi
+  + Con furto e adulterio viene dal Decalogo: {Es 20,13-15}. Vedi anche {Os 4,2|φόνος}.
+
+## 22
+μοιχεῖαι = adulteri
+πλεονεξίαι = avidità
+πονηρίαι = malvagità
+δόλος = inganno
+  + È il modo in cui i capi cercheranno di prendere Gesù: {Mc 14,1|δόλος}.
+ἀσέλγεια = dissolutezza
+ὀφθαλμὸς = occhio
+πονηρός = cattivo: ebraismo per «invidia»
+  + In {Dt 15,9|ὀφθαλμός} l’occhio cattivo è quello di chi rifiuta un prestito al povero; in {Mt 20,15|ὀφθαλμός} è quello degli operai invidiosi.
+βλασφημία = maldicenza, bestemmia; il greco non distingue chi è offeso, Dio o il prossimo
+ὑπερηφανία = superbia
+ἀφροσύνη = stoltezza
+  + Nella Bibbia lo stolto non è chi ragiona poco, ma chi vive senza Dio: {Sal 14,1|ἄφρων}.
+
+## 23
+πάντα = tutte
+ταῦτα = queste cose
+τὰ = -
+πονηρὰ = cattive
+ἔσωθεν = da dentro
+ἐκπορεύεται = escono
+καὶ = e
+κοινοῖ = rendono impuro
+τὸν = l’
+ἄνθρωπον = uomo
+
+## 24
+Ἐκεῖθεν = di là
+δὲ = poi
+ἀναστὰς = alzatosi, messosi in cammino
+ἀπῆλθεν = andò
+εἰς = verso
+τὰ = il
+ὅρια = territorio
+Τύρου = di Tiro
+  + Dopo aver parlato di puro e impuro, Gesù entra nella terra che per i farisei era impura.
+καὶ = e
+εἰσελθὼν = entrato
+εἰς = in
+οἰκίαν = una casa
+οὐδένα = nessuno
+ἤθελεν = voleva
+γνῶναι = lo sapesse
+καὶ = e
+οὐκ = non
+ἠδυνήθη = poté
+λαθεῖν = restare nascosto
+
+## 25
+ἀλλ’ = ma
+εὐθὺς = subito
+ἀκούσασα = avendo sentito parlare
+γυνὴ = una donna
+  + Come quella che perdeva sangue ({Mc 5,27|ἀκούω}): ha sentito parlare di lui e viene da sola, senza che nessuno la presenti.
+περὶ = di
+αὐτοῦ = lui
+ἧς = di cui
+εἶχεν = aveva
+τὸ = la
+θυγάτριον = figlioletta
+  + La parola di Giairo per sua figlia: {Mc 5,23|θυγάτριον}. Un capo di sinagoga e una pagana chiedono la stessa cosa nello stesso modo.
+αὐτῆς = sua; ridondante, secondo l’uso ebraico
+πνεῦμα = uno spirito
+ἀκάθαρτον = impuro
+ἐλθοῦσα = venuta
+προσέπεσεν = si gettò
+πρὸς = a
+τοὺς = i
+πόδας = piedi
+αὐτοῦ = suoi
+
+## 26
+ἡ = la
+δὲ = ora
+γυνὴ = donna
+ἦν = era
+Ἑλληνίς = greca, cioè pagana di lingua greca
+Συροφοινίκισσα = sirofenicia
+  + {Mt 15,22} la chiama «cananea», con il nome degli antichi nemici d’Israele.
+τῷ = per
+γένει = nascita, origine
+καὶ = e
+ἠρώτα = pregava, chiedeva
+αὐτὸν = a lui
+ἵνα = di
+τὸ = il
+δαιμόνιον = demonio
+ἐκβάλῃ = scacciare
+ἐκ = da
+τῆς = la
+θυγατρὸς = figlia
+αὐτῆς = sua
+
+## 27
+καὶ = e
+ἔλεγεν = diceva
+αὐτῇ = a lei
+Ἄφες = lascia
+πρῶτον = prima
+  + Solo Marco ha questa parola, che lascia aperto un seguito. Paolo dirà: «prima al Giudeo e poi al Greco» ({Rm 1,16|πρῶτος}).
+χορτασθῆναι = essere saziati
+  + È il verbo dei cinquemila ({Mc 6,42|χορτάζω}): i figli hanno già mangiato, e ne è avanzato.
+τὰ = i
+τέκνα = figli
+  + Israele è figlio di Dio in {Es 4,22|υἱός} e {Os 11,1|τέκνον}.
+οὐ = non
+γὰρ = infatti
+καλόν = bello, giusto
+ἐστιν = è
+λαβεῖν = prendere
+τὸν = il
+ἄρτον = pane
+τῶν = dei
+τέκνων = figli
+καὶ = e
+τοῖς = ai
+κυναρίοις = cagnolini
+  ? Quanto è offensiva la parola?
+  - «Cagnolini» di casa: il diminutivo e la scena a tavola attenuano, si tratta di animali tenuti in famiglia.
+  - Un insulto: «cane» era un modo sprezzante di indicare gli estranei. E in questo greco i diminutivi hanno spesso perso il loro valore.
+  ~ Con la prima lettura la frase è un proverbio sulle precedenze, con la seconda un rifiuto umiliante. In entrambi i casi è la donna a trovare nell’immagine un posto per sé.
+  > Conserva il diminutivo.
+βαλεῖν = gettare
+
+## 28
+ἡ = lei
+δὲ = ma
+ἀπεκρίθη = rispose
+καὶ = e
+λέγει = dice
+αὐτῷ = a lui
+Κύριε = Signore
+  + Unica volta in Marco che qualcuno chiama Gesù così rivolgendosi a lui. Può essere solo cortesia, ma il lettore ricorda {Mc 1,3|κύριος}.
+καὶ = anche
+τὰ = i
+κυνάρια = cagnolini
+ὑποκάτω = sotto
+τῆς = la
+τραπέζης = tavola
+ἐσθίουσιν = mangiano
+ἀπὸ = da
+τῶν = le
+ψιχίων = briciole
+  + Non chiede il pane dei figli, le basta ciò che cade. E alla tavola di Gesù era avanzato pane per dodici ceste ({Mc 6,43}).
+τῶν = dei
+παιδίων = bambini
+  + Dice παιδίον, i piccoli di casa, dove Gesù diceva τέκνον, i figli legittimi: allarga la famiglia.
+
+## 29
+καὶ = e
+εἶπεν = disse
+αὐτῇ = a lei
+Διὰ = per
+τοῦτον = questa
+τὸν = la
+λόγον = parola
+  + In {Mt 15,28|πίστις} Gesù loda la sua fede. In Marco è la sua parola a ottenere la guarigione, e λόγος è il termine del Vangelo.
+ὕπαγε = va’
+ἐξελήλυθεν = è uscito; perfetto: è già avvenuto
+ἐκ = da
+τῆς = la
+θυγατρός = figlia
+σου = tua
+τὸ = il
+δαιμόνιον = demonio
+
+## 30
+καὶ = e
+ἀπελθοῦσα = andata
+εἰς = in
+τὸν = la
+οἶκον = casa
+αὐτῆς = sua
+εὗρεν = trovò
+τὸ = la
+παιδίον = bambina
+βεβλημένον = distesa
+ἐπὶ = su
+τὴν = il
+κλίνην = letto
+καὶ = e
+τὸ = il
+δαιμόνιον = demonio
+ἐξεληλυθός = uscito
+  + Unico esorcismo di Marco compiuto da lontano, senza un ordine rivolto allo spirito.
+
+## 31
+Καὶ = e
+πάλιν = di nuovo
+ἐξελθὼν = uscito
+ἐκ = da
+τῶν = il
+ὁρίων = territorio
+Τύρου = di Tiro
+ἦλθεν = venne
+διὰ = passando per
+Σιδῶνος = Sidone
+εἰς = verso
+τὴν = il
+θάλασσαν = mare
+τῆς = di
+Γαλιλαίας = Galilea
+ἀνὰ = in
+μέσον = mezzo
+τῶν = al
+ὁρίων = territorio
+Δεκαπόλεως = della Decapoli
+  + Dove l’uomo liberato dalla Legione aveva raccontato di lui: {Mc 5,20|Δεκάπολις}. Allora lo pregarono di andarsene, ora gli portano un malato.
+
+## 32
+καὶ = e
+φέρουσιν = portano
+αὐτῷ = a lui
+κωφὸν = un sordo
+καὶ = e
+μογιλάλον = che parlava a stento
+  + Parola rarissima: nella Bibbia greca solo qui e in {Is 35,6|μογιλάλος}. È il segnale che indirizza il lettore verso quella profezia.
+καὶ = e
+παρακαλοῦσιν = pregano
+αὐτὸν = lui
+ἵνα = di
+ἐπιθῇ = imporre
+αὐτῷ = a lui
+τὴν = la
+χεῖρα = mano
+
+## 33
+καὶ = e
+ἀπολαβόμενος = presolo in disparte
+αὐτὸν = lui
+ἀπὸ = da
+τοῦ = la
+ὄχλου = folla
+κατ’ = in
+ἰδίαν = disparte
+  + Lo stesso farà con il cieco di Betsaida ({Mc 8,23}): i due racconti sono gemelli.
+ἔβαλεν = mise
+τοὺς = le
+δακτύλους = dita
+  + In {Es 8,15|δάκτυλος} i maghi d’Egitto riconoscono nei prodigi «il dito di Dio».
+αὐτοῦ = sue
+εἰς = in
+τὰ = gli
+ὦτα = orecchi
+αὐτοῦ = suoi, dell’uomo
+καὶ = e
+πτύσας = con la saliva; alla lettera «avendo sputato»
+  + Ancora in {Mc 8,23|πτύω} e {Gv 9,6|πτύω}. Svetonio racconta qualcosa di simile dell’imperatore Vespasiano (*Vespasiano* 7).
+ἥψατο = toccò
+τῆς = la
+γλώσσης = lingua
+αὐτοῦ = sua
+
+## 34
+καὶ = e
+ἀναβλέψας = alzati gli occhi
+  + Lo stesso gesto della moltiplicazione dei pani: {Mc 6,41|ἀναβλέπω}.
+εἰς = verso
+τὸν = il
+οὐρανὸν = cielo
+ἐστέναξεν = sospirò
+  + È il gemito di chi prega senza parole. In {Rm 8,22-23|στενάζω} geme tutta la creazione, in attesa di essere liberata.
+καὶ = e
+λέγει = dice
+αὐτῷ = a lui
+Εφφαθα = apriti; in aramaico
+  + Vedi {Mc 5,41|ταλιθα}. Parola corta e facile da leggere sulle labbra: la dice a un sordo.
+ὅ = che
+ἐστιν = è, cioè
+Διανοίχθητι = apriti del tutto
+  + Nella LXX si «aprono» così gli occhi e la mente: {2Re 6,17|διανοίγω}; e in {Lc 24,45|διανοίγω} il Risorto apre la mente ai discepoli.
+
+## 35
+καὶ = e
+ἠνοίγησαν = si aprirono
+  + Compie {Is 35,5|ἀνοίγω}: «si schiuderanno gli orecchi dei sordi».
+αὐτοῦ = suoi
+αἱ = gli
+ἀκοαί = orecchi, l’udito
+καὶ = e
+ἐλύθη = fu sciolto
+ὁ = il
+δεσμὸς = legame, nodo
+  + La malattia come una catena da cui si è liberati: la stessa immagine in {Lc 13,16|δεσμός}.
+τῆς = della
+γλώσσης = lingua
+αὐτοῦ = sua
+καὶ = e
+ἐλάλει = parlava
+ὀρθῶς = correttamente
+
+## 36
+καὶ = e
+διεστείλατο = ordinò
+αὐτοῖς = a loro
+ἵνα = di
+μηδενὶ = a nessuno
+λέγωσιν = dirlo
+  + Aprire la bocca a un muto e chiedere silenzio: il contrasto è voluto. Vedi {Mc 5,43|διαστέλλομαι}.
+ὅσον = quanto più
+δὲ = ma
+αὐτοῖς = a loro
+διεστέλλετο = lo proibiva; imperfetto, più volte
+αὐτοὶ = essi
+μᾶλλον = tanto più
+περισσότερον = ancora di più
+ἐκήρυσσον = proclamavano
+  + Come il lebbroso in {Mc 1,45|κηρύσσω}.
+
+## 37
+καὶ = e
+ὑπερπερισσῶς = oltre ogni misura
+  + Parola che si trova solo qui: Marco forza la lingua per dire uno stupore senza precedenti.
+ἐξεπλήσσοντο = erano colpiti, stupiti
+λέγοντες = dicendo
+Καλῶς = bene
+  + «Ha fatto bene ogni cosa» richiama {Gen 1,31|καλός}: Dio guardò tutto ciò che aveva fatto, «ed era molto bello».
+πάντα = ogni cosa
+πεποίηκεν = ha fatto
+καὶ = e, anzi
+τοὺς = i
+κωφοὺς = sordi
+ποιεῖ = fa
+ἀκούειν = udire
+καὶ = e
+ἀλάλους = i muti
+λαλεῖν = parlare

@@ -718,3 +718,81 @@
 ἀγορά | piazza, mercato | da ἀγείρω «radunare» | agorafobia
 ἀσθενέω | essere malato, debole | ἀ- privativo e σθένος «forza» | astenia
 κράσπεδον | orlo, frangia del mantello | - | -
+// --- capitolo 7 ---
+κοινός | comune; nel linguaggio della purità, profano, impuro | - | cenobio, epiceno
+ἄνιπτος | non lavato | ἀ- privativo e νίπτω «lavare» | -
+Ἰουδαῖος | giudeo, ebreo | da Ἰουδαία «Giudea» | giudeo
+πυγμή | pugno | stessa radice del latino *pugnus* | pigmeo, «alto un pugno»
+νίπτω | lavare, detto di una parte del corpo | - | -
+παράδοσις | tradizione, ciò che è trasmesso | da παραδίδωμι «consegnare» | dose, antidoto, da δίδωμι
+πρεσβύτερος | anziano, più vecchio | comparativo di πρέσβυς «vecchio» | prete, presbitero, presbite
+βαπτισμός | abluzione, immersione rituale | da βαπτίζω «immergere» | battesimo
+ποτήριον | calice, coppa | dalla radice di πίνω «bere» | -
+ξέστης | recipiente per liquidi, misura di circa mezzo litro | dal latino *sextarius* | sestario, dal latino
+χαλκίον | recipiente di rame | da χαλκός «rame, bronzo» | calcografia
+καλῶς | bene | da καλός «bello, buono» | calligrafia
+προφητεύω | profetizzare, parlare da profeta | da προφήτης «profeta» | profetico
+ὑποκριτής | ipocrita; in origine attore | da ὑποκρίνομαι «rispondere, recitare» | ipocrita
+λαός | popolo; nella LXX di solito Israele | - | laico, liturgia, Nicola
+χεῖλος | labbro | - | -
+τιμάω | onorare, stimare | da τιμή «onore, prezzo» | timocrazia, Timoteo
+πόρρω | lontano | da πρό «avanti» | -
+ἀπέχω | essere lontano; ricevere | ἀπό e ἔχω «avere, tenersi» | -
+μάτην | invano, inutilmente | - | -
+σέβομαι | venerare, adorare | - | Sebastiano, da σεβαστός «venerabile»
+διδασκαλία | insegnamento, dottrina | da διδάσκω «insegnare» | didascalia
+ἔνταλμα | precetto | da ἐντέλλομαι «comandare» | -
+ἐντολή | comandamento | da ἐντέλλομαι «comandare» | -
+τηρέω | osservare, custodire | - | -
+κακολογέω | maledire, parlare male di | κακός «cattivo» e λέγω «dire» | -
+θάνατος | morte | - | tanatologia, eutanasia
+τελευτάω | finire, morire | da τέλος «fine» | teleologia
+Κορβᾶν | offerta consacrata a Dio | ebraico *qorbān*, da «avvicinare» | -
+δῶρον | dono, offerta | dalla radice di δίδωμι «dare» | Teodoro, Isidoro, Pandora
+ἀκυρόω | rendere nullo | ἀ- privativo e κῦρος «autorità, validità» | -
+παρόμοιος | simile, dello stesso genere | παρά e ὅμοιος «simile» | omologo, omogeneo
+ἔξωθεν | da fuori | da ἔξω «fuori» | -
+κοινόω | rendere comune, contaminare | da κοινός «comune» | cenobio
+ἀσύνετος | senza intelligenza, che non comprende | ἀ- privativo e συνετός «intelligente» | -
+νοέω | comprendere, riflettere | da νοῦς «mente» | noetico, paranoia
+κοιλία | ventre | da κοῖλος «cavo» | celiaco, celoma
+ἀφεδρών | latrina | ἀπό ed ἕδρα «sedile» | da ἕδρα: cattedra, poliedro
+βρῶμα | cibo | dalla radice di βιβρώσκω «divorare» | -
+ἔσωθεν | da dentro | da ἔσω «dentro» | esoterico, da ἐσώτερος «più interno»
+διαλογισμός | ragionamento, pensiero, proposito | da διαλογίζομαι «ragionare» | -
+κακός | cattivo, malvagio | - | cacofonia, cachessia
+πορνεία | impurità, unione sessuale illecita | da πόρνη «prostituta» | pornografia
+κλοπή | furto | da κλέπτω «rubare» | cleptomane
+φόνος | omicidio | dalla radice di θείνω «colpire» | -
+μοιχεία | adulterio | da μοιχός «adultero» | -
+πλεονεξία | avidità, voglia di avere sempre di più | πλέον «di più» ed ἔχω «avere» | pleonasmo, da πλέον
+πονηρία | malvagità | da πονηρός «malvagio» | -
+δόλος | inganno | parente del latino *dolus* | dolo, attraverso il latino
+ἀσέλγεια | dissolutezza, sfrenatezza | - | -
+ὀφθαλμός | occhio | dalla radice di ὄψομαι «vedere» | oftalmologo, oftalmico
+πονηρός | cattivo, malvagio | da πόνος «fatica» | -
+ὑπερηφανία | superbia | da ὑπερήφανος «superbo» | -
+ἀφροσύνη | stoltezza, mancanza di senno | ἀ- privativo e φρήν «mente» | frenesia, da φρήν
+λανθάνω | restare nascosto, sfuggire | parente del latino *lateo* | letargo; Lete, il fiume dell’oblio
+Ἑλληνίς | greca, di lingua e cultura greca | da Ἕλλην «greco» | ellenico, ellenismo
+Συροφοινίκισσα | sirofenicia, della Fenicia di Siria | Συρία e Φοινίκη | -
+γένος | stirpe, nascita, specie | stessa radice del latino *genus* | genealogia, eugenetica
+κυνάριον | cagnolino | diminutivo di κύων «cane», parente del latino *canis* | cinofilo, cinico
+τράπεζα | tavola | da τετρα- «quattro» e πέζα «piede» | trapezio
+ψίξ | briciola | - | -
+ἀνά | su, lungo; ἀνὰ μέσον, «in mezzo a» | - | anatomia, analisi
+κωφός | sordo, muto | - | -
+μογιλάλος | che parla a fatica, balbuziente | μόγις «a stento» e λαλέω «parlare» | -
+ἀπολαμβάνω | prendere in disparte; ricevere in cambio | ἀπό e λαμβάνω «prendere» | -
+δάκτυλος | dito | - | dattilografo, pterodattilo, dattero
+πτύω | sputare | voce imitativa, come il latino *spuo* | -
+γλῶσσα | lingua | - | glossario, poliglotta
+στενάζω | sospirare, gemere | da στένω «gemere» | -
+εφφαθα | apriti | aramaico, dalla radice *ptḥ* «aprire» | -
+διανοίγω | aprire del tutto | διά e ἀνοίγω «aprire» | -
+ἀνοίγω | aprire | - | -
+δεσμός | legame, catena | da δέω «legare» | -
+ὀρθῶς | correttamente, bene | da ὀρθός «diritto» | ortografia, ortodosso, ortopedia
+περισσότερον | ancora di più | da περισσός «sovrabbondante» | -
+ὑπερπερισσῶς | oltre ogni misura | ὑπέρ e περισσός «sovrabbondante» | -
+ἄλαλος | muto, che non parla | ἀ- privativo e λαλέω «parlare» | -

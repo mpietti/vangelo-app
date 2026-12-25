@@ -93,6 +93,7 @@ async function leggiSettanta() {
 const EQUIVALENZE = { 'δείκνυμι': 'δεικνυω', 'Μωϋσῆς': 'μωσευς', 'τεσσεράκοντα': 'τεσσαρακοντα', 'ἔσθω': ['εσθιω', 'φαγω'], 'ἐσθίω': ['εσθιω', 'φαγω'], 'Δαυίδ': 'δαβιδ', 'Ἠλίας': ['ηλιου', 'ηλιας'],
   'ἕνεκεν': 'ενεκα', 'ὀψία': 'οψιος', 'ἔννυχα': 'εννυχος', 'ἅλα': 'αλας', 'μεγιστάν': 'μεγιστανες',
   'ἀλάβαστρος': 'αλαβαστρον', 'ἐξουδενέω': 'εξουδενοω',
+  'Πέτρος': '-', // nella LXX c'è solo il nome comune «pietra»
   // La LXX li divide in più voci, MorphGNT li tiene uniti.
   'λέγω': ['λεγω', 'επω', 'ερεω', 'ερεω.1', 'ερω'], 'ἅπτω': ['απτω', 'απτομαι'],
   'ἐγώ': 'εγω εμου εμοι εμε μου μοι με ημεις ημων ημιν ημας'.split(' '),
@@ -103,7 +104,11 @@ export async function chiaviLxx() {
   const js = await prendi('lxx', 'gntLookups.js');
   const mappa = new Map();
   for (const m of js.matchAll(/"([^"]+)"\s*:\s*"([^"]+)"/g)) mappa.set(m[1].normalize('NFC'), m[2].replace(/\.$/, ''));
-  return lemma => [EQUIVALENZE[lemma] ?? mappa.get(lemma) ?? senzaSegni(lemma)].flat();
+  // Gli omografi hanno un numero in coda (μογιλαλος.1): se la chiave semplice non esiste, si prendono quelle numerate.
+  const { conteggi } = await settanta();
+  const esistenti = k => conteggi.has(k) ? [k] : [1, 2, 3].map(n => `${k}.${n}`).filter(x => conteggi.has(x));
+  return lemma => [EQUIVALENZE[lemma] ?? mappa.get(lemma) ?? senzaSegni(lemma)].flat()
+    .flatMap(k => { const e = esistenti(k); return e.length ? e : [k]; });
 }
 
 export async function versettiEbraici() {
