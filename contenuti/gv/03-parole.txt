@@ -1,0 +1,791 @@
+// Schede delle parole, capitolo 3
+
+## 1
+Ἦν = c’era
+δὲ = e
+ἄνθρωπος = un uomo
+ἐκ = dei
+τῶν = -
+Φαρισαίων = farisei
+Νικόδημος = Nicodemo
+  + Torna due volte: difende Gesù davanti ai colleghi ({Gv 7,50|Νικόδημος}) e ne prepara la sepoltura ({Gv 19,39|Νικόδημος}). Lo conosce solo questo Vangelo.
+ὄνομα = nome
+αὐτῷ = a lui
+ἄρχων = capo
+  + Un membro del sinedrio, il consiglio che governava la vita religiosa e giudiziaria.
+τῶν = dei
+Ἰουδαίων = Giudei
+
+## 2
+οὗτος = questi
+ἦλθεν = venne
+πρὸς = da
+αὐτὸν = lui
+νυκτὸς = di notte
+  + Per prudenza, o per parlare con calma: i maestri studiavano anche di notte. Ma in Giovanni la notte è più di un’ora del giorno: quando esce Giuda, «era notte» ({Gv 13,30|νύξ}). Nicodemo dalla notte va verso la luce.
+καὶ = e
+εἶπεν = disse
+αὐτῷ = a lui
+Ῥαββί = Rabbì
+οἴδαμεν = sappiamo
+  + Comincia da «noi sappiamo». Gesù gli mostrerà quello che non sa.
+ὅτι = che
+ἀπὸ = da
+θεοῦ = Dio
+ἐλήλυθας = sei venuto
+διδάσκαλος = come maestro
+οὐδεὶς = nessuno
+γὰρ = infatti
+δύναται = può
+ταῦτα = questi
+τὰ = -
+σημεῖα = segni
+ποιεῖν = fare
+ἃ = che
+σὺ = tu
+ποιεῖς = fai
+ἐὰν = se
+μὴ = non
+ᾖ = sia
+ὁ = -
+θεὸς = Dio
+μετ’ = con
+αὐτοῦ = lui
+
+## 3
+ἀπεκρίθη = rispose
+Ἰησοῦς = Gesù
+καὶ = e
+εἶπεν = disse
+αὐτῷ = a lui
+Ἀμὴν = amen, in verità
+ἀμὴν = in verità
+λέγω = dico
+σοι = a te
+ἐὰν = se
+μή = non
+τις = qualcuno
+γεννηθῇ = nasce
+ἄνωθεν = dall’alto, di nuovo
+  ? «Dall’alto» o «di nuovo»?
+  - «Dall’alto»: è il senso che la parola ha negli altri passi di Giovanni ({Gv 3,31|ἄνωθεν}; {Gv 19,11|ἄνωθεν}), e si accorda con «nati da Dio» di {Gv 1,13|γεννάω}.
+  - «Di nuovo»: così la capisce Nicodemo, che parla di nascere una seconda volta.
+  ~ La parola ha tutti e due i sensi, e il dialogo gioca su questo: Nicodemo sente il secondo, Gesù intende soprattutto il primo. È un doppio senso possibile solo in greco.
+  > Segue la prima.
+οὐ = non
+δύναται = può
+ἰδεῖν = vedere
+τὴν = il
+βασιλείαν = regno
+  + «Regno di Dio», così frequente negli altri Vangeli, in Giovanni compare solo qui e al versetto 5. Di solito dice «vita».
+τοῦ = di
+θεοῦ = Dio
+
+## 4
+λέγει = dice
+πρὸς = a
+αὐτὸν = lui
+ὁ = -
+Νικόδημος = Nicodemo
+Πῶς = come
+δύναται = può
+ἄνθρωπος = un uomo
+γεννηθῆναι = nascere
+γέρων = vecchio
+ὤν = essendo
+μὴ = forse
+  + La particella aspetta la risposta «no». Nicodemo prende la frase alla lettera: il malinteso è il modo in cui Giovanni fa avanzare i dialoghi.
+δύναται = può
+εἰς = nel
+τὴν = -
+κοιλίαν = grembo
+τῆς = della
+μητρὸς = madre
+αὐτοῦ = sua
+δεύτερον = una seconda volta
+εἰσελθεῖν = entrare
+καὶ = e
+γεννηθῆναι = nascere
+
+## 5
+ἀπεκρίθη = rispose
+Ἰησοῦς = Gesù
+Ἀμὴν = amen, in verità
+ἀμὴν = in verità
+λέγω = dico
+σοι = a te
+ἐὰν = se
+μή = non
+τις = qualcuno
+γεννηθῇ = nasce
+ἐξ = da
+ὕδατος = acqua
+  ? Che cosa vuol dire «da acqua»?
+  - Il battesimo cristiano, in cui l’acqua e lo Spirito agiscono insieme. È la lettura di tutta la tradizione antica.
+  - La purificazione promessa dai profeti: «vi aspergerò con acqua pura… metterò dentro di voi uno spirito nuovo» ({Ez 36,25-27|ὕδωρ}). È ciò che Nicodemo poteva capire subito.
+  - La nascita naturale, distinta da quella dello Spirito: è l’idea di alcuni commentatori moderni.
+  ~ Le prime due letture stanno bene insieme: il battesimo compie la promessa di Ezechiele.
+  > Il testo resta aperto; la frase è quella che la Chiesa legge a proposito del battesimo.
+καὶ = e
+πνεύματος = Spirito
+οὐ = non
+δύναται = può
+εἰσελθεῖν = entrare
+εἰς = nel
+τὴν = -
+βασιλείαν = regno
+τοῦ = di
+θεοῦ = Dio
+
+## 6
+τὸ = ciò che
+γεγεννημένον = è nato
+ἐκ = da
+τῆς = la
+σαρκὸς = carne
+σάρξ = carne
+  + Non il corpo contro l’anima: «carne» è la vita umana lasciata a se stessa, fragile e mortale, come in {Gv 1,14|σάρξ}.
+ἐστιν = è
+καὶ = e
+τὸ = ciò che
+γεγεννημένον = è nato
+ἐκ = dallo
+τοῦ = -
+πνεύματος = Spirito
+πνεῦμά = spirito
+ἐστιν = è
+
+## 7
+μὴ = non
+θαυμάσῃς = meravigliarti
+ὅτι = che
+εἶπόν = dissi
+σοι = a te
+Δεῖ = bisogna
+ὑμᾶς = che voi
+  + Il discorso passa al plurale: attraverso Nicodemo parla a tutti.
+γεννηθῆναι = nasciate
+ἄνωθεν = dall’alto, di nuovo
+
+## 8
+τὸ = il
+πνεῦμα = vento, Spirito
+  + In greco, come in ebraico (*rûaḥ*), «vento» e «spirito» sono la stessa parola. Il vento non si vede, ma se ne vedono gli effetti. Vedi {Qo 11,5|πνεῦμα}.
+ὅπου = dove
+θέλει = vuole
+πνεῖ = soffia
+  + Il verbo ha la stessa radice di πνεῦμα: «lo spirito spira».
+καὶ = e
+τὴν = la
+φωνὴν = voce
+  + La «voce» del vento, cioè il suo rumore; anche questa parola ha due sensi.
+αὐτοῦ = di lui
+ἀκούεις = odi
+ἀλλ’ = ma
+οὐκ = non
+οἶδας = sai
+πόθεν = da dove
+ἔρχεται = viene
+καὶ = e
+ποῦ = dove
+ὑπάγει = va
+οὕτως = così
+ἐστὶν = è
+πᾶς = chiunque
+ὁ = -
+γεγεννημένος = è nato
+ἐκ = dallo
+τοῦ = -
+πνεύματος = Spirito
+
+## 9
+ἀπεκρίθη = rispose
+Νικόδημος = Nicodemo
+καὶ = e
+εἶπεν = disse
+αὐτῷ = a lui
+Πῶς = come
+  + È l’ultima parola di Nicodemo in questa scena: una domanda. Da qui parla solo Gesù.
+δύναται = possono
+ταῦτα = queste cose
+γενέσθαι = avvenire
+
+## 10
+ἀπεκρίθη = rispose
+Ἰησοῦς = Gesù
+καὶ = e
+εἶπεν = disse
+αὐτῷ = a lui
+Σὺ = tu
+εἶ = sei
+ὁ = il
+διδάσκαλος = maestro
+  + Con l’articolo: «il» maestro, quello riconosciuto. Avrebbe dovuto ricordare le ossa di {Ez 37,9-10|πνεῦμα}, che riprendono vita per il soffio di Dio.
+τοῦ = di
+Ἰσραὴλ = Israele
+καὶ = e
+ταῦτα = queste cose
+οὐ = non
+γινώσκεις = conosci
+
+## 11
+ἀμὴν = amen, in verità
+ἀμὴν = in verità
+λέγω = dico
+σοι = a te
+ὅτι = che
+ὃ = ciò che
+οἴδαμεν = sappiamo
+  + Al «noi sappiamo» di Nicodemo risponde un altro «noi». Molti vi sentono anche la voce della comunità cristiana che discute con la sinagoga.
+λαλοῦμεν = diciamo
+καὶ = e
+ὃ = ciò che
+ἑωράκαμεν = abbiamo visto
+μαρτυροῦμεν = testimoniamo
+καὶ = e
+τὴν = la
+μαρτυρίαν = testimonianza
+ἡμῶν = nostra
+οὐ = non
+λαμβάνετε = accogliete
+
+## 12
+εἰ = se
+τὰ = le cose
+ἐπίγεια = terrene
+  + Simile a {Sap 9,16}: a fatica comprendiamo le cose della terra, chi può rintracciare quelle del cielo?
+εἶπον = dissi
+ὑμῖν = a voi
+καὶ = e
+οὐ = non
+πιστεύετε = credete
+πῶς = come
+ἐὰν = se
+εἴπω = dirò
+ὑμῖν = a voi
+τὰ = le cose
+ἐπουράνια = celesti
+πιστεύσετε = crederete
+
+## 13
+καὶ = e
+οὐδεὶς = nessuno
+ἀναβέβηκεν = è salito
+  + Risponde a {Pr 30,4|ἀναβαίνω}: «chi è salito al cielo e ne è disceso?». Nel giudaismo si raccontavano viaggi in cielo di Enoch o di Mosè: per Giovanni conta solo chi dal cielo è venuto.
+εἰς = al
+τὸν = -
+οὐρανὸν = cielo
+εἰ = se
+μὴ = non
+ὁ = colui che
+ἐκ = dal
+τοῦ = -
+οὐρανοῦ = cielo
+καταβάς = è disceso
+ὁ = il
+υἱὸς = Figlio
+τοῦ = dell’
+ἀνθρώπου = uomo
+  + Molti manoscritti aggiungono «che è nel cielo». I più antichi non lo hanno.
+
+## 14
+καὶ = e
+καθὼς = come
+Μωϋσῆς = Mosè
+ὕψωσεν = innalzò
+τὸν = il
+ὄφιν = serpente
+  + Il racconto è in {Nm 21,8-9|ὄφις}: chi era stato morso guardava il serpente di bronzo e viveva. {Sap 16,6-7} spiega che a salvare non era l’oggetto, ma Dio.
+ἐν = nel
+τῇ = -
+ἐρήμῳ = deserto
+οὕτως = così
+ὑψωθῆναι = essere innalzato
+  + Due sensi: essere alzati sulla croce ed essere esaltati nella gloria. Per Giovanni sono un solo movimento: {Gv 8,28|ὑψόω}; {Gv 12,32-33|ὑψόω}. Del servo si dice in {Is 52,13|ὑψόω}: «sarà innalzato».
+δεῖ = bisogna
+  + «Bisogna»: è la necessità del piano di Dio, come in {Mc 8,31|δεῖ}.
+τὸν = il
+υἱὸν = Figlio
+τοῦ = dell’
+ἀνθρώπου = uomo
+
+## 15
+ἵνα = affinché
+πᾶς = chiunque
+ὁ = -
+πιστεύων = crede
+ἐν = in
+αὐτῷ = lui
+ἔχῃ = abbia
+ζωὴν = vita
+  + È la prima volta che si legge «vita eterna». In Giovanni non comincia dopo la morte: chi crede l’ha già ({Gv 5,24|ζωή}).
+αἰώνιον = eterna
+
+## 16
+Οὕτως = così, tanto
+  + Vuol dire «in questo modo» e anche «a tal punto»: il modo e la misura dell’amore.
+γὰρ = infatti
+ἠγάπησεν = amò
+  + È la prima volta che il Vangelo parla dell’amore di Dio, e l’oggetto è il mondo, non soltanto Israele o i credenti. L’aoristo indica un fatto preciso: la croce.
+ὁ = -
+θεὸς = Dio
+τὸν = il
+κόσμον = mondo
+ὥστε = che
+τὸν = il
+υἱὸν = Figlio
+τὸν = -
+μονογενῆ = unigenito
+  + Risuona la storia di Abramo, che non risparmia il figlio amato: {Gen 22,2|ἀγαπάω}. Vedi {Gv 1,14|μονογενής}.
+ἔδωκεν = diede
+  + «Dare» comprende la venuta nel mondo e la morte. Paolo dice «lo ha consegnato»: {Rm 8,32|παραδίδωμι}.
+ἵνα = affinché
+πᾶς = chiunque
+ὁ = -
+πιστεύων = crede
+εἰς = in
+αὐτὸν = lui
+μὴ = non
+ἀπόληται = si perda
+ἀλλὰ = ma
+ἔχῃ = abbia
+ζωὴν = vita
+αἰώνιον = eterna
+
+## 17
+οὐ = non
+γὰρ = infatti
+ἀπέστειλεν = mandò
+ὁ = -
+θεὸς = Dio
+τὸν = il
+υἱὸν = Figlio
+εἰς = nel
+τὸν = -
+κόσμον = mondo
+ἵνα = affinché
+κρίνῃ = giudicasse, condannasse
+  + Il verbo vale «giudicare» e, come qui, «condannare».
+τὸν = il
+κόσμον = mondo
+ἀλλ’ = ma
+ἵνα = affinché
+σωθῇ = fosse salvato
+ὁ = il
+κόσμος = mondo
+δι’ = per mezzo di
+αὐτοῦ = lui
+
+## 18
+ὁ = chi
+πιστεύων = crede
+εἰς = in
+αὐτὸν = lui
+οὐ = non
+κρίνεται = è giudicato
+ὁ = chi
+δὲ = ma
+μὴ = non
+πιστεύων = crede
+ἤδη = già
+κέκριται = è stato giudicato
+  + Perfetto: il giudizio c’è già stato. Non è una sentenza che arriva da fuori: è la conseguenza di una scelta.
+ὅτι = perché
+μὴ = non
+πεπίστευκεν = ha creduto
+εἰς = nel
+τὸ = -
+ὄνομα = nome
+τοῦ = dell’
+μονογενοῦς = unigenito
+υἱοῦ = Figlio
+τοῦ = di
+θεοῦ = Dio
+
+## 19
+αὕτη = questo
+δέ = e
+ἐστιν = è
+ἡ = il
+κρίσις = giudizio
+  + Vuol dire «giudizio», ma prima ancora «separazione»: davanti alla luce ognuno si mette da una parte o dall’altra.
+ὅτι = che
+τὸ = la
+φῶς = luce
+ἐλήλυθεν = è venuta
+εἰς = nel
+τὸν = -
+κόσμον = mondo
+καὶ = e
+ἠγάπησαν = amarono
+οἱ = gli
+ἄνθρωποι = uomini
+μᾶλλον = di più
+τὸ = la
+σκότος = tenebra
+ἢ = che
+τὸ = la
+φῶς = luce
+ἦν = erano
+γὰρ = infatti
+αὐτῶν = di loro
+πονηρὰ = malvagie
+τὰ = le
+ἔργα = opere
+
+## 20
+πᾶς = chiunque
+γὰρ = infatti
+ὁ = -
+φαῦλα = cose cattive
+πράσσων = fa
+μισεῖ = odia
+τὸ = la
+φῶς = luce
+καὶ = e
+οὐκ = non
+ἔρχεται = viene
+πρὸς = verso
+τὸ = la
+φῶς = luce
+ἵνα = affinché
+μὴ = non
+ἐλεγχθῇ = siano smascherate
+  + Il verbo del portare alla luce una colpa. In {Gv 16,8|ἐλέγχω} sarà il compito dello Spirito.
+τὰ = le
+ἔργα = opere
+αὐτοῦ = sue
+
+## 21
+ὁ = chi
+δὲ = ma
+ποιῶν = fa
+τὴν = la
+ἀλήθειαν = verità
+  + «Fare la verità» è un modo di dire ebraico: agire con fedeltà. È in {Tb 4,6|ἀλήθεια} e nei testi di Qumran. La verità non solo si pensa, si fa.
+ἔρχεται = viene
+πρὸς = verso
+τὸ = la
+φῶς = luce
+ἵνα = affinché
+φανερωθῇ = siano manifestate
+αὐτοῦ = di lui
+τὰ = le
+ἔργα = opere
+ὅτι = che
+ἐν = in
+θεῷ = Dio
+ἐστιν = sono
+εἰργασμένα = state compiute
+
+## 22
+Μετὰ = dopo
+ταῦτα = queste cose
+ἦλθεν = venne
+ὁ = -
+Ἰησοῦς = Gesù
+καὶ = e
+οἱ = i
+μαθηταὶ = discepoli
+αὐτοῦ = di lui
+εἰς = nella
+τὴν = -
+Ἰουδαίαν = Giudea
+γῆν = terra
+καὶ = e
+ἐκεῖ = là
+διέτριβεν = si tratteneva
+μετ’ = con
+αὐτῶν = loro
+καὶ = e
+ἐβάπτιζεν = battezzava
+  + Solo Giovanni dice che Gesù battezzava; {Gv 4,2|βαπτίζω} preciserà che lo facevano i discepoli. Per un certo periodo i due gruppi furono attivi insieme.
+
+## 23
+ἦν = era
+δὲ = e
+καὶ = anche
+ὁ = -
+Ἰωάννης = Giovanni
+βαπτίζων = battezzando
+ἐν = a
+Αἰνὼν = Ennon
+  + Il nome vuol dire «sorgenti». Il luogo è incerto: forse nella valle del Giordano, forse in Samaria.
+ἐγγὺς = vicino
+τοῦ = a
+Σαλείμ = Salim
+ὅτι = perché
+ὕδατα = acque
+πολλὰ = molte
+ἦν = erano
+ἐκεῖ = là
+καὶ = e
+παρεγίνοντο = arrivavano
+καὶ = e
+ἐβαπτίζοντο = venivano battezzati
+
+## 24
+οὔπω = non ancora
+γὰρ = infatti
+ἦν = era
+βεβλημένος = stato gettato
+εἰς = nella
+τὴν = -
+φυλακὴν = prigione
+  + Marco fa cominciare la predicazione di Gesù dopo l’arresto del Battista ({Mc 1,14|παραδίδωμι}). Giovanni avverte il lettore che qui si racconta ciò che venne prima.
+ὁ = -
+Ἰωάννης = Giovanni
+
+## 25
+Ἐγένετο = nacque
+οὖν = dunque
+ζήτησις = una discussione
+ἐκ = dai
+τῶν = -
+μαθητῶν = discepoli
+Ἰωάννου = di Giovanni
+μετὰ = con
+Ἰουδαίου = un Giudeo
+  + Alcuni manoscritti antichi, come P66 e il Sinaitico, hanno il plurale: «con dei Giudei».
+περὶ = riguardo a
+καθαρισμοῦ = purificazione
+
+## 26
+καὶ = e
+ἦλθον = vennero
+πρὸς = da
+τὸν = -
+Ἰωάννην = Giovanni
+καὶ = e
+εἶπαν = dissero
+αὐτῷ = a lui
+Ῥαββί = Rabbì
+ὃς = colui che
+ἦν = era
+μετὰ = con
+σοῦ = te
+πέραν = al di là
+τοῦ = del
+Ἰορδάνου = Giordano
+ᾧ = al quale
+σὺ = tu
+μεμαρτύρηκας = hai reso testimonianza
+ἴδε = ecco
+οὗτος = questi
+βαπτίζει = battezza
+καὶ = e
+πάντες = tutti
+  + L’esagerazione della gelosia: «tutti vanno da lui».
+ἔρχονται = vengono
+πρὸς = da
+αὐτόν = lui
+
+## 27
+ἀπεκρίθη = rispose
+Ἰωάννης = Giovanni
+καὶ = e
+εἶπεν = disse
+Οὐ = non
+δύναται = può
+ἄνθρωπος = un uomo
+λαμβάνειν = prendere
+οὐδὲ = nemmeno
+ἓν = una cosa
+ἐὰν = se
+μὴ = non
+ᾖ = sia
+δεδομένον = dato
+αὐτῷ = a lui
+ἐκ = dal
+τοῦ = -
+οὐρανοῦ = cielo
+
+## 28
+αὐτοὶ = voi stessi
+ὑμεῖς = voi
+μοι = a me
+μαρτυρεῖτε = testimoniate
+ὅτι = che
+εἶπον = dissi
+Οὐκ = non
+εἰμὶ = sono
+ἐγὼ = io
+ὁ = il
+χριστός = Cristo
+ἀλλ’ = ma
+ὅτι = che
+Ἀπεσταλμένος = mandato
+εἰμὶ = sono
+ἔμπροσθεν = davanti
+ἐκείνου = a lui
+
+## 29
+ὁ = colui che
+ἔχων = ha
+τὴν = la
+νύμφην = sposa
+νυμφίος = sposo
+  + Nell’Antico Testamento lo sposo d’Israele è Dio stesso: {Is 62,5|νυμφίος}; {Os 2,18}. Vedi anche {Mc 2,19|νυμφίος}.
+ἐστίν = è
+ὁ = l’
+δὲ = ma
+φίλος = amico
+  + L’amico dello sposo preparava le nozze, accompagnava la sposa e poi si faceva da parte.
+τοῦ = dello
+νυμφίου = sposo
+ὁ = che
+ἑστηκὼς = sta lì
+καὶ = e
+ἀκούων = ascolta
+αὐτοῦ = lui
+χαρᾷ = di gioia
+  + «Rallegrarsi di gioia» è un modo ebraico per dire «gioire profondamente».
+χαίρει = gioisce
+διὰ = per
+τὴν = la
+φωνὴν = voce
+τοῦ = dello
+νυμφίου = sposo
+αὕτη = questa
+οὖν = dunque
+ἡ = la
+χαρὰ = gioia
+ἡ = -
+ἐμὴ = mia
+πεπλήρωται = si è compiuta
+
+## 30
+ἐκεῖνον = lui
+δεῖ = bisogna
+αὐξάνειν = crescere
+  + Sono le ultime parole del Battista in questo Vangelo. I due verbi si usavano anche per la luce degli astri che crescono e calano.
+ἐμὲ = me
+δὲ = invece
+ἐλαττοῦσθαι = diminuire
+
+## 31
+Ὁ = colui che
+ἄνωθεν = dall’alto
+ἐρχόμενος = viene
+  ? Chi parla da qui fino al versetto 36?
+  - Ancora il Battista: il testo non segnala nessun cambio.
+  - L’evangelista, che riflette su ciò che ha raccontato, come forse già ai versetti 16-21.
+  ~ I manoscritti non avevano virgolette, e in Giovanni le parole di Gesù, del Battista e dell’autore si somigliano molto. Il contenuto non cambia; cambia chi lo dice.
+  > Chiude le virgolette al versetto 30: da qui parla l’evangelista.
+ἐπάνω = al di sopra
+πάντων = di tutti
+ἐστίν = è
+ὁ = colui che
+ὢν = è
+ἐκ = dalla
+τῆς = -
+γῆς = terra
+ἐκ = dalla
+τῆς = -
+γῆς = terra
+ἐστιν = è
+καὶ = e
+ἐκ = dalla
+τῆς = -
+γῆς = terra
+λαλεῖ = parla
+ὁ = colui che
+ἐκ = dal
+τοῦ = -
+οὐρανοῦ = cielo
+ἐρχόμενος = viene
+ἐπάνω = al di sopra
+πάντων = di tutti
+ἐστίν = è
+
+## 32
+ὃ = ciò che
+ἑώρακεν = ha visto
+καὶ = e
+ἤκουσεν = udì
+τοῦτο = questo
+μαρτυρεῖ = testimonia
+καὶ = e
+τὴν = la
+μαρτυρίαν = testimonianza
+αὐτοῦ = di lui
+οὐδεὶς = nessuno
+λαμβάνει = accoglie
+
+## 33
+ὁ = colui che
+λαβὼν = ha accolto
+αὐτοῦ = di lui
+τὴν = la
+μαρτυρίαν = testimonianza
+ἐσφράγισεν = ha messo il sigillo
+  + Come si firma un documento con il sigillo: chi crede conferma di persona che Dio dice il vero.
+ὅτι = che
+ὁ = -
+θεὸς = Dio
+ἀληθής = veritiero
+ἐστιν = è
+
+## 34
+ὃν = colui che
+γὰρ = infatti
+ἀπέστειλεν = mandò
+ὁ = -
+θεὸς = Dio
+τὰ = le
+ῥήματα = parole
+τοῦ = di
+θεοῦ = Dio
+λαλεῖ = dice
+οὐ = non
+γὰρ = infatti
+ἐκ = da
+μέτρου = misura
+  + Un commento ebraico più tardo dice che sui profeti lo Spirito riposava «a misura». Su Gesù è senza misura.
+δίδωσιν = dà
+  + Chi dà lo Spirito? Il Padre al Figlio, oppure il Figlio ai credenti: il greco permette entrambe le letture.
+τὸ = lo
+πνεῦμα = Spirito
+
+## 35
+ὁ = il
+πατὴρ = Padre
+ἀγαπᾷ = ama
+τὸν = il
+υἱόν = Figlio
+καὶ = e
+πάντα = tutto
+δέδωκεν = ha dato
+ἐν = nella
+τῇ = -
+χειρὶ = mano
+  + Vedi {Gv 13,3|χείρ}: è con questa certezza che Gesù si metterà a lavare i piedi.
+αὐτοῦ = di lui
+
+## 36
+ὁ = chi
+πιστεύων = crede
+εἰς = nel
+τὸν = -
+υἱὸν = Figlio
+ἔχει = ha
+ζωὴν = vita
+αἰώνιον = eterna
+ὁ = chi
+δὲ = ma
+ἀπειθῶν = non obbedisce
+  + Il contrario di «credere» qui non è «dubitare», ma «non obbedire»: la fede è un’adesione della vita.
+τῷ = al
+υἱῷ = Figlio
+οὐκ = non
+ὄψεται = vedrà
+ζωήν = vita
+ἀλλ’ = ma
+ἡ = l’
+ὀργὴ = ira
+  + L’unica volta che Giovanni parla dell’«ira» di Dio. Non è uno scatto, ma lo stato di chi resta lontano dalla vita.
+τοῦ = di
+θεοῦ = Dio
+μένει = rimane
+ἐπ’ = su
+αὐτόν = di lui

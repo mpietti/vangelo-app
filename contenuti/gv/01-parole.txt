@@ -1,0 +1,1043 @@
+// Schede delle parole, capitolo 1
+
+## 1
+Ἐν = in
+ἀρχῇ = principio
+  + Le prime due parole della Bibbia greca: {Gen 1,1|ἀρχή}. Marco apre con lo stesso nome, ma per lui è l’inizio dell’annuncio ({Mc 1,1|ἀρχή}); qui si risale a prima della creazione.
+ἦν = era
+  + Imperfetto: durava già. Al versetto 3 tutto il resto «venne all’esistenza» (ἐγένετο), il Verbo no.
+ὁ = il
+λόγος = Verbo, la Parola
+  + In greco vale parola, discorso, ragione. Nella Bibbia Dio crea parlando ({Sal 33,6|λόγος}) e la sua parola compie ciò per cui è mandata ({Is 55,11}). Come titolo di Gesù torna in {1Gv 1,1|λόγος} e {Ap 19,13|λόγος}.
+καὶ = e
+ὁ = il
+λόγος = Verbo
+ἦν = era
+πρὸς = presso, rivolto verso
+  + Con l’accusativo indica di solito un movimento o un rivolgersi: non solo «accanto», ma in relazione. Al versetto 18 l’immagine sarà quella del petto del Padre.
+τὸν = -
+θεόν = Dio
+καὶ = e
+θεὸς = Dio
+  ? Perché qui manca l’articolo, che poco prima c’era?
+  - Perché è il predicato messo prima del verbo, dove in greco l’articolo spesso cade: il Verbo è Dio, della stessa natura di colui presso il quale sta.
+  - Perché sarebbe generico: «un dio», un essere divino. È una traduzione rara, che quasi tutti gli studiosi respingono.
+  ~ Senza articolo la frase dice che il Verbo è Dio e insieme che non è la stessa persona del Padre. Con l’articolo i due si confonderebbero. Alla fine del Vangelo Tommaso dirà «Dio mio» con l’articolo: {Gv 20,28|θεός}.
+  > Segue la prima.
+ἦν = era
+ὁ = il
+λόγος = Verbo
+
+## 2
+οὗτος = questi, egli
+ἦν = era
+ἐν = in
+ἀρχῇ = principio
+πρὸς = presso
+τὸν = -
+θεόν = Dio
+
+## 3
+πάντα = tutto
+  + Come in {1Cor 8,6|πᾶς} e {Col 1,16|πᾶς}: tutto, senza eccezioni, viene per mezzo del Figlio.
+δι’ = per mezzo di
+  + Il Verbo non è uno strumento accanto a Dio. In {Pr 8,30} la Sapienza è presente alla creazione come artefice.
+αὐτοῦ = lui
+ἐγένετο = venne all’esistenza, fu fatto
+  + Lo stesso verbo ritorna in {Gen 1,3|γίνομαι}: «sia la luce, e la luce fu».
+καὶ = e
+χωρὶς = senza
+αὐτοῦ = di lui
+ἐγένετο = venne all’esistenza
+οὐδὲ = neppure
+ἕν = una cosa
+ὃ = ciò che
+  ? Dove finisce la frase: prima o dopo «ciò che è venuto all’esistenza»?
+  - Dopo: «senza di lui non fu fatto nulla di ciò che esiste». È la divisione divenuta comune dal IV secolo.
+  - Prima: «senza di lui non fu fatto nulla. Ciò che è venuto all’esistenza in lui era vita». È la divisione più antica fra gli scrittori cristiani, seguita dall’edizione SBL.
+  ~ I manoscritti più antichi non hanno punteggiatura. Nel secondo caso il soggetto diventa la creazione, che nel Verbo trova la vita; nel primo la frase dopo parla del Verbo in sé.
+  > Segue la prima.
+γέγονεν = è venuto all’esistenza
+
+## 4
+ἐν = in
+αὐτῷ = lui
+ζωὴ = vita
+  + È una delle parole chiave del Vangelo. Alla fine l’autore dirà di aver scritto perché chi legge «abbia la vita»: {Gv 20,31|ζωή}.
+ἦν = era
+καὶ = e
+ἡ = la
+ζωὴ = vita
+ἦν = era
+τὸ = la
+φῶς = luce
+  + La prima cosa creata in {Gen 1,3|φῶς}. Gesù lo dirà di sé: {Gv 8,12|φῶς}.
+τῶν = degli
+ἀνθρώπων = uomini
+
+## 5
+καὶ = e
+τὸ = la
+φῶς = luce
+ἐν = nella
+τῇ = -
+σκοτίᾳ = tenebra
+  + La contrapposizione fra luce e tenebra è familiare anche ai testi di Qumran.
+φαίνει = splende
+  + Primo verbo al presente: la luce splende anche mentre si legge.
+καὶ = e
+ἡ = la
+σκοτία = tenebra
+αὐτὸ = essa
+οὐ = non
+κατέλαβεν = afferrò, vinse
+  ? «Non l’ha vinta» o «non l’ha capita»?
+  - Il verbo vale «afferrare, sopraffare»: la tenebra non è riuscita a spegnere la luce. Così in {Gv 12,35|καταλαμβάνω}, dove la tenebra «sorprende» chi cammina.
+  - Può valere anche «afferrare con la mente»: la tenebra non ha compreso la luce. È uno dei sensi possibili anche del latino *comprehenderunt*, nella Vulgata.
+  ~ Nel primo caso è un annuncio di vittoria, nel secondo anticipa il rifiuto dei versetti 10 e 11. Giovanni ama le parole a due sensi e forse li voleva entrambi.
+  > Segue la prima.
+
+## 6
+Ἐγένετο = venne, apparve
+  + Per il Verbo c’era «era»; per Giovanni c’è «venne»: la differenza è voluta.
+ἄνθρωπος = un uomo
+ἀπεσταλμένος = mandato
+  + È il verbo delle missioni dei profeti: {Is 6,8|ἀποστέλλω}; {Ml 3,1|ἐξαποστέλλω}.
+παρὰ = da
+θεοῦ = Dio
+ὄνομα = nome
+αὐτῷ = a lui
+Ἰωάννης = Giovanni
+
+## 7
+οὗτος = questi
+ἦλθεν = venne
+εἰς = per
+μαρτυρίαν = testimonianza
+  + Il Battista qui non è chiamato «battezzatore»: è un testimone. Il Vangelo ha la forma di un processo, con testimoni a favore di Gesù: {Gv 5,31-39}.
+ἵνα = affinché
+μαρτυρήσῃ = testimoniasse
+περὶ = riguardo a
+τοῦ = la
+φωτός = luce
+ἵνα = affinché
+πάντες = tutti
+πιστεύσωσιν = credessero
+  + «Credere» torna quasi cento volte in Giovanni, sempre come verbo: il nome «fede» non compare mai.
+δι’ = per mezzo di
+αὐτοῦ = lui
+
+## 8
+οὐκ = non
+ἦν = era
+ἐκεῖνος = quello
+  + La precisazione fa pensare che qualcuno venerasse Giovanni oltre il giusto: ancora anni dopo c’erano discepoli che conoscevano solo il suo battesimo ({At 19,3|βάπτισμα}).
+τὸ = la
+φῶς = luce
+ἀλλ’ = ma
+  + Sottinteso «venne».
+ἵνα = affinché
+μαρτυρήσῃ = testimoniasse
+περὶ = riguardo a
+τοῦ = la
+φωτός = luce
+
+## 9
+ἦν = era
+τὸ = la
+φῶς = luce
+τὸ = -
+ἀληθινὸν = vera
+  + «Autentica», in confronto con ciò che è solo immagine: così il pane di {Gv 6,32|ἀληθινός} e la vite di {Gv 15,1|ἀληθινός}.
+ὃ = che
+φωτίζει = illumina
+πάντα = ogni
+ἄνθρωπον = uomo
+ἐρχόμενον = venendo
+  ? Chi viene nel mondo: la luce o l’uomo?
+  - La luce: «la luce vera stava venendo nel mondo». In greco il participio può essere neutro, come «luce». Così Gesù parla di sé in {Gv 12,46|φῶς}.
+  - L’uomo: «illumina ogni uomo che viene nel mondo». Il participio può essere anche maschile, ed è la lettura della Vulgata.
+  ~ La prima parla già dell’incarnazione, la seconda della luce che ogni essere umano riceve nascendo.
+  > Segue la prima.
+εἰς = nel
+τὸν = -
+κόσμον = mondo
+
+## 10
+Ἐν = nel
+τῷ = -
+κόσμῳ = mondo
+  + Tre volte in una riga, con sfumature diverse: la creazione, l’umanità, l’umanità che si chiude a Dio. È sempre il mondo che Dio ama: {Gv 3,16|κόσμος}.
+ἦν = era
+καὶ = e
+ὁ = il
+κόσμος = mondo
+δι’ = per mezzo di
+αὐτοῦ = lui
+ἐγένετο = venne all’esistenza
+καὶ = e
+ὁ = il
+κόσμος = mondo
+αὐτὸν = lui
+οὐκ = non
+ἔγνω = riconobbe
+  + «Conoscere», nella Bibbia, è entrare in rapporto. Così {Is 1,3|γινώσκω}: «Israele non conosce».
+
+## 11
+εἰς = nelle
+τὰ = -
+ἴδια = cose proprie, a casa sua
+  + Neutro: «ciò che è suo», la sua casa. La stessa espressione vale «a casa» in {Gv 19,27|ἴδιος}, quando il discepolo accoglie la madre di Gesù.
+ἦλθεν = venne
+καὶ = e
+οἱ = i
+ἴδιοι = suoi
+  + Maschile: «i suoi», il popolo d’Israele o l’umanità intera.
+αὐτὸν = lui
+οὐ = non
+παρέλαβον = accolsero
+
+## 12
+ὅσοι = quanti
+δὲ = però
+ἔλαβον = accolsero
+αὐτόν = lui
+ἔδωκεν = diede
+αὐτοῖς = a loro
+ἐξουσίαν = potere, diritto
+  + Non una forza, ma una possibilità data, un diritto. Figli non si è per natura: lo si diventa per dono.
+τέκνα = figli
+  + Giovanni usa τέκνα per i credenti e riserva υἱός, «Figlio», a Gesù. Paolo usa entrambi per i cristiani: {Rm 8,14-16|τέκνον}.
+θεοῦ = di Dio
+γενέσθαι = di diventare
+τοῖς = a coloro
+πιστεύουσιν = che credono
+εἰς = nel
+τὸ = -
+ὄνομα = nome
+  + Credere «nel nome» è affidarsi alla persona, non approvare un’idea.
+αὐτοῦ = di lui
+
+## 13
+οἳ = i quali
+οὐκ = non
+ἐξ = da
+αἱμάτων = sangui
+  + Il plurale è insolito. Per gli antichi il figlio si formava dal sangue dei genitori: {Sap 7,2|αἷμα}.
+οὐδὲ = né
+ἐκ = da
+θελήματος = volere
+σαρκὸς = di carne
+οὐδὲ = né
+ἐκ = da
+θελήματος = volere
+ἀνδρὸς = di uomo
+  + Il maschio, il marito: la decisione umana di avere un figlio. Nessuna di queste cose può far nascere figli di Dio.
+ἀλλ’ = ma
+ἐκ = da
+θεοῦ = Dio
+ἐγεννήθησαν = furono generati
+  + Il tema torna nel colloquio con Nicodemo: {Gv 3,3-8|γεννάω}.
+
+## 14
+Καὶ = e
+ὁ = il
+λόγος = Verbo
+σὰρξ = carne
+  + Non «un corpo» né «un uomo»: «carne», la condizione umana nella sua fragilità. {Is 40,6-8|σάρξ} oppone la carne, che è come l’erba, alla parola di Dio che dura per sempre. Qui le due cose si uniscono.
+ἐγένετο = divenne
+καὶ = e
+ἐσκήνωσεν = piantò la tenda, abitò
+  + Da σκηνή «tenda». Dio abitava in mezzo a Israele nella tenda del deserto: {Es 25,8}. In {Sir 24,8|σκηνή} la Sapienza riceve l’ordine di piantare la tenda in Giacobbe.
+ἐν = in mezzo a
+ἡμῖν = noi
+καὶ = e
+ἐθεασάμεθα = contemplammo
+τὴν = la
+δόξαν = gloria
+  + La gloria che riempiva la tenda ({Es 40,34|δόξα}) ora si vede in un uomo. Per Giovanni il suo momento più alto sarà la croce.
+αὐτοῦ = di lui
+δόξαν = gloria
+ὡς = come
+μονογενοῦς = di unigenito
+  + «Unico, senza fratelli», detto di un figlio: {Lc 7,12|μονογενής}; {Gdc 11,34|μονογενής}. La traduzione «unigenito» viene dal latino.
+παρὰ = dal
+πατρός = Padre
+πλήρης = pieno
+  + Non è declinato secondo la regola: può riferirsi al Verbo o alla gloria.
+χάριτος = di grazia
+  + «Grazia e verità» ricorda «ricco di amore e di fedeltà», il nome che Dio proclama davanti a Mosè: {Es 34,6}.
+καὶ = e
+ἀληθείας = di verità
+
+## 15
+Ἰωάννης = Giovanni
+μαρτυρεῖ = testimonia
+περὶ = riguardo a
+αὐτοῦ = lui
+καὶ = e
+κέκραγεν = grida
+  + Perfetto con valore di presente: la sua voce risuona ancora.
+λέγων = dicendo
+Οὗτος = questi
+ἦν = era
+ὃν = colui che
+εἶπον = dissi
+Ὁ = colui che
+ὀπίσω = dopo
+μου = di me
+ἐρχόμενος = viene
+ἔμπροσθέν = davanti
+μου = a me
+γέγονεν = è venuto a essere
+ὅτι = perché
+πρῶτός = prima
+  + Il Battista è nato prima e ha cominciato prima; ma Gesù «era» già. Il precedente vero è chi viene dopo.
+μου = di me
+ἦν = era
+
+## 16
+ὅτι = perché
+ἐκ = dalla
+τοῦ = -
+πληρώματος = pienezza
+  + Paolo usa la stessa parola in {Col 1,19|πλήρωμα} e {Col 2,9|πλήρωμα}: in Cristo abita tutta la pienezza.
+αὐτοῦ = di lui
+ἡμεῖς = noi
+πάντες = tutti
+ἐλάβομεν = abbiamo ricevuto
+καὶ = e
+χάριν = grazia
+ἀντὶ = al posto di, su
+  ? Che cosa vuol dire «grazia ἀντί grazia»?
+  - «Grazia su grazia»: un dono dopo l’altro, senza fine, come onde che si succedono.
+  - «Grazia al posto di grazia»: il dono di Gesù prende il posto del dono della Legge, di cui parla la frase dopo. ἀντί di solito significa «al posto di».
+  ~ In entrambi i casi anche la Legge è una grazia: Giovanni non oppone un male a un bene, ma un dono a un dono più grande.
+  > Segue la prima.
+χάριτος = grazia
+
+## 17
+ὅτι = perché
+ὁ = la
+νόμος = Legge
+  + Vedi {Es 34,28}. Fra le due metà del versetto non c’è un «ma»: lo aggiunge spesso chi traduce.
+διὰ = per mezzo di
+Μωϋσέως = Mosè
+ἐδόθη = fu data
+ἡ = la
+χάρις = grazia
+καὶ = e
+ἡ = la
+ἀλήθεια = verità
+διὰ = per mezzo di
+Ἰησοῦ = Gesù
+Χριστοῦ = Cristo
+  + È la prima volta che il Verbo ha un nome: Gesù Cristo.
+ἐγένετο = venne
+
+## 18
+θεὸν = Dio
+οὐδεὶς = nessuno
+ἑώρακεν = ha visto
+  + A Mosè fu detto: «nessun uomo può vedermi e restare vivo» ({Es 33,20|ὁράω}).
+πώποτε = mai
+μονογενὴς = unigenito
+θεὸς = Dio
+  ? «Dio unigenito» o «il Figlio unigenito»?
+  - «Dio unigenito»: così i papiri più antichi del Vangelo (P66 e P75) e i codici Sinaitico e Vaticano. È la lettura difficile, quindi più probabile.
+  - «Il Figlio unigenito»: così la maggior parte dei manoscritti. L’espressione è più naturale e torna in {Gv 3,16|υἱός}.
+  ~ Nei manoscritti le due parole erano abbreviate e differivano di una sola lettera. La prima lettura ripete alla fine del prologo ciò che si dice all’inizio: il Verbo è Dio.
+  > Unisce le due: parla del Figlio unigenito e aggiunge che è Dio.
+ὁ = colui che
+ὢν = è
+εἰς = nel
+τὸν = -
+κόλπον = petto, seno
+  + È il posto dell’intimità, a tavola o in braccio. Durante la cena il discepolo amato starà nello stesso modo accanto a Gesù: {Gv 13,23|κόλπος}.
+τοῦ = del
+πατρὸς = Padre
+ἐκεῖνος = egli
+ἐξηγήσατο = ha fatto conoscere, raccontato
+  + Da qui la parola «esegesi». Gesù è la spiegazione del Padre.
+
+## 19
+Καὶ = e
+αὕτη = questa
+ἐστὶν = è
+ἡ = la
+μαρτυρία = testimonianza
+τοῦ = di
+Ἰωάννου = Giovanni
+ὅτε = quando
+ἀπέστειλαν = mandarono
+οἱ = i
+Ἰουδαῖοι = Giudei
+  + Parola delicata. In Giovanni a volte indica il popolo, a volte gli abitanti della Giudea, spesso le autorità di Gerusalemme ostili a Gesù, come qui. Anche Gesù, i discepoli e l’autore erano ebrei.
+ἐξ = da
+Ἱεροσολύμων = Gerusalemme
+ἱερεῖς = sacerdoti
+καὶ = e
+Λευίτας = leviti
+ἵνα = affinché
+ἐρωτήσωσιν = interrogassero
+αὐτόν = lui
+Σὺ = tu
+τίς = chi
+εἶ = sei
+
+## 20
+καὶ = e
+ὡμολόγησεν = confessò
+  + «Confessare» e «negare» sono i verbi del cristiano sotto processo. Pietro, più avanti, negherà: {Gv 18,25|ἀρνέομαι}.
+καὶ = e
+οὐκ = non
+ἠρνήσατο = negò
+καὶ = e
+ὡμολόγησεν = confessò
+ὅτι = -
+Ἐγὼ = io
+  + Dice «io non sono». Gesù dirà «io sono»: {Gv 8,58|εἰμί}.
+οὐκ = non
+εἰμὶ = sono
+ὁ = il
+χριστός = Cristo
+
+## 21
+καὶ = e
+ἠρώτησαν = domandarono
+αὐτόν = a lui
+Τί = che cosa
+οὖν = dunque
+σὺ = tu
+Ἠλίας = Elia
+  + Elia, portato in cielo ({2Re 2,11|Ἠλίας}), doveva tornare prima del giorno del Signore: {Ml 3,23|Ἠλίας}. In {Mt 11,14|Ἠλίας} Gesù dice che Giovanni è Elia: lo è nella missione, qui nega di esserlo in persona.
+εἶ = sei
+καὶ = e
+λέγει = dice
+Οὐκ = non
+εἰμί = sono
+Ὁ = il
+προφήτης = profeta
+  + Il profeta «come Mosè» promesso in {Dt 18,15|προφήτης}. A Qumran si attendeva la venuta del profeta insieme a quella dei Messia.
+εἶ = sei
+σύ = tu
+καὶ = e
+ἀπεκρίθη = rispose
+Οὔ = no
+
+## 22
+εἶπαν = dissero
+οὖν = dunque
+αὐτῷ = a lui
+Τίς = chi
+εἶ = sei
+ἵνα = perché
+ἀπόκρισιν = una risposta
+δῶμεν = diamo
+τοῖς = a coloro che
+πέμψασιν = hanno mandato
+ἡμᾶς = noi
+τί = che cosa
+λέγεις = dici
+περὶ = riguardo a
+σεαυτοῦ = te stesso
+
+## 23
+ἔφη = disse
+Ἐγὼ = io
+φωνὴ = voce
+  + Da {Is 40,3|φωνή}. Gli altri Vangeli applicano la profezia a Giovanni, qui è lui stesso a farlo. Gesù è la Parola, lui è la voce.
+βοῶντος = di uno che grida
+ἐν = nel
+τῇ = -
+ἐρήμῳ = deserto
+Εὐθύνατε = raddrizzate
+τὴν = la
+ὁδὸν = via
+κυρίου = del Signore
+καθὼς = come
+εἶπεν = disse
+Ἠσαΐας = Isaia
+ὁ = il
+προφήτης = profeta
+
+## 24
+Καὶ = e
+ἀπεσταλμένοι = mandati
+  + Si può intendere «alcuni erano stati mandati dai farisei» oppure «quelli mandati erano dei farisei».
+ἦσαν = erano
+ἐκ = da
+τῶν = i
+Φαρισαίων = farisei
+
+## 25
+καὶ = e
+ἠρώτησαν = domandarono
+αὐτὸν = a lui
+καὶ = e
+εἶπαν = dissero
+αὐτῷ = a lui
+Τί = perché
+οὖν = dunque
+βαπτίζεις = battezzi
+εἰ = se
+σὺ = tu
+οὐκ = non
+εἶ = sei
+ὁ = il
+χριστὸς = Cristo
+οὐδὲ = né
+Ἠλίας = Elia
+οὐδὲ = né
+ὁ = il
+προφήτης = profeta
+
+## 26
+ἀπεκρίθη = rispose
+αὐτοῖς = a loro
+ὁ = -
+Ἰωάννης = Giovanni
+λέγων = dicendo
+Ἐγὼ = io
+βαπτίζω = battezzo
+ἐν = in
+ὕδατι = acqua
+μέσος = in mezzo
+ὑμῶν = a voi
+ἕστηκεν = sta
+ὃν = colui che
+ὑμεῖς = voi
+οὐκ = non
+οἴδατε = conoscete
+  + Era attesa anche l’idea di un Messia che resta nascosto finché non viene rivelato: vedi {Gv 7,27|γινώσκω}.
+
+## 27
+ὁ = colui che
+ὀπίσω = dopo
+μου = di me
+ἐρχόμενος = viene
+οὗ = di cui
+οὐκ = non
+εἰμὶ = sono
+ἄξιος = degno
+  + Slegare i sandali era un compito da schiavi. Marco ha «non sono capace»: {Mc 1,7|ἱκανός}.
+ἵνα = che
+λύσω = sciolga
+αὐτοῦ = di lui
+τὸν = il
+ἱμάντα = laccio
+τοῦ = del
+ὑποδήματος = sandalo
+
+## 28
+ταῦτα = queste cose
+ἐν = in
+Βηθανίᾳ = Betania
+  + Non è la Betania di Lazzaro, vicino a Gerusalemme. Il luogo non è mai stato identificato con certezza; per questo alcuni manoscritti hanno «Betabara», nome sostenuto anche da Origene.
+ἐγένετο = avvennero
+πέραν = al di là
+τοῦ = del
+Ἰορδάνου = Giordano
+ὅπου = dove
+ἦν = era
+ὁ = -
+Ἰωάννης = Giovanni
+βαπτίζων = battezzando
+
+## 29
+Τῇ = il
+ἐπαύριον = giorno dopo
+  + Tre volte «il giorno dopo» (qui, ai versetti 35 e 43), poi «il terzo giorno» a Cana: una settimana che forse richiama quella della creazione.
+βλέπει = vede
+τὸν = -
+Ἰησοῦν = Gesù
+ἐρχόμενον = venendo
+πρὸς = verso
+αὐτόν = lui
+καὶ = e
+λέγει = dice
+Ἴδε = ecco
+ὁ = l’
+ἀμνὸς = agnello
+  + Tre immagini si sovrappongono: l’agnello della Pasqua ({Es 12,3}), il servo che tace «come agnello» ({Is 53,7|ἀμνός}) e il sacrificio di Isacco ({Gen 22,8}). In Giovanni Gesù muore nelle ore in cui si uccidevano gli agnelli pasquali.
+τοῦ = di
+θεοῦ = Dio
+ὁ = colui che
+αἴρων = toglie
+  + Il verbo significa «sollevare», quindi «prendere su di sé» e «portare via»: tutti e due i sensi.
+τὴν = il
+ἁμαρτίαν = peccato
+  + Al singolare: non i singoli peccati, ma la rottura con Dio che ne è la radice.
+τοῦ = del
+κόσμου = mondo
+
+## 30
+οὗτός = questi
+ἐστιν = è
+ὑπὲρ = a favore di, riguardo a
+οὗ = cui
+ἐγὼ = io
+εἶπον = dissi
+Ὀπίσω = dopo
+μου = di me
+ἔρχεται = viene
+ἀνὴρ = un uomo
+ὃς = che
+ἔμπροσθέν = davanti
+μου = a me
+γέγονεν = è venuto a essere
+ὅτι = perché
+πρῶτός = prima
+μου = di me
+ἦν = era
+
+## 31
+κἀγὼ = e io
+οὐκ = non
+ᾔδειν = conoscevo
+  + Secondo {Lc 1,36} le madri erano parenti. Giovanni non dice di non averlo mai incontrato, ma di non aver saputo chi era.
+αὐτόν = lui
+ἀλλ’ = ma
+ἵνα = affinché
+φανερωθῇ = fosse manifestato
+τῷ = a
+Ἰσραὴλ = Israele
+διὰ = per
+τοῦτο = questo
+ἦλθον = venni
+ἐγὼ = io
+ἐν = in
+ὕδατι = acqua
+βαπτίζων = battezzando
+
+## 32
+καὶ = e
+ἐμαρτύρησεν = testimoniò
+Ἰωάννης = Giovanni
+λέγων = dicendo
+ὅτι = -
+Τεθέαμαι = ho contemplato
+τὸ = lo
+πνεῦμα = Spirito
+καταβαῖνον = discendere
+  + Il battesimo di Gesù non è raccontato, solo ricordato. Gli altri Vangeli lo descrivono: {Mc 1,9-11|καταβαίνω}.
+ὡς = come
+περιστερὰν = colomba
+ἐξ = dal
+οὐρανοῦ = cielo
+καὶ = e
+ἔμεινεν = rimase
+  + μένω, «rimanere», torna quaranta volte nel Vangelo. Sui profeti lo Spirito veniva e andava; su Gesù resta, come sul germoglio di Iesse ({Is 11,2}).
+ἐπ’ = su
+αὐτόν = di lui
+
+## 33
+κἀγὼ = e io
+οὐκ = non
+ᾔδειν = conoscevo
+αὐτόν = lui
+ἀλλ’ = ma
+ὁ = colui che
+πέμψας = mandò
+με = me
+βαπτίζειν = a battezzare
+ἐν = in
+ὕδατι = acqua
+ἐκεῖνός = egli
+μοι = a me
+εἶπεν = disse
+Ἐφ’ = su
+ὃν = chi
+ἂν = -
+ἴδῃς = vedrai
+τὸ = lo
+πνεῦμα = Spirito
+καταβαῖνον = discendere
+καὶ = e
+μένον = rimanere
+ἐπ’ = su
+αὐτόν = di lui
+οὗτός = questi
+ἐστιν = è
+ὁ = colui che
+βαπτίζων = battezza
+ἐν = in
+πνεύματι = Spirito
+ἁγίῳ = Santo
+
+## 34
+κἀγὼ = e io
+ἑώρακα = ho visto
+καὶ = e
+μεμαρτύρηκα = ho testimoniato
+ὅτι = che
+οὗτός = questi
+ἐστιν = è
+ὁ = l’
+ἐκλεκτὸς = eletto
+  ? «Il Figlio di Dio» o «l’eletto di Dio»?
+  - «Il Figlio di Dio»: così la grande maggioranza dei manoscritti, fra cui P66 e P75.
+  - «L’eletto di Dio»: così forse un papiro, la prima mano del Sinaitico e versioni latine e siriache antiche. Lo segue l’edizione SBL, perché è più facile che un copista abbia cambiato «eletto» in «Figlio» che il contrario.
+  ~ «Eletto» rimanda al servo su cui Dio pone lo Spirito: {Is 42,1|ἐκλεκτός}. «Figlio» rimanda alla voce del battesimo negli altri Vangeli.
+  > Segue la prima.
+τοῦ = di
+θεοῦ = Dio
+
+## 35
+Τῇ = il
+ἐπαύριον = giorno dopo
+πάλιν = di nuovo
+εἱστήκει = stava
+ὁ = -
+Ἰωάννης = Giovanni
+καὶ = e
+ἐκ = dei
+τῶν = -
+μαθητῶν = discepoli
+αὐτοῦ = di lui
+δύο = due
+
+## 36
+καὶ = e
+ἐμβλέψας = fissando lo sguardo su
+τῷ = -
+Ἰησοῦ = Gesù
+περιπατοῦντι = che passava
+λέγει = dice
+Ἴδε = ecco
+ὁ = l’
+ἀμνὸς = agnello
+τοῦ = di
+θεοῦ = Dio
+
+## 37
+καὶ = e
+ἤκουσαν = udirono
+οἱ = i
+δύο = due
+μαθηταὶ = discepoli
+αὐτοῦ = lui
+λαλοῦντος = parlare
+καὶ = e
+ἠκολούθησαν = seguirono
+  + È il verbo del discepolo. Giovanni perde due dei suoi, ed è proprio ciò per cui era venuto.
+τῷ = -
+Ἰησοῦ = Gesù
+
+## 38
+στραφεὶς = voltatosi
+δὲ = e
+ὁ = -
+Ἰησοῦς = Gesù
+καὶ = e
+θεασάμενος = visti
+αὐτοὺς = loro
+ἀκολουθοῦντας = che seguivano
+λέγει = dice
+αὐτοῖς = a loro
+Τί = che cosa
+ζητεῖτε = cercate
+  + Le prime parole di Gesù in questo Vangelo sono una domanda. Il risorto ne farà una quasi uguale a Maria Maddalena: «chi cerchi?» ({Gv 20,15|ζητέω}).
+οἱ = essi
+δὲ = e
+εἶπαν = dissero
+αὐτῷ = a lui
+Ῥαββί = Rabbì
+  + Alla lettera «mio grande». Giovanni traduce le parole semitiche: scrive anche per chi non le conosce.
+ὃ = che
+λέγεται = si dice
+μεθερμηνευόμενον = tradotto
+Διδάσκαλε = Maestro
+ποῦ = dove
+μένεις = rimani, abiti
+  + Domanda semplice, «dove alloggi?», e insieme una delle grandi domande del Vangelo: dove rimane Gesù? La risposta arriverà in {Gv 14,10|μένω} e {Gv 15,4|μένω}.
+
+## 39
+λέγει = dice
+αὐτοῖς = a loro
+Ἔρχεσθε = venite
+καὶ = e
+ὄψεσθε = vedrete
+ἦλθαν = andarono
+οὖν = dunque
+καὶ = e
+εἶδαν = videro
+ποῦ = dove
+μένει = rimane
+καὶ = e
+παρ’ = presso
+αὐτῷ = di lui
+ἔμειναν = rimasero
+τὴν = il
+ἡμέραν = giorno
+ἐκείνην = quello
+ὥρα = ora
+ἦν = era
+ὡς = circa
+δεκάτη = decima
+  + Contando dall’alba, le quattro del pomeriggio. È il genere di particolare che resta in mente a chi c’era.
+
+## 40
+ἦν = era
+Ἀνδρέας = Andrea
+ὁ = il
+ἀδελφὸς = fratello
+Σίμωνος = di Simone
+Πέτρου = Pietro
+εἷς = uno
+  + Dell’altro non si dice il nome. La tradizione vi ha visto Giovanni, il discepolo che non si nomina mai.
+ἐκ = dei
+τῶν = -
+δύο = due
+τῶν = che
+ἀκουσάντων = avevano udito
+παρὰ = da
+Ἰωάννου = Giovanni
+καὶ = e
+ἀκολουθησάντων = avevano seguito
+αὐτῷ = lui
+
+## 41
+εὑρίσκει = trova
+οὗτος = questi
+πρῶτον = per prima cosa
+τὸν = il
+ἀδελφὸν = fratello
+τὸν = -
+ἴδιον = proprio
+Σίμωνα = Simone
+καὶ = e
+λέγει = dice
+αὐτῷ = a lui
+Εὑρήκαμεν = abbiamo trovato
+τὸν = il
+Μεσσίαν = Messia
+  + La forma aramaica compare nel Nuovo Testamento solo qui e in {Gv 4,25|Μεσσίας}.
+ὅ = che
+ἐστιν = è
+μεθερμηνευόμενον = tradotto
+χριστός = Cristo
+
+## 42
+ἤγαγεν = condusse
+αὐτὸν = lui
+πρὸς = da
+τὸν = -
+Ἰησοῦν = Gesù
+ἐμβλέψας = fissato lo sguardo su
+  + Uno sguardo che entra dentro, come quello di {Mc 10,21|ἐμβλέπω}.
+αὐτῷ = lui
+ὁ = -
+Ἰησοῦς = Gesù
+εἶπεν = disse
+Σὺ = tu
+εἶ = sei
+Σίμων = Simone
+ὁ = il
+υἱὸς = figlio
+Ἰωάννου = di Giovanni
+σὺ = tu
+κληθήσῃ = sarai chiamato
+Κηφᾶς = Cefa
+  + Aramaico *kêphā*, «roccia». Dare un nome nuovo è dare un compito, come per Abramo ({Gen 17,5|ὄνομα}). Il compito è spiegato in {Mt 16,18|πέτρα}.
+ὃ = che
+ἑρμηνεύεται = si traduce
+Πέτρος = Pietro
+
+## 43
+Τῇ = il
+ἐπαύριον = giorno dopo
+ἠθέλησεν = volle
+ἐξελθεῖν = uscire, partire
+εἰς = per
+τὴν = la
+Γαλιλαίαν = Galilea
+καὶ = e
+εὑρίσκει = trova
+Φίλιππον = Filippo
+καὶ = e
+λέγει = dice
+αὐτῷ = a lui
+ὁ = -
+Ἰησοῦς = Gesù
+Ἀκολούθει = segui
+μοι = me
+
+## 44
+ἦν = era
+δὲ = e
+ὁ = -
+Φίλιππος = Filippo
+ἀπὸ = da
+Βηθσαϊδά = Betsaida
+ἐκ = della
+τῆς = -
+πόλεως = città
+Ἀνδρέου = di Andrea
+καὶ = e
+Πέτρου = di Pietro
+
+## 45
+εὑρίσκει = trova
+Φίλιππος = Filippo
+τὸν = -
+Ναθαναὴλ = Natanaele
+  + Non è nelle liste dei Dodici. Spesso lo si identifica con Bartolomeo, che nelle liste sta accanto a Filippo ({Mt 10,3|Βαρθολομαῖος}): è un’ipotesi.
+καὶ = e
+λέγει = dice
+αὐτῷ = a lui
+Ὃν = colui che
+ἔγραψεν = scrisse, di cui scrisse
+Μωϋσῆς = Mosè
+ἐν = nella
+τῷ = -
+νόμῳ = Legge
+καὶ = e
+οἱ = i
+προφῆται = profeti
+εὑρήκαμεν = abbiamo trovato
+Ἰησοῦν = Gesù
+υἱὸν = figlio
+τοῦ = di
+Ἰωσὴφ = Giuseppe
+  + Così lo conoscevano tutti. Giovanni non corregge: lascia che il lettore, dopo il prologo, sorrida.
+τὸν = quello
+ἀπὸ = da
+Ναζαρέτ = Nazaret
+
+## 46
+καὶ = e
+εἶπεν = disse
+αὐτῷ = a lui
+Ναθαναήλ = Natanaele
+Ἐκ = da
+Ναζαρὲτ = Nazaret
+  + Un villaggio mai nominato nell’Antico Testamento. Natanaele è di Cana ({Gv 21,2|Ναθαναήλ}), a pochi chilometri.
+δύναταί = può
+τι = qualcosa
+ἀγαθὸν = di buono
+εἶναι = essere, venire
+λέγει = dice
+αὐτῷ = a lui
+ὁ = -
+Φίλιππος = Filippo
+Ἔρχου = vieni
+καὶ = e
+ἴδε = vedi
+  + Filippo non discute, invita. Sono le parole di Gesù al versetto 39.
+
+## 47
+εἶδεν = vide
+ὁ = -
+Ἰησοῦς = Gesù
+τὸν = -
+Ναθαναὴλ = Natanaele
+ἐρχόμενον = che veniva
+πρὸς = verso
+αὐτὸν = di lui
+καὶ = e
+λέγει = dice
+περὶ = riguardo a
+αὐτοῦ = lui
+Ἴδε = ecco
+ἀληθῶς = davvero
+Ἰσραηλίτης = un Israelita
+ἐν = in
+ᾧ = cui
+δόλος = inganno
+  + Giacobbe, chiamato poi Israele, aveva preso la benedizione «con inganno» ({Gen 27,35|δόλος}). Natanaele è un Israele senza la furbizia di Giacobbe.
+οὐκ = non
+ἔστιν = è
+
+## 48
+λέγει = dice
+αὐτῷ = a lui
+Ναθαναήλ = Natanaele
+Πόθεν = da dove
+με = me
+γινώσκεις = conosci
+ἀπεκρίθη = rispose
+Ἰησοῦς = Gesù
+καὶ = e
+εἶπεν = disse
+αὐτῷ = a lui
+Πρὸ = prima
+τοῦ = del
+σε = te
+Φίλιππον = Filippo
+φωνῆσαι = chiamare
+ὄντα = mentre eri
+ὑπὸ = sotto
+τὴν = il
+συκῆν = fico
+  + Sedersi sotto il fico è l’immagine biblica della pace ({1Re 5,5}; {Mi 4,4|συκῆ}). Più tardi si parla di maestri che studiavano la Legge sotto un fico. Che cosa facesse Natanaele resta un segreto fra lui e Gesù.
+εἶδόν = vidi
+σε = te
+
+## 49
+ἀπεκρίθη = rispose
+αὐτῷ = a lui
+Ναθαναήλ = Natanaele
+Ῥαββί = Rabbì
+σὺ = tu
+εἶ = sei
+ὁ = il
+υἱὸς = Figlio
+  + I due titoli stanno insieme nel salmo del re: {Sal 2,6-7|υἱός}. Natanaele pensa al Messia; il lettore sa già che c’è di più.
+τοῦ = di
+θεοῦ = Dio
+σὺ = tu
+βασιλεὺς = re
+εἶ = sei
+τοῦ = di
+Ἰσραήλ = Israele
+
+## 50
+ἀπεκρίθη = rispose
+Ἰησοῦς = Gesù
+καὶ = e
+εἶπεν = disse
+αὐτῷ = a lui
+Ὅτι = perché
+εἶπόν = dissi
+σοι = a te
+ὅτι = che
+εἶδόν = vidi
+σε = te
+ὑποκάτω = sotto
+τῆς = il
+συκῆς = fico
+πιστεύεις = credi
+μείζω = cose più grandi
+τούτων = di queste
+ὄψῃ = vedrai
+
+## 51
+καὶ = e
+λέγει = dice
+αὐτῷ = a lui
+Ἀμὴν = amen, in verità
+ἀμὴν = in verità
+  + Il doppio *amen* c’è solo in Giovanni, venticinque volte, sempre sulla bocca di Gesù.
+λέγω = dico
+ὑμῖν = a voi
+  + Dal «tu» al «voi»: la promessa è per tutti.
+ὄψεσθε = vedrete
+τὸν = il
+οὐρανὸν = cielo
+ἀνεῳγότα = aperto
+καὶ = e
+τοὺς = gli
+ἀγγέλους = angeli
+τοῦ = di
+θεοῦ = Dio
+ἀναβαίνοντας = salire
+  + È il sogno di Giacobbe a Betel: {Gen 28,12|ἀναβαίνω}. La scala fra cielo e terra ora è una persona. Giacobbe chiamò quel posto «casa di Dio»: {Gen 28,17|οἶκος}.
+καὶ = e
+καταβαίνοντας = scendere
+ἐπὶ = sopra
+τὸν = il
+υἱὸν = Figlio
+τοῦ = dell’
+ἀνθρώπου = uomo
+  + Il titolo viene dalla visione di {Dn 7,13|υἱός}. In Giovanni compare tredici volte, spesso legato alla croce: {Gv 3,14|υἱός}.

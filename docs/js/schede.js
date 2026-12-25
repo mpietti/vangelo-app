@@ -12,8 +12,9 @@ export function schedaParola(p, lessico, libro, libri, chiuso) {
   const testo = s => `<p>${prosa(s, libri)}</p>`;
   const d = p.dibattito;
   const [qui, nt, lxx] = l.n;
-  const conteggi = nt === 1 ? `Solo qui nel Nuovo Testamento; ${lxx ? volte(lxx) + ' nella Settanta' : 'assente nella Settanta'}.`
-    : `${volte(qui)[0].toUpperCase() + volte(qui).slice(1)} in ${libro.nome}, ${volte(nt)} nel Nuovo Testamento, ${lxx ? volte(lxx) + ' nella Settanta' : 'mai nella Settanta'}.`;
+  const conteggi = !nt ? `Solo in questo passo, che l’edizione SBL non stampa; ${lxx ? volte(lxx) + ' nella Settanta' : 'assente nella Settanta'}.`
+    : nt === 1 && qui ? `Solo qui nel Nuovo Testamento; ${lxx ? volte(lxx) + ' nella Settanta' : 'assente nella Settanta'}.`
+    : `${!qui ? 'Mai altrove' : volte(qui)[0].toUpperCase() + volte(qui).slice(1)} in ${libro.nome}, ${volte(nt)} nel Nuovo Testamento, ${lxx ? volte(lxx) + ' nella Settanta' : 'mai nella Settanta'}.`;
   collega(apriFoglio(`
     <div class="capo">
       <div><span class="forma" lang="grc">${p.t}</span><span class="trasl">${traslittera(p.t)}</span></div>

@@ -1,6 +1,6 @@
 // Controlli automatici sui contenuti. Esce con errore se qualcosa non torna.
 //   node strumenti/verifica.mjs            tutti i capitoli scritti
-//   node strumenti/verifica.mjs --completo pretende tutti i 16 capitoli
+//   node strumenti/verifica.mjs --completo pretende tutti i capitoli
 import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { RADICE, AT, SIGLE_NT, nuovoTestamento, settanta, chiaviLxx, versettiEbraici } from './dati.mjs';
@@ -19,6 +19,13 @@ for (const p of nt) {
   if (!lemmiNt.has(k)) lemmiNt.set(k, new Set());
   lemmiNt.get(k).add(p.lemma);
   maxNt.set(`${p.sigla} ${p.c}`, Math.max(maxNt.get(`${p.sigla} ${p.c}`) ?? 0, p.v));
+}
+// Versetti che l'edizione SBL non stampa ma l'app sì (Mc 7,16; Gv 7,53–8,11…).
+for (const l of libri) for (let c = 1; c <= l.versetti.length; c++) for (const x of (await leggi(`${l.id}/${c}.json`)).versetti) {
+  const k = `${l.sigla} ${c},${x.v}`;
+  if (lemmiNt.has(k) || x.parte) continue;
+  lemmiNt.set(k, new Set(x.parole.map(p => p.l)));
+  maxNt.set(`${l.sigla} ${c}`, Math.max(maxNt.get(`${l.sigla} ${c}`), x.v));
 }
 const maxLxx = new Map();
 for (const id of lxx.versetti.keys()) {
@@ -60,8 +67,7 @@ export function controllaRif(testo, dove) {
   const massimo = cap => SIGLE_NT.includes(sigla) ? maxNt.get(`${sigla} ${cap}`)
     : sigla === 'Dn' ? maxLxx.get(`DanTh ${cap}`) // con le parti greche di Daniele 3
     : ebraico.get(`${sigla} ${cap}`) ?? maxLxx.get(`${AT[sigla][0]} ${cap}`);
-  const facoltativo = v => libri.find(l => l.sigla === sigla)?.facoltativi.includes(`${c},${v}`);
-  const esiste = (cap, v) => v >= 1 && v <= (massimo(cap) ?? 0) || (sigla === 'Mc' && facoltativo(v));
+  const esiste = (cap, v) => v >= 1 && v <= (massimo(cap) ?? 0);
   if (!massimo(c) || (capFine && !massimo(capFine))) return errore(dove, `capitolo inesistente {${testo}}`);
   const numeri = da ? [Number(da), ...(a && !aFine ? [Number(a)] : []), ...(altri.match(/\d+/g) ?? []).map(Number)] : [];
   for (const v of numeri) if (!esiste(Number(c), v)) errore(dove, `versetto inesistente ${sigla} ${c},${v}`);
@@ -137,14 +143,15 @@ for (const libro of libri) {
 }
 
 // --- Il testo CEI non deve finire fra i file pubblicabili ---
-const privato = await readFile(join(RADICE, 'testo-privato/mc-cei2008.json'), 'utf8').then(JSON.parse).catch(() => null);
-if (privato) {
+const privati = (await Promise.all(libri.map(l => readFile(join(RADICE, `testo-privato/${l.id}-cei2008.json`), 'utf8')
+  .then(t => [l.sigla, JSON.parse(t)]).catch(() => null)))).filter(Boolean);
+if (privati.length) {
   const liscio = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, ' ').trim();
   const N = 7; // sette parole di fila uguali alla CEI
   const frasi = new Map();
-  for (const [c, vv] of Object.entries(privato.capitoli)) for (const [v, t] of vv) {
+  for (const [sigla, privato] of privati) for (const [c, vv] of Object.entries(privato.capitoli)) for (const [v, t] of vv) {
     const p = liscio(t).split(' ');
-    for (let i = 0; i + N <= p.length; i++) frasi.set(p.slice(i, i + N).join(' '), `${c},${v}`);
+    for (let i = 0; i + N <= p.length; i++) frasi.set(p.slice(i, i + N).join(' '), `${sigla} ${c},${v}`);
   }
   const IGNORA = /^(testo-privato|\.dati|\.prova|\.git|\.claude|node_modules)([\\/]|$)/;
   const file = (await readdir(RADICE, { recursive: true })).filter(f => !IGNORA.test(f) && /\.(md|txt|json|js|mjs|html|css|webmanifest)$/.test(f));
@@ -161,7 +168,7 @@ if (privato) {
   }
 }
 
-console.log(`${scritti} capitoli scritti, ${pericopi} episodi, ${parole} parole con scheda, ${schedeRicche} con rimandi, ${dibattiti} punti discussi, ${rimandi} rimandi (${prove} con lemma verificato)${privato ? ', nessun confronto saltato con la CEI' : '; testo CEI non presente, confronto saltato'}`);
+console.log(`${scritti} capitoli scritti, ${pericopi} episodi, ${parole} parole con scheda, ${schedeRicche} con rimandi, ${dibattiti} punti discussi, ${rimandi} rimandi (${prove} con lemma verificato)${privati.length === libri.length ? ', nessun confronto saltato con la CEI' : `; confronto con la CEI solo per ${privati.length} libri su ${libri.length}`}`);
 if (errori.length) {
   console.error(`\n${errori.length} errori:\n` + errori.slice(0, 60).map(e => '- ' + e).join('\n'));
   process.exit(1);

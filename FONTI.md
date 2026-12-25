@@ -302,3 +302,62 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 **Storia e studi**
 - [Maria Maddalena](https://en.wikipedia.org/wiki/Mary_Magdalene): omelia di Gregorio Magno del 591, titolo di «apostola degli apostoli».
 - [Uso rituale dei serpenti](https://en.wikipedia.org/wiki/Snake_handling_in_Christianity).
+
+## Giovanni 1
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 1,18; 1,28; 1,34. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/1): articolo in 1,1; punteggiatura di 1,3-4; κατέλαβεν; ἐρχόμενον; plurale «sangui»; χάριν ἀντὶ χάριτος; testimoni di 1,18, 1,28 e 1,34; Natanaele e il fico; le *Recognitiones* pseudo-clementine sui seguaci del Battista.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, *Commento a Giovanni* [2](https://www.newadvent.org/fathers/1701002.htm), [7](https://www.newadvent.org/fathers/1701007.htm).
+- Giovanni Crisostomo, [*Omelie su Giovanni* 19](https://www.newadvent.org/fathers/240119.htm).
+- Ireneo, [*Contro le eresie* III, 1](https://www.newadvent.org/fathers/0103301.htm): Giovanni a Efeso.
+- Flavio Giuseppe, *Antichità giudaiche* [XVIII, 5, 2](https://penelope.uchicago.edu/josephus/ant-18.html).
+
+**Magistero**
+- *Catechismo*: 241, 291, 436, 441-445, 461, 608, 719, 1286-1287.
+
+## Giovanni 2
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 2,12; 2,15. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/2): luoghi proposti per Cana, «che cosa a me e a te», metrete, «fratelli», data della costruzione del tempio, Zc 14,21, moneta di Tiro.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, *Commento a Giovanni* [8](https://www.newadvent.org/fathers/1701008.htm), [11](https://www.newadvent.org/fathers/1701011.htm).
+
+**Magistero**
+- *Catechismo*: 548, 584, 586, 1613, 2618.
+
+## Giovanni 3
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 3,13; 3,25; 3,34. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/3): ἄνωθεν, «acqua e Spirito», testimoni di 3,13 e 3,25, limiti dei discorsi, luoghi di Ennon e Salim, *Levitico Rabba* 15,2 sullo Spirito «a misura».
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, [*Commento a Giovanni* 12](https://www.newadvent.org/fathers/1701012.htm).
+
+**Magistero**
+- *Catechismo*: 219, 458, 523, 720, 1215, 1257.
+
+**Storia e studi**
+- [Nicodemo](https://en.wikipedia.org/wiki/Nicodemus): il ricco Nicodemo ricordato prima della guerra del 70.
+
+## Giovanni 4
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 4,1; 4,35. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/john/4): Samaritani, Sicar, senso di συγχράομαι, pozzo, Garizim.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Agostino, *Commento a Giovanni* [5](https://www.newadvent.org/fathers/1701005.htm), [15](https://www.newadvent.org/fathers/1701015.htm).
+- Giovanni Crisostomo, [*Omelie su Giovanni* 35](https://www.newadvent.org/fathers/240135.htm).
+- Mishnà, [*Avot* 1, 5](https://www.sefaria.org/Pirkei_Avot.1.5).
+
+**Magistero**
+- *Catechismo*: 1179, 1504, 2560, 2652.
+
+**Storia e studi**
+- [Pozzo di Giacobbe](https://en.wikipedia.org/wiki/Jacob%27s_Well); [Samaritani](https://en.wikipedia.org/wiki/Samaritans): tempio sul Garizim, *Taheb*.

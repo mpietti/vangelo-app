@@ -1,0 +1,48 @@
+// Episodi del capitolo 1. Formato: contenuti/LEGGIMI.md
+
+## 1-18 La Parola si fa carne
+breve: Marco comincia dal Giordano, Giovanni da prima del tempo. Presenta la Parola che è da sempre con Dio, che è Dio, e per mezzo della quale tutto esiste. Poi dice la cosa più inattesa: questa Parola è diventata un uomo fragile come noi, e si è potuta vedere. Il resto del Vangelo racconta come fu accolta e come fu rifiutata.
+storia: Per un lettore greco *lógos* era una parola familiare: per gli stoici indicava la ragione che regge l’universo. Filone di Alessandria, ebreo e contemporaneo di Gesù, chiamava Logos l’intermediario fra Dio e il mondo. Nessuno dei due avrebbe detto che il Logos si fa carne.
+La tradizione antica attribuisce il Vangelo a Giovanni, il discepolo di Gesù, a Efeso (Ireneo, *Contro le eresie* III, 1, 1). Molti studiosi pensano a una comunità raccolta intorno a un testimone e a una redazione in più fasi, verso la fine del I secolo.
+ebraico: «In principio» è l’inizio della Genesi, e seguono come là la vita, la luce e le tenebre. Lo sfondo più vicino sono le pagine sulla Sapienza, che era presso Dio prima della creazione ({Pr 8,22-31|ἀρχή}) e pianta la tenda in Israele ({Sir 24,8|σκηνή}). Dal versetto 14 si passa all’Esodo: la tenda, la gloria, «grazia e verità» ({Es 34,6}).
+aperte: Molti pensano che il prologo riprenda un inno più antico, in cui sono stati inseriti i passi in prosa sul Battista (versetti 6-8 e 15). Non c’è accordo su quali righe appartenessero all’inno.
+Si discute anche se si parli di Gesù uomo già dal versetto 5 o soltanto dal 14.
+cattolica: Queste righe sono alla base della fede nella Trinità e nell’incarnazione: il Catechismo le cita per dire che il Figlio è eterno come il Padre (CCC 241), che tutto è stato creato per mezzo di lui (CCC 291) e che ha assunto davvero una natura umana (CCC 461). Per secoli il prologo è stato letto alla fine di ogni messa.
+Agostino, spiegandolo al popolo, dice che si può vedere da lontano la patria ed esserne separati dal mare: la croce è il legno su cui attraversarlo (*Commento a Giovanni* 2).
+paralleli: {Gen 1,1-5}; {1Gv 1,1-4|λόγος}; {Col 1,15-20|πρωτότοκος}; {Eb 1,1-4}.
+at: {Pr 8,22-31}; {Sir 24,8|σκηνή}; {Is 55,10-11}; {Es 34,6}.
+
+## 19-28 Io non sono
+breve: Da Gerusalemme arriva una commissione a chiedere conto a Giovanni di quello che fa. Lui risponde soprattutto dicendo chi non è: non il Cristo, non Elia, non il profeta. È soltanto una voce. Colui che conta è già in mezzo a loro, e non lo sanno.
+storia: Chi battezzava folle poteva essere preso per il capo di un movimento, e le autorità avevano motivo di informarsi. Flavio Giuseppe racconta che Erode Antipa fece uccidere Giovanni proprio per timore di una sommossa (*Antichità giudaiche* XVIII, 5, 2).
+ebraico: Le tre figure corrispondono a tre attese: il Messia figlio di Davide, il ritorno di Elia ({Ml 3,23|Ἠλίας}) e il profeta come Mosè ({Dt 18,15|προφήτης}). Non c’era un’unica idea di chi dovesse venire.
+aperte: L’insistenza sul «non sono» fa pensare che l’autore risponda a discepoli del Battista che lo ritenevano superiore a Gesù. Uno scritto cristiano più tardo parla di seguaci che lo proclamavano Messia.
+cattolica: Per il Catechismo Giovanni è «più che un profeta»: in lui si chiude il ciclo dei profeti cominciato con Elia, ed è la voce del Consolatore che viene (CCC 719).
+paralleli: {Mt 3,1-12}; {Mc 1,2-8}; {Lc 3,1-18}.
+at: {Is 40,3|φωνή}; {Ml 3,23}; {Dt 18,15}.
+
+## 29-34 L’agnello di Dio
+breve: Il giorno dopo Giovanni indica Gesù con un titolo che nessuno aveva mai usato per una persona: l’agnello di Dio. Racconta di averlo riconosciuto da un segno, lo Spirito sceso come colomba e rimasto su di lui. Il battesimo di Gesù non viene descritto: conta la testimonianza di chi ha visto.
+storia: Nel tempio si offrivano due agnelli al giorno, uno al mattino e uno verso sera ({Es 29,38-39|ἀμνός}), e a Pasqua se ne sacrificavano a migliaia. L’immagine era sotto gli occhi di tutti.
+ebraico: L’agnello pasquale non era un sacrificio per i peccati: il suo sangue segnava le case da risparmiare ({Es 12,7.13}). Il servo di Isaia, paragonato a un agnello, porta invece il peccato di molti ({Is 53,7.12|ἀμνός}). La frase di Giovanni unisce le due cose.
+aperte: Ci si chiede che cosa potesse intendere il Battista storico. Alcuni pensano all’agnello vittorioso di certi testi giudaici, altri ritengono che il titolo sia espresso con le parole della fede cristiana.
+cattolica: La Chiesa ripete questa frase in ogni messa prima della comunione. Il Catechismo vi legge insieme il servo sofferente e l’agnello pasquale (CCC 608). Lo Spirito che rimane su Gesù verrà poi dato ai suoi (CCC 1286-1287).
+paralleli: {Mt 3,13-17}; {Mc 1,9-11}; {Lc 3,21-22}; {Ap 5,6|ἀρνίον}.
+at: {Is 53,7}; {Es 12,3-13}; {Is 42,1}.
+
+## 35-42 Che cosa cercate?
+breve: Due discepoli di Giovanni lasciano il maestro e vanno dietro a Gesù. Lui si volta e chiede che cosa cercano; loro vogliono solo sapere dove abita. Rimangono con lui un pomeriggio, e basta perché uno dei due corra a chiamare il fratello. Il fratello è Simone, e riceve subito un nome nuovo.
+storia: Un maestro ebreo di solito veniva scelto dai suoi discepoli, che andavano a vivere accanto a lui per imparare. Qui l’incontro nasce dalla parola di un altro e diventa una catena: Giovanni, Andrea, Simone.
+aperte: Negli altri Vangeli Gesù chiama i primi quattro sulla riva del lago, mentre pescano ({Mc 1,16-20}). Le due scene si possono leggere come due momenti successivi, un primo incontro e poi la chiamata definitiva, ma nessun Vangelo lo dice.
+cattolica: Per Crisostomo Andrea non tiene per sé ciò che ha trovato, ma corre a dividerlo con il fratello (*Omelie su Giovanni* 19). Il Catechismo ricorda che «Cristo» traduce «Messia», cioè unto (CCC 436).
+paralleli: {Mt 4,18-22}; {Mc 1,16-20}; {Lc 5,1-11}; {Mt 16,17-18}.
+
+## 43-51 Sotto il fico
+breve: Filippo porta la notizia a Natanaele, che risponde con una battuta su Nazaret. Eppure va a vedere. Gesù gli mostra di conoscerlo già, e lui passa in un attimo dal sospetto alla fede. «Vedrai di più», gli dice Gesù: il cielo aperto, come nel sogno di Giacobbe.
+storia: Nazaret era un villaggio agricolo di poche centinaia di abitanti, e nessuna profezia ne parlava. La battuta può essere anche il campanilismo di chi veniva da Cana, lì vicino.
+ebraico: Tutto l’episodio gioca con la storia di Giacobbe: l’uomo dell’inganno ({Gen 27,35|δόλος}) che riceve il nome di Israele ({Gen 32,29|Ἰσραήλ}) e che a Betel vede gli angeli salire e scendere ({Gen 28,12|ἄγγελος}).
+aperte: Non sappiamo che cosa facesse Natanaele sotto il fico. Si è pensato che pregasse o studiasse la Legge, perché più tardi si racconta di maestri che insegnavano sotto quell’albero.
+Anche la sua identificazione con l’apostolo Bartolomeo è una tradizione, non un dato del testo.
+cattolica: Agostino vede nel fico, con le cui foglie si coprirono Adamo ed Eva, il segno del peccato: Gesù ha visto l’uomo quando era ancora nell’ombra (*Commento a Giovanni* 7). «Figlio di Dio» per Natanaele indica il Messia; il senso pieno si vedrà dopo la Pasqua (CCC 441-445).
+paralleli: {Mt 16,16-17}; {Mc 14,62}.
+at: {Gen 28,12-17}; {Sal 2,6-7}; {Dn 7,13}; {Zc 3,10|συκῆ}.

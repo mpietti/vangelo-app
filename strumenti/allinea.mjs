@@ -1,12 +1,12 @@
-// Elenca tutti i punti in cui le schede di un capitolo non seguono il greco: node strumenti/allinea.mjs 4
+// Elenca tutti i punti in cui le schede di un capitolo non seguono il greco: node strumenti/allinea.mjs [gv] 4
 // Legge il greco dai dati già generati, quindi vale anche quando genera.mjs si ferma.
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { RADICE } from './dati.mjs';
 import { leggiParole } from './contenuti.mjs';
-const c = Number(process.argv[2]);
-const cap = JSON.parse(await readFile(join(RADICE, `docs/data/mc/${c}.json`), 'utf8'));
-const schede = await leggiParole('mc', c);
+const c = Number(process.argv.at(-1)), libro = process.argv.length > 3 ? process.argv[2] : 'mc';
+const cap = JSON.parse(await readFile(join(RADICE, `docs/data/${libro}/${c}.json`), 'utf8'));
+const schede = await leggiParole(libro, c);
 let n = 0;
 for (const x of cap.versetti) {
   const id = `${x.v}${x.parte ?? ''}`;

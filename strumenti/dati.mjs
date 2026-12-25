@@ -8,6 +8,8 @@ const FONTI = {
   morphgnt: 'https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/',
   lxx: 'https://raw.githubusercontent.com/openscriptures/GreekResources/dd5a2fd530ab3c6b748c174cec38966c356d8111/',
   bizantino: 'https://raw.githubusercontent.com/byztxt/byzantine-majority-text/ec71074459e13b7ef9c3831fcc804d5e364f2dfc/editions/rp2018-2023/csv/',
+  // Westcott-Hort con analisi: serve per Gv 7,53–8,11, che l'edizione SBL non stampa.
+  wh: 'https://raw.githubusercontent.com/byztxt/greektext-westcott-hort/91473892d7f36f1227e5c24f8d994d1da40311ad/parsed/',
   ebraico: 'https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/',
 };
 
@@ -94,6 +96,8 @@ async function leggiSettanta() {
 // Lemmi che i due dataset registrano in modo diverso.
 const EQUIVALENZE = { 'δείκνυμι': 'δεικνυω', 'Μωϋσῆς': 'μωσευς', 'τεσσεράκοντα': 'τεσσαρακοντα', 'ἔσθω': ['εσθιω', 'φαγω'], 'ἐσθίω': ['εσθιω', 'φαγω'], 'Δαυίδ': 'δαβιδ', 'Ἠλίας': ['ηλιου', 'ηλιας'],
   'ἕνεκεν': 'ενεκα', 'ὀψία': 'οψιος', 'ἔννυχα': 'εννυχος', 'ἅλα': 'αλας', 'μεγιστάν': 'μεγιστανες',
+  'ἐραυνάω': 'ερευναω', 'ἕλκω': 'ελκυω', 'ἐμπίμπλημι': 'εμπιπλημι', 'χείμαρρος': 'χειμαρρους', 'οἶμαι': 'οιομαι', 'ἐχθές': 'χθες',
+  'ἀναμάρτητος': 'αναμαρτητος', 'στάδιος': 'σταδιον', 'μίγμα': 'μειγμα', 'πότερον': 'ποτερος', 'λάθρᾳ': 'λαθρα',
   'ἀλάβαστρος': 'αλαβαστρον', 'ἐξουδενέω': 'εξουδενοω',
   'Πέτρος': '-', // nella LXX c'è solo il nome comune «pietra»
   // La LXX li divide in più voci, MorphGNT li tiene uniti.
@@ -125,12 +129,28 @@ export async function versettiEbraici() {
   return mappa;
 }
 
-export async function marcoBizantino() {
+const FILE_BIZANTINO = { mc: 'MAR', gv: 'JOH' };
+export async function bizantino(libro) {
+  const file = FILE_BIZANTINO[libro];
   const [testo, analisi] = await Promise.all([
-    prendi('bizantino', 'accented/no-variants/MAR.csv'), prendi('bizantino', 'strongs/with-parsing/MAR.csv')]);
+    prendi('bizantino', `accented/no-variants/${file}.csv`), prendi('bizantino', `strongs/with-parsing/${file}.csv`)]);
   const leggi = t => new Map(t.trim().split(/\r?\n/).slice(1).map(r => {
     const m = r.match(/^(\d+),(\d+),"?(.*?)"?$/);
     return [`${m[1]},${m[2]}`, m[3]];
   }));
   return { testo: leggi(testo), analisi: leggi(analisi) };
+}
+
+// Westcott-Hort: versetto → [[lettere latine senza accenti, codice], …]. Fra due varianti si tiene la prima.
+const LATINE = { a: 'α', b: 'β', g: 'γ', d: 'δ', e: 'ε', z: 'ζ', h: 'η', q: 'θ', i: 'ι', k: 'κ', l: 'λ', m: 'μ', n: 'ν', x: 'ξ',
+  o: 'ο', p: 'π', r: 'ρ', s: 'σ', v: 'σ', t: 'τ', u: 'υ', f: 'φ', c: 'χ', y: 'ψ', w: 'ω' };
+export async function westcottHort(file) {
+  const testo = (await prendi('wh', `${file}.UWH`)).replace(/\s+/g, ' ')
+    .replace(/\|([^|]*)\|([^|]*)\|/g, '$1').replace(/[[\]]/g, '');
+  const versetti = new Map();
+  for (const m of testo.matchAll(/(\d+):(\d+) (.*?)(?=\s\d+:\d+ |$)/g)) {
+    versetti.set(`${m[1]},${m[2]}`, [...m[3].matchAll(/([a-z]+)[ \d]* \{([^}]+)\}/g)]
+      .map(x => [[...x[1]].map(l => LATINE[l]).join(''), x[2]]));
+  }
+  return versetti;
 }

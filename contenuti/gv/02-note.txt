@@ -1,0 +1,30 @@
+// Episodi del capitolo 2
+
+## 1-12 Il vino buono
+breve: A una festa di nozze finisce il vino, e la madre di Gesù glielo fa notare. Lui sembra tirarsi indietro, poi fa riempire d’acqua sei grandi anfore di pietra. Il vino che ne esce è migliore del primo. Quasi nessuno se ne accorge: solo i servitori, e i discepoli, che cominciano a credere.
+storia: Le nozze duravano fino a una settimana, e rimanere senza vino era una vergogna per la famiglia. Cana è di solito identificata con Khirbet Qana, un sito in collina circa quattordici chilometri a nord di Nazaret, o con Kafr Kanna, più vicina.
+ebraico: Il vino in abbondanza è uno dei segni dei tempi del Messia ({Am 9,13-14|οἶνος}; {Is 25,6}), e le nozze sono l’immagine dell’alleanza fra Dio e Israele ({Is 62,4-5|νύμφη}). Le anfore servivano ai riti di purificazione: quell’acqua lascia il posto a qualcosa di nuovo, senza che il vecchio sia disprezzato.
+aperte: Il centro discusso è la risposta di Gesù alla madre: vedi la scheda di τί. Ci si chiede anche se il segno abbia un senso eucaristico. Molti Padri lo hanno pensato, ma il testo non lo dice.
+Dove si trovi la Cana del Vangelo non è sicuro.
+cattolica: La Chiesa vede in Cana la conferma che il matrimonio è una cosa buona, e l’annuncio che sarà un segno efficace della presenza di Cristo (CCC 1613). In Maria che fa presente un bisogno riconosce il modello della sua intercessione (CCC 2618).
+Agostino osserva che lo stesso miracolo avviene ogni anno nelle viti, dove l’acqua delle nuvole diventa vino; solo che, essendo abituale, non ci stupisce più (*Commento a Giovanni* 8).
+paralleli: {Mc 2,22|οἶνος}; {Gv 19,25-27}; {Ap 19,7-9|γάμος}.
+at: {Am 9,13-14}; {Is 25,6}; {Gen 41,55}.
+
+## 13-22 Distruggete questo tempio
+breve: A Pasqua Gesù sale a Gerusalemme e trova nel tempio un mercato. Scaccia tutti, e chiama quel luogo «casa del Padre mio». Quando gli chiedono con quale autorità, risponde con una frase che nessuno capisce, su un tempio distrutto e rialzato dopo tre giorni. I discepoli la comprenderanno solo dopo la Pasqua.
+storia: Gli animali servivano ai pellegrini, che non potevano portarli da lontano. I cambiavalute fornivano la moneta di Tiro richiesta per la tassa del tempio. Non era un abuso privato, ma un servizio organizzato dalle autorità: per questo il gesto fu grave.
+ebraico: I profeti avevano annunciato che il Signore sarebbe entrato nel suo tempio per purificarlo ({Ml 3,1-3|ναός}) e che un giorno non vi sarebbero stati più mercanti ({Zc 14,21}). Il gesto di Gesù è un’azione simbolica come le loro.
+aperte: Gli altri Vangeli mettono l’episodio alla fine, pochi giorni prima della Passione ({Mc 11,15-17}). Alcuni pensano a due episodi distinti, i più a uno solo: Giovanni lo avrebbe anticipato per dare subito la chiave di lettura del racconto. Altri ritengono invece che la data giusta sia la sua, e che i quarantasei anni ne siano un indizio.
+cattolica: Per il Catechismo Gesù agisce per amore geloso verso il Padre, non per ostilità al tempio (CCC 584), e annunciandone la fine parla della propria morte: il suo corpo è il vero luogo in cui Dio abita (CCC 586).
+paralleli: {Mt 21,12-13}; {Mc 11,15-17}; {Lc 19,45-46}; {Mc 14,58|ναός}.
+at: {Sal 69,10|ζῆλος}; {Zc 14,21}; {Ml 3,1}.
+
+## 23-25 Che cosa c’è nell’uomo
+breve: Durante la festa molti credono, impressionati dai segni. Gesù però non si fida di quell’entusiasmo. Conosce le persone dall’interno e non ha bisogno che gliele spieghino.
+storia: A Pasqua Gerusalemme si riempiva di pellegrini, e l’attesa di un liberatore si accendeva facilmente. Lo si vedrà in {Gv 6,15|βασιλεύς}, quando la folla vorrà farlo re.
+ebraico: Conoscere il cuore dell’uomo nell’Antico Testamento è un privilegio di Dio: {1Sam 16,7|καρδία}; {1Re 8,39|καρδία}.
+aperte: Giovanni parla spesso di una fede nata dai segni. Non la disprezza, perché può essere un inizio (versetto 11), ma mostra che da sola non basta. Dove stia il confine è discusso.
+cattolica: Il Catechismo ricorda che i segni invitano a credere, ma non soddisfano la curiosità né il desiderio di magia (CCC 548). Agostino paragona questi primi credenti ai catecumeni, che hanno il nome di Cristo ma non ancora il sacramento (*Commento a Giovanni* 11).
+paralleli: {Gv 4,48|σημεῖον}; {Gv 12,42-43}.
+at: {1Sam 16,7}; {Ger 17,9-10}.

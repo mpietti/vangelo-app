@@ -1,0 +1,21 @@
+// Episodi del capitolo 3
+
+## 1-21 Nascere dall’alto
+breve: Nicodemo è un uomo importante e viene di notte. Crede di sapere chi ha davanti, ma Gesù gli dice che per entrare nel regno non basta sapere: bisogna nascere una seconda volta, da Dio. Poi il discorso si allarga: Dio ha amato il mondo fino a dare suo Figlio. Il giudizio non cade dall’alto, si compie quando qualcuno preferisce restare al buio.
+storia: Nicodemo faceva parte del sinedrio, il consiglio di circa settanta membri con cui Roma lasciava governare gli affari interni. Un Nicodemo ricco e influente è ricordato a Gerusalemme prima della guerra del 70, ma non si può dire che sia lo stesso.
+ebraico: L’acqua e lo Spirito insieme sono la promessa di {Ez 36,25-27|πνεῦμα} e di {Is 44,3|πνεῦμα}. Il soffio che ridà vita è in {Ez 37,9-10|πνεῦμα}. Per questo Gesù si stupisce che un maestro d’Israele non capisca. Il serpente di bronzo viene da {Nm 21,8-9|ὄφις}.
+aperte: Non è chiaro dove finiscano le parole di Gesù: al versetto 12, al 15 o al 21. Molti attribuiscono all’evangelista i versetti 16-21, che parlano del Figlio in terza persona.
+Il dialogo in greco si regge sul doppio senso di ἄνωθεν, che in aramaico non funziona allo stesso modo: segno, per molti, che Giovanni ha rielaborato con libertà.
+cattolica: La Chiesa ha sempre letto il versetto 5 come fondamento del battesimo (CCC 1215), necessario per chi ha conosciuto il Vangelo e può chiederlo; Dio però non è legato ai suoi sacramenti (CCC 1257). Il versetto 16 è per il Catechismo il punto più alto dell’amore di Dio (CCC 219; 458).
+Agostino spiega così il serpente: chi guardava quello di bronzo guariva dal veleno, chi guarda con fede la morte di Cristo guarisce dal peccato (*Commento a Giovanni* 12).
+paralleli: {Mc 10,15|βασιλεία}; {Tt 3,5|λουτρόν}; {1Pt 1,23|ἀναγεννάω}; {1Gv 4,9-10|μονογενής}.
+at: {Ez 36,25-27}; {Nm 21,4-9|ὄφις}; {Gen 22,2}; {Is 52,13|ὑψόω}.
+
+## 22-36 L’amico dello sposo
+breve: Per un po’ Gesù e Giovanni battezzano nella stessa regione, e i discepoli di Giovanni sono gelosi. Lui no. Si paragona all’amico dello sposo, che ha preparato la festa ed è felice di farsi da parte. Le sue ultime parole sono: lui deve crescere, io diminuire.
+storia: L’amico dello sposo aveva un ruolo preciso nelle nozze: trattava con la famiglia, organizzava, garantiva. Solo Giovanni racconta che i due gruppi battezzavano nello stesso periodo, e molti storici ritengono credibile la notizia, perché metteva Gesù sullo stesso piano del Battista.
+ebraico: Lo sposo d’Israele è Dio ({Os 2,18-22}; {Is 62,5|νυμφίος}). Che il Battista usi l’immagine per Gesù dice già molto. Le discussioni sulla purificazione erano vivaci in tutto il giudaismo del tempo.
+aperte: Non sappiamo su che cosa vertesse la discussione del versetto 25. È discusso anche chi pronunci i versetti 31-36: vedi la scheda di ἐρχόμενος.
+cattolica: Il Catechismo presenta il Battista come colui che trova la sua gioia nell’essere amico dello sposo (CCC 523) e spiega che il suo battesimo era per la conversione, quello di Gesù per una nuova nascita (CCC 720).
+paralleli: {Mc 1,14}; {Mc 2,19-20|νυμφίος}; {Mt 11,11}; {At 19,1-5|βάπτισμα}.
+at: {Is 62,5}; {Os 2,18}; {Ger 33,11|νυμφίος}.
