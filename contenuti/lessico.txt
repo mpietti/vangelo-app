@@ -239,3 +239,94 @@
 εἰσέρχομαι | entrare | εἰς e ἔρχομαι «andare» | -
 ἔξω | fuori | da ἐκ | esotico, essoterico
 πάντοθεν | da ogni parte | da πᾶς «tutto» | -
+// --- capitolo 2 ---
+πάλιν | di nuovo, ancora | - | palinsesto, palindromo, palinodia
+διά | con il genitivo: attraverso, per mezzo di; con l’accusativo: a causa di, per | - | diametro, diagonale, dialogo
+ἀκούω | ascoltare, udire; anche obbedire | - | acustica
+οἶκος | casa, famiglia, casato | parente del latino *vicus* | economia, ecologia, diocesi, parrocchia
+συνάγω | radunare, raccogliere | σύν «insieme» e ἄγω «condurre» | sinagoga
+χωρέω | fare posto, contenere; avanzare | da χῶρος «spazio» | -
+μηδέ | e non, neppure | μή e δέ | -
+παραλυτικός | paralitico | da παραλύω «sciogliere di lato», indebolire | paralitico, paralisi
+αἴρω | sollevare, portare; portare via | - | -
+τέσσαρες | quattro | - | tetraedro, tetragono, tessera
+μή | non; nelle domande attende la risposta «no» | - | -
+ὄχλος | folla, massa | - | oclocrazia, il governo della folla
+ἀποστεγάζω | togliere il tetto, scoperchiare | ἀπό e στέγη «tetto» | -
+στέγη | tetto | da στέγω «coprire», parente del latino *tego* | -
+ὅπου | dove | - | -
+ἐξορύσσω | scavare via, aprire un varco | ἐκ e ὀρύσσω «scavare» | -
+χαλάω | allentare, calare giù | - | calare, attraverso il latino
+κράβαττος | giaciglio, lettuccio da poveri | parola straniera, di origine incerta | -
+πίστις | fede, fiducia, fedeltà | dalla radice di πείθω «persuadere» | -
+τέκνον | figlio, creatura generata | da τίκτω «generare» | -
+τις | qualcuno, un certo, qualcosa | stessa radice del latino *quis* | -
+κάθημαι | sedere, stare seduto | κατά «giù» ed ἧμαι «sedere» | -
+διαλογίζομαι | ragionare fra sé, discutere | διά e λογίζομαι «calcolare» | dialogo è affine, da διαλέγομαι
+καρδία | cuore, sede del pensiero e della volontà | stessa radice del latino *cor* | cardiologo, tachicardia, pericardio
+οὕτω(ς) | così | da οὗτος «questo» | -
+βλασφημέω | bestemmiare, ingiuriare | il secondo elemento è la radice di φημί «dire» | blasfemo; per via popolare, biasimare
+εἰ | se | - | -
+εἷς | uno, uno solo | - | -
+ἐπιγινώσκω | riconoscere, accorgersi, conoscere bene | ἐπί e γινώσκω «conoscere» | dalla radice di γινώσκω: diagnosi, gnosi
+εὐκοπώτερος | più facile; comparativo di εὔκοπος | εὖ e κόπος «fatica» | -
+ἤ | o, oppure; dopo un comparativo, che | - | -
+περιπατέω | camminare; comportarsi | περί e πατέω «calcare» | peripatetico
+γῆ | terra | - | geografia, geologia, geometria
+ἔμπροσθεν | davanti a | ἐν e πρόσθεν «davanti» | -
+ἐξίστημι | mettere fuori di sé; all’intransitivo, essere sbalordito | ἐκ e ἵστημι «stare» | estasi
+δοξάζω | glorificare, lodare | da δόξα «gloria» | dossologia
+οὐδέποτε | mai | οὐδέ e ποτέ | -
+Λευί | Levi | ebraico Lēwî | Levi, levita
+Ἁλφαῖος | Alfeo | nome aramaico, *Ḥalpay* | Alfeo
+τελώνιον | banco delle imposte, dogana | da τελώνης «esattore» | -
+τελώνης | esattore di dazi, pubblicano | τέλος «tassa» e ὠνέομαι «comprare»: chi prende in appalto le tasse | -
+ἁμαρτωλός | peccatore | dalla radice di ἁμαρτάνω «sbagliare, peccare» | amartiologia
+συνανάκειμαι | stare a tavola insieme, sdraiati | σύν, ἀνά e κεῖμαι «giacere» | -
+μαθητής | discepolo, chi impara | dalla radice di μανθάνω «imparare» | matematica, da μάθημα
+Φαρισαῖος | fariseo | aramaico *pərîšayyā*, di solito inteso «i separati» | fariseo
+ἐσθίω | mangiare | l’aoristo ἔφαγον viene da un’altra radice | da quella radice: esofago, antropofago
+χρεία | bisogno, necessità | dalla radice di χράομαι «usare» | -
+ἰσχύω | essere forte, in salute; potere | da ἰσχύς «forza» | -
+ἰατρός | medico | da ἰάομαι «guarire» | pediatra, geriatria, odontoiatra
+δίκαιος | giusto | da δίκη «giustizia» | sindaco, da σύνδικος
+νηστεύω | digiunare | da νῆστις «digiuno» | digiuno, l’intestino detto in medicina *nestis*
+σός | tuo | - | -
+νυμφών | sala delle nozze, camera nuziale | da νύμφη «sposa» | ninfa
+νυμφίος | sposo | da νύμφη «sposa» | ninfa, paraninfo
+ὅσος | quanto, tutto quello che | - | -
+χρόνος | tempo che scorre, durata | - | cronologia, cronometro, sincrono
+ὅταν | quando, ogni volta che | ὅτε e ἄν | -
+ἀπαίρω | portare via, togliere | ἀπό e αἴρω «sollevare» | -
+τότε | allora | - | -
+οὐδείς | nessuno, niente | οὐδέ ed εἷς «uno» | -
+ἐπίβλημα | pezza, toppa | ἐπί e βάλλω «gettare»: ciò che si mette sopra | da βάλλω: emblema, problema
+ῥάκος | pezzo di stoffa, straccio | - | -
+ἄγναφος | grezzo, non ancora follato | ἀ- privativo e γνάπτω «cardare, follare» | -
+ἐπιράπτω | cucire sopra | ἐπί e ῥάπτω «cucire» | rapsodia, «canto cucito»
+ἱμάτιον | mantello, veste | dalla radice di ἕννυμι «vestire» | -
+παλαιός | vecchio, antico | da πάλαι «un tempo» | paleolitico, paleontologia
+πλήρωμα | ciò che riempie o completa, pienezza | da πληρόω «riempire» | pleroma
+χείρων | peggiore | comparativo di κακός | -
+σχίσμα | strappo, divisione | da σχίζω «spaccare» | scisma
+βάλλω | gettare, mettere | - | balistica, simbolo, metabolismo
+οἶνος | vino | stessa parola antica del latino *vinum* | enologia, enoteca
+νέος | nuovo, giovane, recente | stessa radice del latino *novus* | neologismo, neonato, neolitico
+ἀσκός | otre di pelle | - | -
+ῥήγνυμι | rompere, squarciare | - | emorragia
+παραπορεύομαι | passare accanto, passare attraverso | παρά e πορεύομαι «andare» | -
+σπόριμος | seminato; al neutro plurale, campi di grano | da σπείρω «seminare» | spora, sporadico
+τίλλω | strappare, cogliere | - | -
+στάχυς | spiga | - | -
+ἴδε | ecco, guarda | imperativo di εἶδον «vedere» | -
+ἔξεστι(ν) | è lecito, è permesso | ἐκ ed εἰμί «essere» | -
+ἀναγινώσκω | leggere | ἀνά e γινώσκω «riconoscere» | -
+Δαυίδ | Davide | ebraico Dāwid | Davide
+πεινάω | avere fame | da πεῖνα «fame» | -
+πῶς | come? in che modo? | - | -
+Ἀβιαθάρ | Abiatar | ebraico ʾEvyātār | Abiatar
+ἀρχιερεύς | sommo sacerdote; al plurale, capi dei sacerdoti | ἀρχι- «capo» e ἱερεύς «sacerdote» | -
+ἄρτος | pane, pagnotta | - | -
+πρόθεσις | presentazione, esposizione; proposito | πρό e τίθημι «porre» | protesi è affine, da πρόσθεσις
+δίδωμι | dare, concedere | stessa radice del latino *do* | dose, antidoto, aneddoto
+σύν | insieme con | - | sintesi, simpatia, sinfonia

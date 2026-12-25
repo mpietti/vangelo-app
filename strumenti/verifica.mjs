@@ -38,11 +38,13 @@ function salmo(c) {
   if (c === 147) return [146, 147];
   return [c];
 }
+// Geremia greco ha i capitoli in un altro ordine.
+const geremia = c => c >= 26 && c <= 43 ? c + 7 : c === 44 || c === 45 ? 51 : c === 46 ? 26 : c === 47 ? 29 : c === 48 ? 31 : c === 50 ? 27 : c === 51 ? 28 : c;
 const DOPPI = { JoshB: 'JoshA', JudgB: 'JudgA', TobBA: 'TobS', DanTh: 'DanOG' };
 function chiaviNellaLxx(sigla, c, v) {
   const file = AT[sigla][0];
   if (!file) return null;
-  const posti = SPOSTATI[`${sigla} ${c},${v}`] ?? (sigla === 'Sal' ? salmo(c) : [c]).flatMap(x => [`${x},${v}`]);
+  const posti = SPOSTATI[`${sigla} ${c},${v}`] ?? (sigla === 'Sal' ? salmo(c) : [sigla === 'Ger' ? geremia(c) : c]).flatMap(x => [`${x},${v}`]);
   const trovate = posti.flatMap(p => [file, DOPPI[file]].filter(Boolean).flatMap(f => lxx.versetti.get(`${f}.${p.replace(',', '.')}`) ?? []));
   return trovate.length ? new Set(trovate) : null;
 }
@@ -146,10 +148,14 @@ if (privato) {
   const IGNORA = /^(testo-privato|\.dati|\.prova|\.git|\.claude|node_modules)([\\/]|$)/;
   const file = (await readdir(RADICE, { recursive: true })).filter(f => !IGNORA.test(f) && /\.(md|txt|json|js|mjs|html|css|webmanifest)$/.test(f));
   for (const f of file) {
-    const p = liscio(await readFile(join(RADICE, f), 'utf8')).split(' ');
-    for (let i = 0; i + N <= p.length; i++) {
-      const v = frasi.get(p.slice(i, i + N).join(' '));
-      if (v) { errore(f, `sette parole di fila uguali alla CEI (${v})`); break; }
+    // Nelle schede ogni parola ha la sua riga: i significati letterali messi in fila non sono una citazione.
+    const testo = await readFile(join(RADICE, f), 'utf8');
+    for (const brano of f.endsWith('-parole.txt') ? testo.split('\n') : [testo]) {
+      const p = liscio(brano).split(' ');
+      for (let i = 0; i + N <= p.length; i++) {
+        const v = frasi.get(p.slice(i, i + N).join(' '));
+        if (v) { errore(f, `sette parole di fila uguali alla CEI (${v})`); break; }
+      }
     }
   }
 }

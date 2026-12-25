@@ -1,0 +1,40 @@
+// Episodi del capitolo 2
+
+## 1-12 Calato dal tetto
+breve: Quattro persone smontano un tetto per portare un paralitico davanti a Gesù. Tutti aspettano una guarigione, lui comincia da un’altra parte: gli dice che i suoi peccati sono perdonati. Gli scribi capiscono subito la portata della frase, perché per loro perdonare i peccati spetta a Dio solo. La guarigione arriva dopo, come prova visibile di quel perdono.
+storia: Le case dei villaggi avevano un tetto piano, a cui si saliva di solito da una scala esterna. Era fatto di travi, rami e fango pressato. Per questo Marco può dire che lo «scavarono»; Luca, che pensa a case di città, parla di tegole ({Lc 5,19}).
+ebraico: Che Dio perdoni i peccati è detto spesso nelle Scritture ({Es 34,6-7}; {Is 43,25}), e in {Sal 103,3} perdono e guarigione sono messi in fila. Il passivo «sono perdonati» può voler dire «Dio ti perdona», come direbbe un profeta: così Natan a Davide in {2Sam 12,13}. Ma al versetto 10 Gesù rivendica per sé quell’autorità, ed è questo che suona come una bestemmia.
+aperte: Che cosa significa «Figlio dell’uomo», l’espressione con cui Gesù parla di sé? In aramaico può voler dire semplicemente «un uomo»; in {Dn 7,13} è la figura che riceve da Dio il regno. La scheda di υἱός al versetto 10 entra nel dettaglio.
+Alcuni studiosi pensano che il racconto unisca due episodi, una guarigione e una discussione sul perdono, perché la frase del versetto 5 è ripresa quasi uguale al versetto 10. Altri vedono in quella ripetizione un modo di raccontare tipico di Marco.
+cattolica: Il Catechismo cita questo passo per dire che Gesù perdona con autorità divina, e che ha voluto affidare agli uomini l’esercizio di questo potere (CCC 1441). Beda nota quanto conti la fede degli altri: per la fede di chi lo porta, il malato si rialza guarito nel corpo e nell’anima (citato nella *Catena aurea*).
+paralleli: {Mt 9,1-8}; {Lc 5,17-26}.
+at: {Is 43,25}; {Sal 103,3}; {Dn 7,13-14|ἐξουσία}.
+
+## 13-17 A tavola con Levi
+breve: Gesù chiama un esattore delle tasse e poi mangia con lui e con i suoi amici. A tavola si condivide molto più del cibo: sedersi con qualcuno è riconoscerlo come uno dei propri. Gli scribi chiedono ragione ai discepoli, e risponde Gesù: il medico va dai malati.
+storia: I pubblicani prendevano in appalto la riscossione di dazi e tasse e guadagnavano su quanto riuscivano a incassare. Cafarnao stava vicino a un confine, su una strada di passaggio, e il banco di Levi serviva probabilmente per le merci. In Galilea i dazi andavano a Erode Antipa. L’accusa contro i pubblicani era doppia: disonestà e collaborazione con il potere.
+ebraico: I farisei erano un movimento di laici che voleva portare nella vita di ogni giorno la purità richiesta ai sacerdoti nel tempio, a cominciare dalla tavola. «Peccatori» poteva indicare chi viveva apertamente contro la Legge, ma anche chi non la osservava con quel rigore.
+aperte: Levi è Matteo? In {Mt 9,9|τελώνιον} la stessa scena riguarda un uomo di nome Matteo, e la tradizione li ha identificati. Marco però non lo dice, e nella lista dei Dodici nomina Matteo senza collegarlo a Levi ({Mc 3,18}). Può essere un uomo con due nomi, oppure due persone.
+Si discute anche se la casa del banchetto sia di Levi o di Gesù: vedi la scheda di οἰκίᾳ.
+cattolica: Mangiando con i peccatori Gesù mostra che il suo modo di accoglierli è quello di Dio, e li ammette già al banchetto dei tempi del Messia (CCC 589). L’invito è alla conversione, ma viene dopo l’accoglienza, non prima (CCC 545). Per Crisostomo Levi e Matteo sono la stessa persona, e nella Bibbia altri hanno due nomi, come Ietro (citato nella *Catena aurea*).
+paralleli: {Mt 9,9-13}; {Lc 5,27-32}.
+at: {Os 6,6}, che Matteo cita nel suo racconto.
+
+## 18-22 Lo sposo è qui
+breve: Perché i discepoli di Gesù non digiunano come gli altri? Gesù risponde con un’immagine di nozze: finché c’è lo sposo si fa festa. Aggiunge però che lo sposo sarà portato via, ed è la prima ombra della Passione. Le due immagini seguenti, la toppa e il vino, dicono che il nuovo non si può cucire sul vecchio.
+storia: La Legge chiedeva il digiuno in un solo giorno all’anno, quello dell’Espiazione. I farisei più osservanti digiunavano anche due volte alla settimana, come ricorda {Lc 18,12|νηστεύω}. Era un segno di pentimento e di attesa, e chi non lo faceva poteva sembrare poco serio.
+ebraico: Nei profeti lo sposo d’Israele è Dio ({Os 2,18-22}; {Is 54,5}; {Is 62,5|νυμφίος}). L’Antico Testamento non chiama mai con chiarezza «sposo» il Messia: applicando a sé quell’immagine Gesù dice di più di quanto sembri. Il vino abbondante è un segno dei tempi ultimi ({Is 25,6}; {Gl 4,18}).
+aperte: Molti pensano che la frase sui giorni in cui si digiunerà rifletta la pratica delle prime comunità, che ripresero il digiuno. Altri la considerano una parola di Gesù che già prevede una morte violenta. Le due spiegazioni possono stare insieme: la comunità digiuna proprio ricordando lo sposo tolto.
+cattolica: Il Catechismo parte da questo versetto per parlare di Cristo sposo della Chiesa (CCC 796). Il digiuno resta, con la preghiera e l’elemosina, una delle tre forme della penitenza (CCC 1434), ma vale solo se nasce dalla conversione del cuore (CCC 1430).
+paralleli: {Mt 9,14-17}; {Lc 5,33-39}; {Gv 3,29|νυμφίος}.
+at: {Is 62,5}; {Os 2,18-22}.
+
+## 23-28 Spighe di sabato
+breve: I discepoli strappano qualche spiga camminando. Raccogliere dai campi altrui per fame era permesso; il problema è che è sabato. Gesù ricorda un gesto di Davide, che per fame infranse una regola sacra, e ne ricava un principio: il sabato è un dono fatto all’uomo.
+storia: Spigolare con la mano in un campo non proprio era consentito dalla Legge ({Dt 23,26}). Il riposo valeva però anche nel tempo della mietitura ({Es 34,21}), e la Mishnà, messa per iscritto più tardi, mette il mietere fra i trentanove lavori vietati di sabato (*Shabbat* 7, 2).
+ebraico: Gesù non dice che il sabato non conta: discute su come osservarlo, come facevano i maestri del suo tempo. Un detto rabbinico è vicinissimo al suo: «Il sabato è stato dato a voi, e non voi al sabato» (*Mekhilta* su {Es 31,14}). Serviva a giustificare chi viola il riposo per salvare una vita.
+aperte: In {1Sam 21,2-7|ἄρτος} il sacerdote che dà i pani a Davide è Achimelech, non suo figlio Abiatar. È una delle difficoltà più note di Marco: vedi la scheda di Ἀβιαθάρ.
+Il versetto 28 può concludere il discorso di Gesù o essere un commento dell’evangelista. Cambia chi parla, non il senso.
+cattolica: Per il Catechismo Gesù non viola la santità del sabato, ma ne dà con autorità l’interpretazione autentica (CCC 2173). Il riposo è pensato perché tutti, a cominciare dai poveri, abbiano tregua dal lavoro e dal culto del denaro (CCC 2172).
+paralleli: {Mt 12,1-8}; {Lc 6,1-5}.
+at: {1Sam 21,2-7}; {Lv 24,5-9|ἄρτος}; {Es 20,8-11|σάββατον}; {Dt 23,26}.

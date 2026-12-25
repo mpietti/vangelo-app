@@ -49,3 +49,17 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 
 **Etimologie**
 - Controllate a campione su [Wiktionary](https://en.wiktionary.org): ἀκολουθέω, δίκτυον, ἀδελφός, θηρίον, φιμός, κάμηλος, θεός, λεπρός, ὀργή, θύρα, ζητέω, ὀπίσω, καιρός, ἀγαπητός.
+
+## Marco 2
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 2,4; 2,10; 2,15-17; 2,22; 2,26. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/2): tetti delle case, «Figlio dell’uomo», banco delle imposte di Cafarnao, farisei, testimoni e spiegazioni di 2,26 (Abiatar), pani della presentazione.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Mishnà, [*Shabbat* 7, 2](https://www.sefaria.org/Mishnah_Shabbat.7.2): i trentanove lavori.
+- [*Mekhilta*, Shabbata 1](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Shabbata.1) e [*Yoma* 85b](https://www.sefaria.org/Yoma.85b): «il sabato è dato a voi».
+- Tommaso d’Aquino, [*Catena aurea* su Marco 2](https://isidore.co/aquinas/english/CAMark.htm): Beda sulla fede degli altri, Crisostomo su Levi e Matteo.
+
+**Magistero**
+- *Catechismo*: 545, 589, 796, 1430, 1434, 1441, 2172, 2173.
