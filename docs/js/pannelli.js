@@ -77,7 +77,7 @@ async function risultati(q) {
   const trovati = [];
   for (const libro of stato.libri) {
     if (greca && libro.gruppo) continue;
-    const capitoli = await Promise.all(libro.versetti.map((_, i) => capitolo(libro.id, i + 1)));
+    const capitoli = greca ? await Promise.all(libro.versetti.map((_, i) => capitolo(libro.id, i + 1))) : [];
     if (greca) {
       for (const cap of capitoli) for (const x of cap.versetti) {
         if (x.parte) continue;
