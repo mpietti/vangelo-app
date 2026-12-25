@@ -1145,3 +1145,111 @@
 μεσονύκτιον | mezzanotte | μέσος «mezzo» e νύξ «notte» | -
 ἀλεκτοροφωνία | canto del gallo | ἀλέκτωρ «gallo» e φωνή «voce» | -
 ἐξαίφνης | all’improvviso | - | -
+// --- capitolo 14 ---
+πάσχα | Pasqua, agnello pasquale | dall’aramaico *pasḥā*, ebraico *pesaḥ* | Pasqua, pasquale
+ἄζυμος | senza lievito; al plurale, la festa degli Azzimi | ἀ- privativo e ζύμη «lievito» | azzimo
+ἑορτή | festa | - | -
+ἀλάβαστρος | vasetto di alabastro per profumi | - | alabastro
+μύρον | olio profumato, unguento | - | -
+νάρδος | nardo, essenza ricavata da una pianta dell’India | parola di origine orientale | nardo
+πιστικός | genuino, puro (senso incerto) | forse da πίστις «fede, affidabilità» | -
+πολυτελής | costoso, prezioso | πολύς «molto» e τέλος nel senso di «spesa» | -
+καταχέω | versare sopra | κατά «giù» e χέω «versare» | -
+ἀπώλεια | rovina, spreco | da ἀπόλλυμι «distruggere, perdere» | -
+πιπράσκω | vendere | - | -
+ἐπάνω | sopra, più di | ἐπί e ἄνω «su» | -
+τριακόσιοι | trecento | τρεῖς «tre» ed ἑκατόν «cento» | -
+κόπος | fatica, fastidio | da κόπτω «battere» | -
+παρέχω | procurare, causare | παρά e ἔχω «avere» | -
+ἐργάζομαι | lavorare, compiere | da ἔργον «opera» | energia, ergonomia
+πάντοτε | sempre | da πᾶς «tutto» | -
+εὖ | bene | - | eufemismo, euforia, eutanasia
+προλαμβάνω | prendere prima, anticipare | πρό e λαμβάνω «prendere» | prolessi
+μυρίζω | ungere con profumo | da μύρον «profumo» | -
+ἐνταφιασμός | preparazione per la sepoltura | ἐν e τάφος «tomba» | epitaffio, cenotafio
+μνημόσυνον | ricordo, memoriale | dalla radice di μιμνῄσκομαι «ricordare» | mnemonico, amnesia
+χαίρω | rallegrarsi; all’imperativo, saluto | stessa radice di χαρά «gioia» e χάρις «grazia» | -
+ἐπαγγέλλομαι | promettere | ἐπί e ἀγγέλλω «annunciare» | -
+ἀργύριον | argento, denaro | da ἄργυρος «argento» | -
+εὐκαίρως | al momento opportuno | εὖ «bene» e καιρός «momento» | -
+θύω | sacrificare, immolare | - | -
+ποῦ | dove? | - | -
+ἀπαντάω | andare incontro, incontrare | ἀπό e ἀντί «di fronte» | -
+κεράμιον | brocca, vaso di terracotta | da κέραμος «argilla» | ceramica
+βαστάζω | portare un peso | - | -
+οἰκοδεσπότης | padrone di casa | οἶκος «casa» e δεσπότης «padrone» | despota, economia
+κατάλυμα | alloggio, stanza per gli ospiti | da καταλύω «sciogliere i finimenti», quindi fermarsi ad alloggiare | -
+ἀνάγαιον | stanza al piano superiore | ἀνά «su» e γῆ «terra» | -
+ἕτοιμος | pronto | - | -
+ἐμβάπτω | intingere | ἐν e βάπτω «immergere» | battesimo, dalla stessa radice
+τρύβλιον | piatto, scodella | - | -
+γεννάω | generare; al passivo, nascere | dalla radice di γένος «stirpe» | genesi, idrogeno
+διαθήκη | alleanza; anche testamento | da διατίθημι «disporre» | -
+ἐκχέω | versare, spargere | ἐκ «fuori» e χέω «versare» | -
+γένημα | frutto, prodotto | dalla radice di γίγνομαι «nascere» | genetica, genesi
+ἄμπελος | vite | - | ampelografia
+ὑμνέω | cantare un inno | da ὕμνος «inno» | inno
+πατάσσω | colpire | - | -
+διασκορπίζω | disperdere | διά e σκορπίζω «sparpagliare» | -
+σήμερον | oggi | da ἡμέρα «giorno» | effimero, da ἡμέρα
+πρίν | prima | - | -
+δίς | due volte | da δύο «due» | dimorfismo, dilemma
+ἀλέκτωρ | gallo | - | -
+τρίς | tre volte | da τρεῖς «tre» | triade
+ἐκπερισσῶς | con grande insistenza | ἐκ e περισσῶς «oltre misura» | -
+συναποθνῄσκω | morire insieme | σύν e ἀποθνῄσκω «morire» | -
+χωρίον | podere, terreno | da χώρα «luogo, regione» | corografia
+Γεθσημανί | Getsemani | dall’ebraico o aramaico: «frantoio per l’olio» | Getsemani
+ἀδημονέω | essere in angoscia | - | -
+αββα | padre | aramaico *ʾabbā* | abate, abbazia
+παραφέρω | portare via, allontanare | παρά e φέρω «portare» | -
+πειρασμός | tentazione, prova | da πειράζω «mettere alla prova» | pirata, empirico, dalla stessa radice
+πρόθυμος | pronto, ben disposto | πρό e θυμός «animo, slancio» | -
+ἀσθενής | debole, malato | ἀ- privativo e σθένος «forza» | astenia, astenico
+καταβαρύνομαι | essere appesantito | κατά e βαρύνω, da βαρύς «pesante» | baritono, barometro
+παραγίνομαι | arrivare, presentarsi | παρά e γίνομαι «diventare, trovarsi» | -
+μάχαιρα | spada corta, coltello | - | -
+ξύλον | legno, bastone, albero | - | xilofono, silografia
+σύσσημον | segnale convenuto | σύν «insieme» e σῆμα «segno» | semaforo, semantica
+φιλέω | amare, voler bene; baciare | da φίλος «amico, caro» | filosofia, filantropo
+ἀπάγω | condurre via | ἀπό e ἄγω «condurre» | -
+ἀσφαλῶς | con sicurezza, sotto buona guardia | ἀ- privativo e σφάλλω «far cadere» | -
+καταφιλέω | baciare con affetto | κατά, che rafforza, e φιλέω «baciare» | filantropo
+σπάομαι | sguainare, tirare | - | spasmo, spastico
+παίω | colpire | - | -
+ἀφαιρέω | togliere via, staccare | ἀπό e αἱρέω «prendere» | aferesi
+ὠτάριον | orecchio, orecchietto | diminutivo di οὖς «orecchio» | otite
+συλλαμβάνω | afferrare, arrestare; anche concepire | σύν e λαμβάνω «prendere» | sillaba
+νεανίσκος | giovane, ragazzo | da νέος «nuovo, giovane» | neofita, neologismo
+περιβάλλω | avvolgere, rivestire | περί «attorno» e βάλλω «gettare» | -
+σινδών | tela di lino fine, lenzuolo | parola di origine straniera | sindone
+γυμνός | nudo, poco vestito | - | ginnastica, ginnasio
+ἔσω | dentro | da εἰς «in» | esoterico, dalla stessa radice
+αὐλή | cortile, palazzo | - | aula
+συγκάθημαι | sedere insieme | σύν e κάθημαι «sedere» | -
+ὑπηρέτης | servo, guardia | in origine forse «rematore», da ὑπό ed ἐρέτης «rematore» | -
+θερμαίνομαι | scaldarsi | da θερμός «caldo» | termometro, terme
+φῶς | luce, fuoco | - | fotografia, fosforo
+μαρτυρία | testimonianza | da μάρτυς «testimone» | martirio
+ἴσος | uguale, concorde | - | isoscele, isobara
+ναός | santuario, la parte più interna del tempio | da ναίω «abitare» | -
+χειροποίητος | fatto da mani d’uomo | χείρ «mano» e ποιέω «fare» | chirurgo, poeta
+ἀχειροποίητος | non fatto da mani d’uomo | ἀ- privativo e χειροποίητος «fatto a mano» | acheropita
+καταμαρτυρέω | testimoniare contro | κατά «contro» e μαρτυρέω «testimoniare» | martire
+εὐλογητός | benedetto; detto di Dio | da εὐλογέω «benedire» | elogio
+διαρρήγνυμι | strappare, lacerare | διά e ῥήγνυμι «rompere» | -
+μάρτυς | testimone; più tardi, chi testimonia con la vita | - | martire, martirologio
+φαίνω | apparire, sembrare | dalla radice di φῶς «luce» | fenomeno, fantasia
+περικαλύπτω | coprire tutt’intorno | περί «attorno» e καλύπτω «coprire» | apocalisse, dalla stessa radice
+κολαφίζω | prendere a pugni | da κόλαφος «pugno» | colpo, attraverso il latino
+ῥάπισμα | schiaffo, percossa | da ῥαπίζω «colpire» | -
+κάτω | giù, in basso | da κατά «giù» | catodo, da κατά
+παιδίσκη | ragazza, serva | da παῖς «ragazzo, servo» | pediatra
+ἀρνέομαι | negare, rinnegare | - | -
+ἐπίσταμαι | sapere, capire | - | epistemologia
+προαύλιον | atrio, ingresso davanti al cortile | πρό «davanti» e αὐλή «cortile» | aula
+ἀληθῶς | veramente | da ἀληθής «vero» | -
+Γαλιλαῖος | Galileo | da Γαλιλαία «Galilea» | Galileo
+λαλιά | parlata, accento | da λαλέω «parlare» | ecolalia
+ὁμοιάζω | somigliare | da ὅμοιος «simile» | omeopatia, omologo
+ἀναθεματίζω | maledire, legarsi con una maledizione | da ἀνάθεμα «cosa votata alla distruzione» | anatema

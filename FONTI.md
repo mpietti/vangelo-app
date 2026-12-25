@@ -244,3 +244,21 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 - [Caligola](https://en.wikipedia.org/wiki/Caligula): statua progettata per il tempio.
 - [Fuga a Pella](https://en.wikipedia.org/wiki/Flight_to_Pella): Eusebio, Epifanio e dubbi degli storici.
 - [Assedio di Gerusalemme](https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)).
+
+## Marco 14
+
+**Fonti antiche**
+- Mishnah: [Pesachim 5](https://www.sefaria.org/Mishnah_Pesachim.5) e [10](https://www.sefaria.org/Mishnah_Pesachim.10): sacrificio dell’agnello, cena pasquale, Hallel. [Sanhedrin 4,1](https://www.sefaria.org/Mishnah_Sanhedrin.4.1) e [7,5](https://www.sefaria.org/Mishnah_Sanhedrin.7.5): processi capitali, vesti strappate.
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 14,24; 14,68; 14,70. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/14): nardo «pistico», «nuova» alleanza, aggiunta di D in 14,41, giovane nudo, canto del gallo.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Magistero**
+- *Catechismo*: 443, 596, 597, 599, 609, 610, 611, 612, 1339, 1340, 1365, 1429, 2849.
+- Concilio Vaticano II, [*Nostra aetate* 4](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_it.html).
+
+**Storia e studi**
+- [Nardo](https://en.wikipedia.org/wiki/Spikenard); [Getsemani](https://en.wikipedia.org/wiki/Gethsemane), significato del nome; [Caifa](https://en.wikipedia.org/wiki/Caiaphas), date e ossario.
+- [Ultima Cena](https://en.wikipedia.org/wiki/Last_Supper): cronologia e ipotesi dei due calendari (Annie Jaubert).
+- [Processo davanti al sinedrio](https://en.wikipedia.org/wiki/Sanhedrin_trial_of_Jesus); [Marco 14](https://en.wikipedia.org/wiki/Mark_14): ipotesi sul giovane nudo.
