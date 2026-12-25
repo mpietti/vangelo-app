@@ -1,7 +1,7 @@
 // Crediti e licenze mostrati nella schermata «Fonti».
 export const FONTI = [
   'Testo greco: *The Greek New Testament: SBL Edition*, a cura di Michael W. Holmes, © 2010 Society of Biblical Literature e Logos Bible Software. Licenza CC BY 4.0. I segni critici sono stati tolti; le parole fra parentesi quadre vengono dall’apparato della stessa edizione.',
-  'Lemmi e analisi: *MorphGNT: SBLGNT Edition*, a cura di J. K. Tauber, versione 6.12. Licenza CC BY-SA 3.0. I dati grammaticali derivati, pubblicati con l’app, restano sotto la stessa licenza.',
+  'Lemmi e analisi: *MorphGNT: SBLGNT Edition*, a cura di J. K. Tauber, versione 6.12. Licenza CC BY-SA 3.0. Unica correzione: δεῖ «bisogna» è separato da δέω «legare». I dati grammaticali derivati, pubblicati con l’app, restano sotto la stessa licenza.',
   'Versetti assenti nel testo critico: *The New Testament in the Original Greek: Byzantine Textform*, a cura di Maurice A. Robinson e William G. Pierpont. Pubblico dominio.',
   'Conteggi nella Settanta: lemmi dell’Open Scriptures Septuagint Project, sul testo di Rahlfs. Licenza CC BY 4.0. Dei libri trasmessi in due forme se ne conta una sola: Giosuè e Giudici secondo B, Tobia secondo BA, Daniele secondo Teodozione.',
   'I conteggi del Nuovo Testamento seguono l’edizione SBL, compresa la conclusione lunga di Marco.',

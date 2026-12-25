@@ -842,3 +842,76 @@
 ἐμός | mio | stessa radice del latino *meus* | -
 μοιχαλίς | adultera | da μοιχός «adultero» | -
 δόξα | gloria, splendore; nel greco classico, opinione | da δοκέω «parere» | ortodosso, paradosso, dossologia
+// --- capitolo 9 ---
+δεῖ | bisogna, è necessario; impersonale | affine a δέω «mancare, aver bisogno» | deontologia, da δέον «ciò che si deve»
+γεύομαι | gustare, assaggiare; fare esperienza di | stessa radice del latino *gustus* | ageusia, la perdita del gusto
+ἕξ | sei | stessa radice del latino *sex* | esagono, esametro
+ἀναφέρω | portare su; offrire in sacrificio | ἀνά e φέρω «portare» | anafora
+ὑψηλός | alto | da ὕψος «altezza» | ipsometria
+μεταμορφόομαι | cambiare aspetto, trasfigurarsi | μετά, che indica mutamento, e μορφή «forma» | metamorfosi
+στίλβω | brillare, splendere | - | -
+λευκός | bianco, luminoso | parente del latino *lux* | leucocita, leucemia
+οἷος | quale, tale quale | - | -
+γναφεύς | lavandaio, follatore di stoffe | da γνάπτω «cardare, follare» | -
+λευκαίνω | rendere bianco | da λευκός «bianco» | leucemia
+συλλαλέω | conversare con | σύν e λαλέω «parlare» | -
+ῥαββί | maestro mio, rabbì | ebraico *rabbî*, da *rab* «grande» | rabbino
+σκηνή | tenda, capanna; nella LXX anche la dimora di Dio nel deserto | - | scena, scenografia, proscenio
+ἔκφοβος | spaventato a morte | ἐκ e φόβος «paura» | fobia
+νεφέλη | nube | parente del latino *nebula* | nefelometro
+ἐπισκιάζω | coprire con la propria ombra | ἐπί e σκιά «ombra» | -
+ἐξάπινα | all’improvviso | - | -
+φημί | dire, affermare | stessa radice del latino *fari* | profeta, eufemismo, afasia
+ἐξουδενέω | disprezzare, trattare come niente | ἐκ e οὐδέν «niente» | -
+ἐκθαμβέομαι | essere preso da grande stupore o angoscia | ἐκ e θάμβος «stupore» | -
+προστρέχω | correre verso | πρός e τρέχω «correre» | -
+ἀσπάζομαι | salutare, accogliere con affetto | - | -
+καταλαμβάνω | afferrare, impadronirsi di | κατά e λαμβάνω «prendere» | catalessi
+ἀφρίζω | fare schiuma, avere la bava | da ἀφρός «schiuma» | -
+τρίζω | stridere, digrignare | voce imitativa | -
+ὀδούς | dente; genitivo ὀδόντος | stessa radice del latino *dens* | odontoiatra, ortodonzia
+ὦ | o! | - | -
+ἄπιστος | incredulo, senza fede | ἀ- privativo e πιστός «fedele» | -
+πότε | quando? | - | -
+ἀνέχομαι | sopportare | ἀνά ed ἔχω «tenere» | -
+συσπαράσσω | scuotere con violenza | σύν e σπαράσσω «strappare» | -
+κυλίομαι | rotolarsi | da κυλίω «far rotolare» | cilindro
+παιδιόθεν | fin dall’infanzia | da παιδίον «bambino» | pediatra
+πῦρ | fuoco | - | pirico, piromane, pirofila
+βοηθέω | aiutare, venire in soccorso | da βοή «grido» e θέω «correre»: correre al grido | -
+δυνατός | possibile; capace, potente | da δύναμαι «potere» | dinamico
+ἐπισυντρέχω | accorrere tutti insieme | ἐπί, σύν e τρέχω «correre» | sindrome, da συντρέχω
+ὡσεί | come se, circa | ὡς ed εἰ | -
+προσευχή | preghiera | da προσεύχομαι «pregare» | -
+κἀκεῖθεν | e di là | crasi di καί ed ἐκεῖθεν | -
+ἀγνοέω | non sapere, non capire | ἀ- privativo e la radice di γινώσκω «conoscere» | agnosia
+ῥῆμα | parola, cosa detta | dalla radice di ἐρῶ «dirò» | -
+διαλέγομαι | discutere, conversare | διά e λέγω «dire» | dialogo, dialettica
+καθίζω | sedersi, far sedere | κατά e la radice di ἕδρα «sedile» | cattedra
+ἔσχατος | ultimo | - | escatologia
+διάκονος | servitore, chi serve a tavola | - | diacono
+ἐναγκαλίζομαι | prendere fra le braccia | ἐν e ἀγκάλη «braccio piegato» | anchilosi è affine
+κωλύω | impedire | - | -
+ταχύ | presto, subito | da ταχύς «veloce» | tachicardia, tachimetro
+ὑπέρ | per, a favore di; sopra | stessa radice del latino *super* | ipertensione, iperbole
+ποτίζω | dare da bere, abbeverare | da πότος «il bere» | -
+μισθός | paga, ricompensa | - | -
+περίκειμαι | essere posto intorno | περί e κεῖμαι «giacere» | -
+μύλος | mulino, macina | parente del latino *mola* | -
+ὀνικός | dell’asino, mosso da un asino | da ὄνος «asino» | -
+τράχηλος | collo | - | -
+ἀποκόπτω | tagliare via, amputare | ἀπό e κόπτω «tagliare» | apocope
+κυλλός | storpio, monco | - | -
+ζωή | vita, la vita vera | da ζάω «vivere» | Zoe, zoologia
+γέεννα | geenna | ebraico *Gê Hinnōm*, «valle di Hinnom» | geenna
+ἄσβεστος | inestinguibile | ἀ- privativo e σβέννυμι «spegnere» | asbesto
+σκώληξ | verme | - | scolecite
+σβέννυμι | spegnere | - | asbesto
+χωλός | zoppo | - | -
+μονόφθαλμος | con un occhio solo | μόνος «solo» e ὀφθαλμός «occhio» | -
+ἁλίζω | salare | da ἅλς «sale» | alogeno
+ἅλας | sale | da ἅλς «sale», parente del latino *sal* | alogeno, alofilo
+ἄναλος | senza sapore, che ha perso il sale | ἀν- privativo e ἅλς «sale» | -
+ἀρτύω | condire, preparare | - | -
+ἅλα | sale | altra forma di ἅλας | alogeno
+εἰρηνεύω | vivere in pace | da εἰρήνη «pace» | irenico

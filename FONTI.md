@@ -158,3 +158,20 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 **Storia e studi**
 - [Banias / Cesarea di Filippo](https://en.wikipedia.org/wiki/Caesarea_Philippi): culto di Pan, dedica ad Augusto.
 - [Dalmanutha](https://en.wikipedia.org/wiki/Dalmanutha): località sconosciuta. [Betsaida](https://en.wikipedia.org/wiki/Bethsaida).
+
+## Marco 9
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 9,2; 9,16; 9,24; 9,29; 9,38; 9,44; 9,46; 9,49. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/9): capanne, 9,23, geenna, testimoni di 9,44.46 e 9,49, sale che perde sapore, macina da asino.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+- Settanta (Swete): Dt 18,15; Dt 32,20; Lv 2,13; 2Sam 24,14; Is 66,24 confrontati con il testo di Marco.
+
+**Fonti antiche**
+- Giovanni Crisostomo, [*Omelie su Matteo* 56](https://www.newadvent.org/fathers/200156.htm): consultata sulla scelta dei tre discepoli.
+
+**Magistero**
+- *Catechismo*: 555, 556, 557, 719, 1034, 2285, 2610.
+
+**Storia e studi**
+- [Geenna](https://en.wikipedia.org/wiki/Gehenna): la spiegazione della discarica risale a David Kimhi, intorno al 1200.
+- [Trasfigurazione](https://en.wikipedia.org/wiki/Transfiguration_of_Jesus): monti proposti.

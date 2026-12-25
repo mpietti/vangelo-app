@@ -50,10 +50,12 @@ export const senzaSegni = s => s.normalize('NFD').replace(/[\u0300-\u036f\u1fbd�
 
 export async function nuovoTestamento() {
   const testi = await Promise.all(NT.map(n => prendi('morphgnt', `${n}-morphgnt.txt`)));
+  // MorphGNT registra l'impersonale δεῖ «bisogna» sotto δέω «legare»: qui sono due voci.
+  const impersonale = new Set(['δεῖ', 'ἔδει', 'δέῃ', 'δεῖν', 'δέον', 'δέοντα'].map(x => x.normalize('NFC')));
   return testi.flatMap((t, i) => t.trim().split(/\r?\n/).map(riga => {
     const [rif, pos, forma, testo, parola, , lemma] = riga.trim().split(/\s+/);
     return { sigla: SIGLE_NT[i], c: Number(rif.slice(2, 4)), v: Number(rif.slice(4)), pos, analisi: forma,
-      testo: testo.normalize('NFC'), parola: parola.normalize('NFC'), lemma: lemma.normalize('NFC') };
+      testo: testo.normalize('NFC'), parola: parola.normalize('NFC'), lemma: lemma === 'δέω' && impersonale.has(parola.normalize('NFC')) ? 'δεῖ' : lemma.normalize('NFC') };
   }));
 }
 
