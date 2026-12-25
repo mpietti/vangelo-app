@@ -225,3 +225,22 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 **Storia e studi**
 - [Date a Cesare](https://en.wikipedia.org/wiki/Render_unto_Caesar): denaro di Tiberio e sua iscrizione.
 - [Sadducei](https://en.wikipedia.org/wiki/Sadducees).
+
+## Marco 13
+
+**Fonti antiche**
+- Agostino, [*La Trinità* I, 12](https://www.newadvent.org/fathers/130101.htm): «né il Figlio».
+- Tacito, *Annali* XV, 44, citato in [Tacitus on Jesus](https://en.wikipedia.org/wiki/Tacitus_on_Jesus).
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 13,14-15; 13,33. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/13): abominio e Dn 9, spiegazioni di «generazione», «né il Figlio», Is 13 e 34.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Magistero**
+- *Catechismo*: 472, 474, 585, 672, 673, 675, 676, 1040, 2849.
+
+**Storia e studi**
+- [Abominio della desolazione](https://en.wikipedia.org/wiki/Abomination_of_desolation): Antioco IV, distruzione del 70.
+- [Caligola](https://en.wikipedia.org/wiki/Caligula): statua progettata per il tempio.
+- [Fuga a Pella](https://en.wikipedia.org/wiki/Flight_to_Pella): Eusebio, Epifanio e dubbi degli storici.
+- [Assedio di Gerusalemme](https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)).

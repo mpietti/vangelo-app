@@ -1090,3 +1090,58 @@
 περισσεύω | sovrabbondare, avanzare | da περισσός «sovrabbondante» | -
 ὑστέρησις | mancanza, povertà | da ὑστερέω «mancare» | -
 βίος | vita, mezzi per vivere | - | biologia, biografia, antibiotico
+// --- capitolo 13 ---
+ποταπός | di che genere, quanto grande | - | -
+οἰκοδομή | costruzione, edificio | da οἰκοδομέω «costruire» | -
+καταλύω | demolire, distruggere; anche alloggiare | κατά e λύω «sciogliere» | catalisi, catalizzatore
+συντελέω | portare a termine, compiere | σύν e τέλος «fine» | -
+πόλεμος | guerra | - | polemica
+θροέομαι | spaventarsi, allarmarsi | da θρόος «rumore, grido» | -
+σεισμός | terremoto, scossa | da σείω «scuotere» | sisma, sismografo
+λιμός | carestia, fame | - | bulimia, «fame da bue»
+ὠδίν | doglia, dolore del parto | - | -
+συνέδριον | sinedrio, consiglio, tribunale | σύν «insieme» ed ἕδρα «sedile»: sedere insieme | sinedrio
+ἡγεμών | governatore, capo | da ἡγέομαι «guidare» | egemonia
+προμεριμνάω | preoccuparsi in anticipo | πρό e μεριμνάω «preoccuparsi» | -
+ἐπανίσταμαι | insorgere contro | ἐπί, ἀνά e ἵσταμαι «stare» | -
+γονεύς | genitore | dalla radice di γίγνομαι «nascere» | gonade, cosmogonia
+θανατόω | far morire, mettere a morte | da θάνατος «morte» | tanatologia, eutanasia
+μισέω | odiare | - | misantropo, misogino
+ὑπομένω | resistere, perseverare | ὑπό e μένω «restare»: restare sotto il peso | -
+βδέλυγμα | cosa ripugnante, abominio; nella LXX spesso l’idolo | da βδελύσσομαι «provare ribrezzo» | -
+ἐρήμωσις | devastazione, desolazione | da ἔρημος «deserto» | eremo
+δῶμα | terrazza, tetto piano; casa | da δέμω «costruire», parente del latino *domus* | duomo, attraverso il latino
+οὐαί | guai, ahimè | voce di lamento, come il latino *vae* | -
+γαστήρ | ventre; ἐν γαστρὶ ἔχειν, «essere incinta» | - | gastrite, gastronomia
+θηλάζω | allattare, succhiare il latte | da θηλή «mammella» | epitelio, da θηλή
+χειμών | inverno, tempesta | parente del latino *hiems* | -
+κτίζω | creare, fondare | - | -
+κολοβόω | accorciare, mutilare | da κολοβός «mozzo» | -
+ἐκλεκτός | scelto, eletto | da ἐκλέγομαι «scegliere» | eclettico
+ἐκλέγομαι | scegliere per sé | ἐκ e λέγω «raccogliere» | eclettico, egloga
+ψευδόχριστος | falso messia | ψευδής «falso» e Χριστός «Cristo» | pseudonimo
+ψευδοπροφήτης | falso profeta | ψευδής «falso» e προφήτης «profeta» | pseudonimo
+τέρας | prodigio, portento | - | teratologia
+ἀποπλανάω | portare fuori strada | ἀπό e πλανάω «sviare» | pianeta
+προλέγω | dire prima, predire | πρό e λέγω «dire» | prologo
+σκοτίζομαι | oscurarsi | da σκότος «oscurità» | scotoma
+σελήνη | luna | da σέλας «splendore» | selenio, selenologia
+φέγγος | chiarore, luce | - | -
+ἀστήρ | stella | stessa radice del latino *stella* | asterisco, astronomia, asteroide
+σαλεύω | scuotere, agitare | da σάλος «mare mosso» | -
+ἄκρον | estremità, punta | - | acropoli, acrobata, acronimo
+μανθάνω | imparare | - | matematica
+ἁπαλός | tenero | - | -
+ἐκφύω | far spuntare, produrre | ἐκ e φύω «generare» | fisica, da φύσις «natura»
+ἐγγύς | vicino | - | -
+θέρος | estate, tempo del raccolto | da θέρω «scaldare» | -
+μέχρι(ς) | fino a | - | -
+ἀγρυπνέω | restare sveglio, vegliare | ἀγρός «campo» e ὕπνος «sonno»: dormire all’aperto, da guardiano | ipnosi, da ὕπνος
+ἀπόδημος | partito per un viaggio | ἀπό e δῆμος «paese» | -
+ἕκαστος | ciascuno | - | -
+ἔργον | opera, lavoro, compito | parente dell’inglese *work* | energia, chirurgo, ergonomia
+θυρωρός | portinaio | θύρα «porta» e la radice di ὁράω «vedere»: chi sorveglia la porta | tiroide, da θύρα
+γρηγορέω | vegliare, stare sveglio | rifatto su ἐγρήγορα, perfetto di ἐγείρω «svegliare» | Gregorio
+μεσονύκτιον | mezzanotte | μέσος «mezzo» e νύξ «notte» | -
+ἀλεκτοροφωνία | canto del gallo | ἀλέκτωρ «gallo» e φωνή «voce» | -
+ἐξαίφνης | all’improvviso | - | -
