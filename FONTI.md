@@ -208,3 +208,20 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 
 **Storia e studi**
 - [Cacciata dei mercanti](https://en.wikipedia.org/wiki/Cleansing_of_the_Temple): cambiavalute e moneta di Tiro.
+
+## Marco 12
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 12,4; 12,23; 12,29-33. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/12): pietra angolare, erodiani, *kensos*, immagine sulla moneta e in Gen 1, sadducei, levirato, Sal 110, cassette del tempio (Mishnà, *Sheqalim* 6, 5).
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Talmud babilonese, [*Shabbat* 31a](https://www.sefaria.org/Shabbat.31a): Hillel e il pagano.
+- Mishnà, [*Sanhedrin* 10, 1](https://www.sefaria.org/Mishnah_Sanhedrin.10.1): chi nega la risurrezione.
+
+**Magistero**
+- *Catechismo*: 202, 755, 756, 993, 2055, 2196, 2242, 2544.
+
+**Storia e studi**
+- [Date a Cesare](https://en.wikipedia.org/wiki/Render_unto_Caesar): denaro di Tiberio e sua iscrizione.
+- [Sadducei](https://en.wikipedia.org/wiki/Sadducees).

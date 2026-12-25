@@ -1016,3 +1016,77 @@
 παράπτωμα | colpa, passo falso | παρά e la radice di πίπτω «cadere» | -
 ποῖος | quale, di che genere | - | -
 ὄντως | veramente, davvero | dal participio di εἰμί «essere» | ontologia
+// --- capitolo 12 ---
+ἀμπελών | vigna | da ἄμπελος «vite» | ampelografia
+φυτεύω | piantare | da φυτόν «pianta» | neofita, fitoterapia
+περιτίθημι | mettere intorno | περί e τίθημι «porre» | -
+φραγμός | siepe, recinto | da φράσσω «chiudere» | diaframma
+ὀρύσσω | scavare | - | -
+ὑπολήνιον | vasca sotto il torchio | ὑπό e ληνός «torchio» | -
+οἰκοδομέω | costruire | οἶκος «casa» e δέμω «costruire» | -
+πύργος | torre | - | -
+ἐκδίδωμι | dare in affitto, consegnare | ἐκ e δίδωμι «dare» | aneddoto, «non pubblicato»
+γεωργός | contadino, vignaiolo | γῆ «terra» ed ἔργον «lavoro» | Giorgio, georgico
+ἀποδημέω | partire per un paese lontano | ἀπό e δῆμος «paese» | -
+δέρω | bastonare; in origine scorticare | - | derma, epidermide
+κενός | vuoto, a mani vuote | - | cenotafio, «tomba vuota»
+κἀκεῖνος | e quello, anche quello | crasi di καί ed ἐκεῖνος | -
+κεφαλιόω | colpire alla testa | da κεφαλή «testa» | cefalea
+ἀτιμάζω | disonorare, insultare | ἀ- privativo e τιμή «onore» | -
+ἐντρέπω | far vergognare; al medio, avere rispetto | ἐν e τρέπω «volgere» | -
+κληρονόμος | erede | κλῆρος «sorte, parte» e νέμω «distribuire» | clero, da κλῆρος
+κληρονομία | eredità | da κληρονόμος «erede» | clero
+γραφή | scritto, Scrittura | da γράφω «scrivere» | grafia, biografia
+γωνία | angolo | parente di γόνυ «ginocchio» | diagonale, poligono, goniometro
+θαυμαστός | meraviglioso | da θαυμάζω «meravigliarsi» | taumaturgo
+ἀγρεύω | catturare, prendere al laccio | da ἄγρα «caccia» | -
+ἀληθής | vero, sincero | da ἀλήθεια «verità» | -
+κῆνσος | tributo personale | dal latino *census* | censo, censimento
+Καῖσαρ | Cesare, l’imperatore | dal latino *Caesar* | cesareo, zar
+οὔ | no | - | -
+ὑπόκρισις | ipocrisia, finzione | da ὑποκρίνομαι «recitare» | ipocrisia
+εἰκών | immagine | da ἔοικα «somigliare» | icona, iconoclasta
+ἐπιγραφή | iscrizione | ἐπί e γράφω «scrivere» | epigrafe, epigramma
+ἀποδίδωμι | rendere, restituire, pagare il dovuto | ἀπό e δίδωμι «dare» | -
+ἐκθαυμάζω | restare ammirato | ἐκ e θαυμάζω «meravigliarsi» | taumaturgo
+Σαδδουκαῖος | sadduceo | forse da Zadòk, sommo sacerdote al tempo di Davide | sadduceo
+ἀνάστασις | risurrezione, il rialzarsi | da ἀνίστημι «alzarsi» | Anastasio, Anastasia
+ἐξανίστημι | far sorgere, suscitare | ἐκ, ἀνά e ἵστημι «stare» | -
+δεύτερος | secondo | - | Deuteronomio, «seconda legge»
+τρίτος | terzo | da τρεῖς «tre» | -
+ὡσαύτως | allo stesso modo | ὡς e αὔτως | -
+πλανάω | ingannare; al medio, sbagliare strada | - | pianeta, «astro errante»
+οὔτε | né | οὐ e τε | -
+γαμίζω | dare in moglie | da γάμος «nozze» | monogamia
+βίβλος | libro, rotolo | da βύβλος «papiro» | Bibbia, biblioteca
+βάτος | roveto, rovo | - | -
+Ἀβραάμ | Abramo | ebraico ʾAvrāhām | Abramo
+Ἰσαάκ | Isacco | ebraico Yiṣḥāq, «egli ride» | Isacco
+Ἰακώβ | Giacobbe | ebraico Yaʿăqōb | Giacobbe, Giacomo
+Ἰσραήλ | Israele | ebraico Yiśrāʾēl | Israele, israelita
+διάνοια | mente, intelligenza, intenzione | διά e νοῦς «mente» | dianoetico
+ἰσχύς | forza | - | -
+πλησίον | vicino; ὁ πλησίον, il prossimo | da πέλας «vicino» | -
+πλήν | tranne, eccetto | - | -
+σύνεσις | intelligenza, comprensione | da συνίημι «mettere insieme» | -
+περισσότερος | più grande, più abbondante | comparativo di περισσός | -
+ὁλοκαύτωμα | olocausto, sacrificio bruciato per intero | ὅλος «intero» e καίω «bruciare» | olocausto
+θυσία | sacrificio | da θύω «sacrificare» | tuia, l’albero dal legno odoroso
+νουνεχῶς | con saggezza | νοῦν ἔχειν «avere mente» | -
+μακράν | lontano | da μακρός «lungo» | macroscopico
+τολμάω | osare | da τόλμα «coraggio» | -
+ἐχθρός | nemico | da ἔχθος «odio» | -
+στολή | veste lunga | da στέλλω «disporre, equipaggiare» | stola
+ἀσπασμός | saluto | da ἀσπάζομαι «salutare» | -
+πρωτοκαθεδρία | primo posto a sedere | πρῶτος «primo» e καθέδρα «sedile» | cattedra
+πρωτοκλισία | primo posto a tavola | πρῶτος «primo» e κλίνω «sdraiarsi» | -
+χήρα | vedova | dalla stessa radice di χῆρος «privo» | -
+πρόφασις | pretesto, apparenza | πρό e φαίνω «mostrare» | -
+μακρός | lungo, lontano | parente del latino *macer* | macroscopico, macrobiotica
+κρίμα | giudizio, condanna | da κρίνω «giudicare» | crimine, dal latino *crimen*, è affine
+γαζοφυλάκιον | tesoro del tempio, cassetta delle offerte | γάζα «tesoro», parola persiana, e φυλάσσω «custodire» | -
+λεπτόν | spicciolo, la moneta più piccola | da λεπτός «sottile» | leptone
+κοδράντης | quadrante, un quarto d’asse | dal latino *quadrans* | quadrante
+περισσεύω | sovrabbondare, avanzare | da περισσός «sovrabbondante» | -
+ὑστέρησις | mancanza, povertà | da ὑστερέω «mancare» | -
+βίος | vita, mezzi per vivere | - | biologia, biografia, antibiotico
