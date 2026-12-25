@@ -90,12 +90,13 @@ function parola(testo, dati) {
 // distinguendo gli omografi (εἰ/εἶ, οὐ/οὗ) con la categoria grammaticale del testo bizantino.
 function daForma(testo, robinson) {
   const casi = perForma.get(senzaSegni(testo.replace(/[^\p{L}\p{M}’]/gu, ''))) ?? [];
+  const accento = t => t.normalize('NFD').replace(/\u0300/g, '\u0301').replace(/[^\p{L}\p{M}]/gu, '').toLowerCase();
   if (!robinson) {
-    if (!casi.length) throw new Error(`Forma assente dal dataset: ${testo}`);
-    return parola(testo, casi[0]);
+    const uguale = casi.find(p => accento(p.parola) === accento(testo)) ?? casi[0];
+    if (!uguale) throw new Error(`Forma assente dal dataset: ${testo}`);
+    return parola(testo, uguale);
   }
   const [tipo] = robinson.split('-');
-  const accento = t => t.normalize('NFD').replace(/\u0300/g, '\u0301').replace(/[^\p{L}\p{M}]/gu, '').toLowerCase();
   const adatti = casi.filter(p => CATEGORIE[tipo]?.includes(p.pos))
     .sort((a, b) => (accento(b.parola) === accento(testo)) - (accento(a.parola) === accento(testo)));
   const analisi = tipo === 'V' ? daRobinson(robinson)
@@ -122,9 +123,9 @@ function dalBizantino({ c, v }) {
   return { v, parole: testo.map((t, i) => daForma(t, codici[i])) };
 }
 
-function aggiungi(versetti, { v, dopo, parole }) {
+function aggiungi(versetti, { v, dopo, volta = 1, parole }) {
   const x = versetti.find(x => x.v === v && !x.parte);
-  const i = x.parole.findIndex(p => p.t === dopo);
+  const i = x.parole.findIndex(p => p.t === dopo && !--volta);
   if (i < 0) throw new Error(`Aggiunta: ${dopo} non trovata in ${v}`);
   const nuove = parole.map(t => ({ ...daForma(t), agg: 1 }));
   // La punteggiatura che chiudeva la parola precedente passa dopo l'aggiunta.

@@ -63,3 +63,20 @@ La Settanta è stata riletta nell’edizione Swete ([nathans/lxx-swete](https://
 
 **Magistero**
 - *Catechismo*: 545, 589, 796, 1430, 1434, 1441, 2172, 2173.
+
+## Marco 3
+
+**Testo e varianti**
+- Apparato dell’edizione SBL: 3,1; 3,14; 3,16; 3,29; 3,32. Note testuali della [NET Bible](https://biblia.com/bible/gs-netbible/mark/3): erodiani, testimoni di 3,14 e 3,16, «Cananeo», Iscariota, variante di 3,21, peccato eterno, testimoni di 3,32.
+- Letture della CEI 2008: controllate sul testo importato in locale.
+
+**Fonti antiche**
+- Mishnà, [*Yoma* 8, 6](https://www.sefaria.org/Mishnah_Yoma.8.6): il pericolo di vita ha la precedenza sul sabato.
+- Tommaso d’Aquino, [*Catena aurea* su Marco 3](https://isidore.co/aquinas/english/CAMark.htm): commento greco all’ira di Gesù.
+
+**Magistero**
+- *Catechismo*: 500-501, 548, 551, 574, 765, 787, 1864, 2173.
+
+**Storia e studi**
+- [Fratelli di Gesù](https://en.wikipedia.org/wiki/Brothers_of_Jesus): posizioni di Elvidio, Epifanio e Girolamo.
+- [Beelzebub](https://en.wikipedia.org/wiki/Beelzebub): etimologie proposte.

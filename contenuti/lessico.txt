@@ -290,7 +290,7 @@
 ἰσχύω | essere forte, in salute; potere | da ἰσχύς «forza» | -
 ἰατρός | medico | da ἰάομαι «guarire» | pediatra, geriatria, odontoiatra
 δίκαιος | giusto | da δίκη «giustizia» | sindaco, da σύνδικος
-νηστεύω | digiunare | da νῆστις «digiuno» | digiuno, l’intestino detto in medicina *nestis*
+νηστεύω | digiunare | da νῆστις «digiuno» | -
 σός | tuo | - | -
 νυμφών | sala delle nozze, camera nuziale | da νύμφη «sposa» | ninfa
 νυμφίος | sposo | da νύμφη «sposa» | ninfa, paraninfo
@@ -330,3 +330,81 @@
 πρόθεσις | presentazione, esposizione; proposito | πρό e τίθημι «porre» | protesi è affine, da πρόσθεσις
 δίδωμι | dare, concedere | stessa radice del latino *do* | dose, antidoto, aneddoto
 σύν | insieme con | - | sintesi, simpatia, sinfonia
+// --- capitolo 3 ---
+ξηραίνω | seccare, inaridire | da ξηρός «secco» | xerocopia
+παρατηρέω | osservare di nascosto, spiare | παρά e τηρέω «custodire, tenere d’occhio» | -
+κατηγορέω | accusare | κατά «contro» e la radice di ἀγορεύω «parlare in pubblico» | categoria, categorico
+ξηρός | secco, arido, paralizzato | - | xerofilo, xerocopia
+μέσος | mezzo, che sta in mezzo | stessa radice del latino *medius* | mesolitico, Mesopotamia
+ἀγαθοποιέω | fare del bene | ἀγαθός «buono» e ποιέω «fare» | -
+κακοποιέω | fare del male | κακός «cattivo» e ποιέω «fare» | -
+ψυχή | vita, respiro, anima, la persona stessa | da ψύχω «soffiare» | psiche, psicologia, metempsicosi
+σῴζω | salvare, guarire, mettere al sicuro | da σῶς «sano e salvo» | -
+ἀποκτείνω | uccidere | ἀπό e κτείνω «uccidere» | -
+σιωπάω | tacere | da σιωπή «silenzio» | -
+περιβλέπομαι | guardarsi intorno | περί e βλέπω «guardare» | -
+ὀργή | ira, sdegno | in origine «temperamento, moto dell’animo» | -
+συλλυπέομαι | rattristarsi, provare dolore insieme | σύν e λύπη «dolore» | -
+πώρωσις | indurimento | da πῶρος, un tipo di pietra; in medicina, il callo osseo | -
+ἀποκαθίστημι | ristabilire, riportare allo stato di prima | ἀπό, κατά e ἵστημι «porre» | -
+Ἡρῳδιανοί | erodiani, sostenitori della casa di Erode | da Ἡρῴδης «Erode» | erodiano
+συμβούλιον | consiglio, consultazione | σύν e βουλή «volontà, consiglio» | -
+ὅπως | affinché; come | - | -
+ἀναχωρέω | ritirarsi | ἀνά e χωρέω «fare posto, andare» | anacoreta
+πλῆθος | moltitudine | da πίμπλημι «riempire», parente del latino *plenus* | pletora è affine
+Ἱεροσόλυμα | Gerusalemme | ebraico Yərûšālaim, adattato a ἱερός «sacro» | gerosolimitano
+Ἰδουμαία | Idumea, a sud della Giudea | ebraico ʾĔdôm, Edom | Idumea
+πέραν | al di là di, sull’altra riva | dalla stessa radice di περάω «attraversare» | Perea, la regione «al di là»
+Τύρος | Tiro, porto della Fenicia | - | Tiro
+Σιδών | Sidone, porto della Fenicia | - | Sidone
+πλοιάριον | barchetta | diminutivo di πλοῖον «barca» | -
+προσκαρτερέω | restare a disposizione, perseverare | πρός e καρτερέω «resistere», da κράτος «forza» | -
+θλίβω | premere, schiacciare, opprimere | - | -
+ἐπιπίπτω | gettarsi addosso, cadere sopra | ἐπί e πίπτω «cadere» | -
+μάστιξ | frusta; flagello, malattia | - | -
+θεωρέω | osservare, contemplare | da θεωρός «spettatore» | teoria, teorema
+προσπίπτω | gettarsi davanti, ai piedi | πρός e πίπτω «cadere» | -
+κράζω | gridare | voce imitativa | -
+φανερός | visibile, manifesto | della radice di φαίνω «mostrare» | fenomeno, epifania, diafano
+ὄρος | monte | - | orografia, orogenesi
+προσκαλέομαι | chiamare a sé | πρός e καλέω «chiamare» | -
+δώδεκα | dodici | δύο «due» e δέκα «dieci» | dodecaedro, dodecasillabo
+ἐπιτίθημι | porre sopra, imporre | ἐπί e τίθημι «porre» | epiteto
+ὄνομα | nome | stessa radice del latino *nomen* | onomastico, anonimo, sinonimo
+Πέτρος | Pietro | da πέτρος «pietra»; traduce l’aramaico Kêpāʾ, Cefa | Pietro, petrolio, petroso
+Βοανηργές | Boanerghes | trascrizione greca di un soprannome aramaico o ebraico | -
+βροντή | tuono | da βρέμω «rimbombare» | brontosauro
+Φίλιππος | Filippo | nome greco: «amico dei cavalli» | Filippo
+Βαρθολομαῖος | Bartolomeo | aramaico *Bar Talmay*, «figlio di Tolmai» | Bartolomeo
+Μαθθαῖος | Matteo | ebraico Mattityāhû, «dono del Signore» | Matteo, Mattia
+Θωμᾶς | Tommaso | aramaico *tāʾômāʾ* «gemello» | Tommaso
+Θαδδαῖος | Taddeo | nome aramaico | Taddeo
+Καναναῖος | cananeo, zelante | aramaico *qanʾānāʾ* «zelante»; non viene da Canaan | -
+Ἰούδας | Giuda | ebraico Yəhûdāh | Giuda
+Ἰσκαριώθ | Iscariota | forse ebraico *ʾîš Qərîyôt*, «uomo di Keriot» | Iscariota
+συνέρχομαι | venire insieme, radunarsi | σύν e ἔρχομαι «venire» | -
+Βεελζεβούλ | Beelzebùl, nome del capo dei demoni | da Baʿal, il dio cananeo; la seconda parte è discussa | Belzebù
+ἄρχων | capo, principe | participio di ἄρχω «comandare» | arconte
+παραβολή | parabola, paragone, detto enigmatico | παρά «accanto» e βάλλω «gettare»: mettere a confronto | parabola; attraverso il latino, anche parola
+μερίζω | dividere, spartire | da μέρος «parte» | polimero, isomero
+ἵστημι | porre, far stare; all’intransitivo, stare in piedi | stessa radice del latino *stare* | sistema, statico, estasi
+τέλος | fine, compimento; anche tassa | - | teleologia
+σκεῦος | oggetto, attrezzo, vaso | - | -
+διαρπάζω | saccheggiare, portare via | διά e ἁρπάζω «rapire» | dalla radice di ἁρπάζω: arpia, arpagone
+πρῶτος | primo | da πρό «davanti» | protone, prototipo, protagonista
+δέω | legare | - | diadema, asindeto
+ἀμήν | in verità, così è | ebraico *ʾāmēn*, dalla radice «essere saldo» | amen
+ἁμάρτημα | peccato, l’atto compiuto | da ἁμαρτάνω «sbagliare, peccare» | amartiologia
+βλασφημία | bestemmia, ingiuria | da βλασφημέω «bestemmiare» | blasfemia
+ἄν | particella che esprime possibilità o eventualità | - | -
+αἰών | tempo lungo, epoca, eternità | stessa radice del latino *aevum* | eone
+ἔνοχος | tenuto da, colpevole, soggetto a una pena | ἐν e ἔχω «tenere» | -
+αἰώνιος | eterno, che appartiene al mondo futuro | da αἰών «epoca, eternità» | eone
+μήτηρ | madre | stessa radice del latino *mater* | metropoli, «città madre»
+στήκω | stare in piedi, stare fermo | rifatto sul perfetto di ἵστημι | statico
+ἀποκρίνομαι | rispondere | ἀπό e κρίνω «giudicare, separare» | dalla radice di κρίνω: critico, crisi, ipocrita
+κύκλῳ | in cerchio, tutt’intorno | dativo di κύκλος «cerchio» | ciclo, enciclica, bicicletta
+θέλημα | volontà, ciò che si vuole | da θέλω «volere» | monotelismo
+ἀδελφή | sorella | femminile di ἀδελφός | Filadelfia
+ἀπόστολος | inviato, apostolo | da ἀποστέλλω «inviare» | apostolo, apostolico
+ὀνομάζω | chiamare per nome, dare un nome | da ὄνομα «nome» | onomastica
